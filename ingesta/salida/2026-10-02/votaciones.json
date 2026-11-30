@@ -1,0 +1,58 @@
+[
+  {
+    "url": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-210.PDF#page=56",
+    "metodo": "llamamiento",
+    "desglose_disponible": false,
+    "sesion": 203,
+    "numero": 1,
+    "fecha": "2/10/2026",
+    "titulo": "PUNTO UNICO. Convalidación o derogación de Reales Decretos-leyes.",
+    "expediente": "Real Decreto-ley 26/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible. (Pública por llamamiento)",
+    "subgrupo": "",
+    "totales": {
+      "presentes": null,
+      "a_favor": 172,
+      "en_contra": 178,
+      "abstenciones": 0,
+      "no_votan": null
+    },
+    "asentimiento": false,
+    "mayoria": "simple",
+    "aprobada": false,
+    "por_grupo": {},
+    "diputados": [],
+    "legislatura": "XV",
+    "num_expediente": "130/000055",
+    "punto": "PUNTO UNICO. Convalidación o derogación de Reales Decretos-leyes.",
+    "url_detalle": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-210.PDF#page=56",
+    "url_grafico": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion203/20261002/Votacion001/VOT_20261002175800.png"
+  },
+  {
+    "url": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-210.PDF#page=63",
+    "metodo": "llamamiento",
+    "desglose_disponible": false,
+    "sesion": 203,
+    "numero": 3,
+    "fecha": "2/10/2026",
+    "titulo": "PUNTO UNICO. Convalidación o derogación de Reales Decretos-leyes.",
+    "expediente": "Real Decreto-ley 27/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para reforzar la estabilidad de los contratos de arrendamiento de vivienda habitual. (Pública por llamamiento)",
+    "subgrupo": "",
+    "totales": {
+      "presentes": null,
+      "a_favor": 166,
+      "en_contra": 184,
+      "abstenciones": 0,
+      "no_votan": null
+    },
+    "asentimiento": false,
+    "mayoria": "simple",
+    "aprobada": false,
+    "por_grupo": {},
+    "diputados": [],
+    "legislatura": "XV",
+    "num_expediente": "130/000056",
+    "punto": "PUNTO UNICO. Convalidación o derogación de Reales Decretos-leyes.",
+    "url_detalle": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-210.PDF#page=63",
+    "url_grafico": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion203/20261002/Votacion003/VOT_20261002175900.png"
+  }
+]
