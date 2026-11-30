@@ -30,3 +30,16 @@ jobs:
           git add ingesta/salida/
           git diff --cached --quiet || git commit -m "Radar $(date -u +%F)"
           git push
+
+      # Va después del push: si Supabase falla, los JSON (fuente de verdad) ya están
+      # guardados y basta con relanzar la carga. Sin secrets configurados, se salta.
+      - name: Cargar en Supabase (ayer y hoy)
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then
+            echo "::notice::Sin secrets de Supabase: no se carga la base de datos."
+            exit 0
+          fi
+          python ingesta/cargar_supabase.py --dias 2

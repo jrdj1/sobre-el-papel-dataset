@@ -17,25 +17,45 @@ Es un proyecto **independiente** del canal de vídeos *Sobre el Papel* (`F:\PROY
 ```
 F:\Proyectos_GitHub\sobre-el-papel-dataset\
 ├── CLAUDE.md
-├── docs/modelo-datos.md     # tablas SQLite y formato de los JSON
+├── docs/modelo-datos.md     # tablas (SQLite y Postgres) y formato de los JSON
+├── docs/puesta-en-marcha.md # pasos manuales: GitHub, Supabase, secrets, Vercel
 ├── ingesta/
 │   ├── radar_diario.py      # descarga BOE + votaciones del Congreso de un día
+│   ├── normalizar.py        # convierte salida/AAAA-MM-DD/ en filas (común a ambos cargadores)
 │   ├── cargar_db.py         # vuelca salida/ en db/radar.sqlite (idempotente)
-│   ├── db/radar.sqlite
+│   ├── cargar_supabase.py   # vuelca salida/ en Supabase vía cargar_dia() (idempotente)
+│   ├── db/radar.sqlite      # copia local, ignorada en git
 │   └── salida/AAAA-MM-DD/   # boe.json, votaciones.json, resumen.md
+├── supabase/migrations/     # esquema Postgres (0001) y función de carga (0002)
 ├── informes/                # (pendiente) informes .md y .pdf para consumidores
-├── web/                     # (pendiente) página que presenta los datos
+├── web/                     # (pendiente) Next.js desplegado en Vercel
+├── .env.example             # variables necesarias, sin valores (copiar a .env)
 └── .github/workflows/radar.yml   # ejecución diaria en GitHub Actions
 ```
+
+## Arquitectura (decidida en noviembre de 2026)
+
+- **Fuente de verdad:** los JSON de `ingesta/salida/`, versionados en git. Todo lo demás se regenera desde ellos.
+- **Base de datos: Supabase (Postgres).** Es la base "oficial" que lee la web.
+  - El esquema vive en `supabase/migrations/*.sql`, versionado. Se parte del modelo de `docs/modelo-datos.md` sin las tablas del canal (`episodio`, `afirmacion`, `afirmacion_fuente`).
+  - La carga la hace `ingesta/cargar_supabase.py` (solo librería estándar, API REST). El script llama a una función Postgres `cargar_dia(...)` que reemplaza cada día entero en una sola transacción, así que la carga es idempotente.
+  - RLS activado en todas las tablas, con una sola política: `SELECT` para `anon`. Nadie escribe desde fuera.
+- **SQLite local:** se mantiene como copia secundaria para trabajar sin conexión y para probar, sin las tablas del canal.
+- **Web: Next.js + TypeScript en `web/`, desplegada en Vercel.** Lee Supabase con la clave `anon` y regenera las páginas cada pocas horas (ISR). Páginas iniciales: inicio (último día), `/votaciones`, `/votaciones/[id]`, `/boe/[fecha]` y `/metodologia`.
+- **Secretos:** `SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY` van en `.env` (ignorado) y como secrets del repo de GitHub para el workflow. La clave `service_role` nunca va a Vercel ni al código. Vercel solo tiene `NEXT_PUBLIC_SUPABASE_URL` y `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
+- **Cuentas y nube:** las cuentas y proyectos de GitHub, Supabase y Vercel los crea Jorge a mano, y también introduce las claves. Antes de crear recursos, migrar datos, desplegar o borrar hay que pedirle permiso explícito.
+- **Orden de trabajo:** esquema → limpiar SQLite → carga (primero en local, luego contra Supabase) → cuentas → carga real → web en local → despliegue.
 
 ## Uso
 
 ```
 python ingesta/radar_diario.py --fecha 2026-09-30 --salida ingesta/salida
 python ingesta/cargar_db.py --fecha 2026-09-30
+python ingesta/cargar_supabase.py --fecha 2026-09-30   # necesita .env
+python ingesta/cargar_supabase.py --volcar carpeta/    # sin red: escribe lo que enviaría
 ```
 
-`radar_diario.py --dias N` procesa los N días anteriores a la fecha. El workflow diario procesa ayer y hoy.
+`radar_diario.py --dias N` y `cargar_supabase.py --dias N` procesan los N días que acaban en la fecha (por defecto, hoy). El workflow diario procesa ayer y hoy: descarga, commitea los JSON y, si el repo tiene los secrets `SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY`, carga Supabase.
 
 ## Fuentes y sus particularidades
 
@@ -59,7 +79,14 @@ Diciembre de 2026. La ingesta del BOE y de las votaciones del Pleno funciona y t
 
 Pendiente:
 - [ ] Definir el formato del informe diario en Markdown (contrato con el canal).
-- [ ] Decidir si `ingesta/db/radar.sqlite` se versiona en git o se regenera.
+- [x] `ingesta/db/radar.sqlite` no se versiona: se regenera desde los JSON.
+- [x] Esquema Postgres en `supabase/migrations/` y carga con `cargar_supabase.py` (probados en PGlite, aún no contra Supabase real).
+- [x] Quitar de `cargar_db.py` las tablas del canal.
+- [x] Paso de carga a Supabase en el workflow diario (se salta si faltan los secrets).
+- [ ] Crear el proyecto de Supabase, aplicar las migraciones y hacer la primera carga real.
+- [ ] Web en `web/` (Next.js) y despliegue en Vercel.
+- [x] Repo de GitHub público. Licencias: código MIT (`LICENSE`), datos CC BY 4.0 (`LICENSE-datos.md`).
+- [ ] Crear el repo en GitHub y subir `main` (pasos en `docs/puesta-en-marcha.md`).
 - [ ] Desglose de votaciones por llamamiento desde el Diario de Sesiones.
 - [ ] Datos de diputados y grupos (circunscripción, partido, nombre completo del grupo) desde Open Data.
-- [ ] Web e informes en PDF.
+- [ ] Informes en PDF.

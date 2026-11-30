@@ -21,7 +21,31 @@ Identificadores:
 - `diputado.id` = `<legislatura>-<Apellidos, Nombre>` (los JSON de votaciones no traen identificador propio).
 - `grupo.id` = `<legislatura>-<siglas>`, p. ej. `XV-GP`.
 
-> Nota: `cargar_db.py` crea todavía las tablas `episodio`, `afirmacion` y `afirmacion_fuente`, heredadas del diseño conjunto con el canal. Son del pipeline de vídeos, no del dataset, y se quitarán.
+> Nota: las tablas `episodio`, `afirmacion` y `afirmacion_fuente`, heredadas del diseño conjunto con el canal, ya no forman parte del dataset. `cargar_db.py` las borra (`DROP TABLE IF EXISTS`) si encuentra una base antigua que aún las tenga.
+
+## Postgres (Supabase): `supabase/migrations/`
+
+Es la base de datos que lee la web. El esquema exacto está en las migraciones (`0001_esquema.sql`…), que se aplican en orden. Contiene las mismas entidades que SQLite, **sin** `episodio`, `afirmacion` ni `afirmacion_fuente`, y con los mismos identificadores, de modo que ambas bases son intercambiables.
+
+Diferencias con SQLite:
+- Tipos nativos: `date` para las fechas, `boolean` para `desglose_disponible` y `asentimiento`, y `jsonb` para `iniciativa.fechas`. `fuente.id` es `bigint` autonumérico.
+- Valores cerrados con `CHECK`:
+  - `votacion.metodo` ∈ {`electronica`, `llamamiento`, `sin-json`}
+  - `votacion.mayoria` ∈ {`simple`, `absoluta`}
+  - `votacion.resultado` ∈ {`aprobada`, `rechazada`}
+  - `voto.sentido` ∈ {`si`, `no`, `abstencion`, `no_vota`}
+  - `fuente.tipo` ∈ {`boe`, `votacion`, `diario_sesiones`, `iniciativa`, `otra`}
+- Cada tabla tiene `cargado_en` (`timestamptz`), con la fecha en que la fila entró en la base. No es un dato de la fuente.
+- Vista `votacion_por_grupo`: cuenta los votos de cada grupo en cada votación (`si`, `no`, `abstencion`, `no_vota`) a partir de `voto`. Equivale al `por_grupo` de los JSON. Las votaciones sin desglose no aparecen en ella.
+
+Carga (`0002_cargar_dia.sql`):
+- `ingesta/normalizar.py` convierte cada carpeta `salida/AAAA-MM-DD/` en filas con la forma de estas tablas. Lo usan tanto `cargar_db.py` (SQLite) como `cargar_supabase.py` (Supabase), así que ambas bases reciben los mismos datos.
+- `cargar_supabase.py` envía esas filas, un día por llamada, a la función `cargar_dia(datos jsonb)` (`POST /rest/v1/rpc/cargar_dia`). La función borra las votaciones y disposiciones de ese día y vuelve a insertarlo todo en una sola transacción, así que es idempotente y nunca deja un día a medias.
+- Solo `service_role` puede ejecutar `cargar_dia`.
+
+Acceso:
+- RLS activado en todas las tablas. La única política es de lectura (`SELECT`) para los roles `anon` y `authenticated`, y además se les retiran los permisos de escritura.
+- Solo escribe la carga (`ingesta/cargar_supabase.py`), con la clave `service_role`, que se salta el RLS y nunca sale de `.env` ni de los secrets de GitHub.
 
 ## JSON diarios: `ingesta/salida/AAAA-MM-DD/`
 
