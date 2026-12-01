@@ -112,3 +112,135 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
 .paginacion { display: flex; gap: 1rem; justify-content: space-between; margin-top: 1.5rem; }
 .fuentes { font-size: 0.9rem; }
 .fuentes a { word-break: break-all; }
+
+/* ------------------------------------------------------------------------ */
+/* Mapa del Estado                                                           */
+/* ------------------------------------------------------------------------ */
+:root {
+  --leg: #3f6fa8;
+  --eje: #b06a2c;
+  --jud: #6b5aa6;
+  --otro: #6b6a66;
+  --c-eleccion: #2f7d4f;
+  --c-control: #b3402f;
+  --c-disolucion: #8a5a00;
+  --c-aprobacion: #1f6f8b;
+  --c-direccion: #7a7a74;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --leg: #7fa8dc;
+    --eje: #e0a066;
+    --jud: #a99be0;
+    --otro: #a3a19a;
+    --c-eleccion: #6cc08f;
+    --c-control: #e8806e;
+    --c-disolucion: #d9b450;
+    --c-aprobacion: #6cc3e0;
+    --c-direccion: #a3a19a;
+  }
+}
+
+main:has(.mapa) { max-width: 80rem; }
+
+.mapa-controles { display: flex; gap: 0.5rem; margin: 0.5rem 0 0.75rem; }
+.mapa-controles button,
+.chip {
+  font: inherit;
+  font-size: 0.875rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--linea);
+  background: var(--panel);
+  color: var(--texto);
+  cursor: pointer;
+}
+.mapa-controles button.activo { background: var(--texto); color: var(--fondo); border-color: var(--texto); }
+
+.leyenda { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
+.chip { display: inline-flex; align-items: center; gap: 0.4rem; opacity: 0.45; }
+.chip.on { opacity: 1; }
+.chip .n { color: var(--suave); font-variant-numeric: tabular-nums; }
+.punto { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 50%; background: currentColor; flex: none; }
+.cat-eleccion { color: var(--c-eleccion); }
+.cat-control { color: var(--c-control); }
+.cat-disolucion { color: var(--c-disolucion); }
+.cat-aprobacion { color: var(--c-aprobacion); }
+.cat-direccion { color: var(--c-direccion); }
+.chip.cat-eleccion, .chip.cat-control, .chip.cat-disolucion, .chip.cat-aprobacion, .chip.cat-direccion { color: var(--texto); }
+.chip .punto { color: inherit; }
+.chip.cat-eleccion .punto { background: var(--c-eleccion); }
+.chip.cat-control .punto { background: var(--c-control); }
+.chip.cat-disolucion .punto { background: var(--c-disolucion); }
+.chip.cat-aprobacion .punto { background: var(--c-aprobacion); }
+.chip.cat-direccion .punto { background: var(--c-direccion); }
+
+.mapa-cuerpo { display: grid; grid-template-columns: minmax(0, 1fr) 22rem; gap: 1.25rem; align-items: start; }
+@media (max-width: 900px) { .mapa-cuerpo { grid-template-columns: 1fr; } }
+.mapa-lienzo { background: var(--panel); border: 1px solid var(--linea); border-radius: 12px; overflow-x: auto; }
+.mapa-lienzo svg { display: block; width: 100%; min-width: 680px; height: auto; }
+.mapa-panel {
+  background: var(--panel);
+  border: 1px solid var(--linea);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  font-size: 0.92rem;
+  position: sticky;
+  top: 1rem;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+}
+@media (max-width: 900px) { .mapa-panel { position: static; max-height: none; } }
+.mapa-panel h2 { margin: 0.1rem 0 0.6rem; font-size: 1.15rem; }
+.mapa-panel h3 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--suave); margin: 1.1rem 0 0.4rem; }
+.mapa-panel ul { padding-left: 1.1rem; margin: 0; }
+.mapa-panel ul.rels { list-style: none; padding: 0; }
+.mapa-panel ul.rels li { display: flex; gap: 0.45rem; align-items: baseline; flex-wrap: wrap; padding: 0.2rem 0; }
+.mapa-panel ul.rels .punto { background: currentColor; position: relative; top: 0.05rem; }
+.mapa-panel blockquote {
+  margin: 0.5rem 0;
+  padding: 0.5rem 0.8rem;
+  border-left: 3px solid var(--linea);
+  font-style: italic;
+}
+.mapa-panel blockquote footer { font-style: normal; font-size: 0.8rem; margin-top: 0.3rem; }
+.texto-articulo { font-size: 0.85rem; color: var(--suave); white-space: pre-line; }
+.etiqueta-cat { font-size: 0.8rem; font-weight: 600; margin: 0; }
+button.enlace { font: inherit; background: none; border: 0; padding: 0; color: var(--acento); cursor: pointer; text-align: left; text-decoration: underline; text-underline-offset: 2px; }
+
+/* SVG */
+.red text, .arbol text { font-size: 13px; fill: var(--texto); }
+.banda { fill: none; stroke: var(--linea); stroke-dasharray: 4 4; }
+.banda.legislativo { fill: color-mix(in srgb, var(--leg) 6%, transparent); }
+.banda.ejecutivo { fill: color-mix(in srgb, var(--eje) 6%, transparent); }
+.banda.judicial { fill: color-mix(in srgb, var(--jud) 6%, transparent); }
+.bandas text { font-size: 12px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; fill: var(--suave); }
+
+.arista .trazo { fill: none; stroke: currentColor; stroke-width: 1.4; opacity: 0.4; transition: opacity 0.15s; }
+.red:has(.nodo.elegido) .arista:not(.atenuada) .trazo, .red:has(.arista.elegida) .arista.elegida .trazo { opacity: 1; stroke-width: 2.2; }
+.arista .zona { fill: none; stroke: transparent; stroke-width: 8; cursor: pointer; }
+.arista:hover .trazo, .arista.elegida .trazo { stroke-width: 3; opacity: 1; }
+.arista.atenuada .trazo { opacity: 0.08; }
+.relleno-eleccion { fill: var(--c-eleccion); }
+.relleno-control { fill: var(--c-control); }
+.relleno-disolucion { fill: var(--c-disolucion); }
+.relleno-aprobacion { fill: var(--c-aprobacion); }
+.relleno-direccion { fill: var(--c-direccion); }
+
+.nodo { cursor: pointer; }
+.nodo circle { fill: var(--panel); stroke-width: 3; }
+.nodo.poder-legislativo circle { stroke: var(--leg); }
+.nodo.poder-ejecutivo circle { stroke: var(--eje); }
+.nodo.poder-judicial circle { stroke: var(--jud); }
+.nodo.poder-otro circle { stroke: var(--otro); }
+.nodo.elegido circle { fill: currentColor; }
+.nodo.poder-legislativo.elegido circle { fill: var(--leg); }
+.nodo.poder-ejecutivo.elegido circle { fill: var(--eje); }
+.nodo.poder-judicial.elegido circle { fill: var(--jud); }
+.nodo.poder-otro.elegido circle { fill: var(--otro); }
+.nodo.elegido text { font-weight: 700; }
+.nodo.atenuado { opacity: 0.3; }
+.red .nodo text { paint-order: stroke; stroke: var(--panel); stroke-width: 4px; stroke-linejoin: round; }
+.nodo:focus-visible circle, .arista .zona:focus-visible { outline: none; stroke: var(--acento); }
+.arbol .enlaces path { fill: none; stroke: var(--linea); stroke-width: 1.5; }
+.nodo:focus, .arista .zona:focus { outline: none; }

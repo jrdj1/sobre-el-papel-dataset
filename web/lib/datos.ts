@@ -154,3 +154,55 @@ export async function fechaBoeVecina(fecha: string, sentido: "anterior" | "sigui
   );
   return filas[0]?.fecha ?? null;
 }
+
+// --------------------------------------------------------------------------
+// Estructura del Estado (migración 0003). Son pocas filas: se lee todo de una vez.
+// --------------------------------------------------------------------------
+
+type Fundamento = { norma_id: string; articulo: string; apartado: string | null; cita: string };
+
+export type Institucion = Fundamento & {
+  id: string;
+  nombre: string;
+  tipo: string;
+  poder: "legislativo" | "ejecutivo" | "judicial" | null;
+  ambito: string;
+  padre_id: string | null;
+  orden: number | null;
+  capa: number;
+};
+export type Funcion = Fundamento & { id: string; institucion_id: string; etiqueta: string };
+export type Relacion = Fundamento & { id: string; origen_id: string; destino_id: string; tipo: string; etiqueta: string };
+export type Cargo = Fundamento & { id: string; institucion_id: string; nombre: string; plazas: number | null };
+export type Precepto = { norma_id: string; articulo: string; titulo: string | null; texto: string; url: string };
+export type Norma = { id: string; titulo: string; rango: string | null; url: string };
+
+export type Estructura = {
+  instituciones: Institucion[];
+  funciones: Funcion[];
+  relaciones: Relacion[];
+  cargos: Cargo[];
+  preceptos: Precepto[];
+  normas: Norma[];
+};
+
+export async function estructura(): Promise<Estructura> {
+  "use cache";
+  cacheLife("hours");
+  const [instituciones, funciones, relaciones, cargos, preceptos, normas] = await Promise.all([
+    consultar<Institucion>("institucion?order=capa.asc,orden.asc"),
+    consultar<Funcion>("funcion?order=id.asc"),
+    consultar<Relacion>("relacion?order=id.asc"),
+    consultar<Cargo>("cargo?order=id.asc"),
+    consultar<Precepto>("precepto?select=norma_id,articulo,titulo,texto,url"),
+    consultar<Norma>("norma?select=id,titulo,rango,url"),
+  ]);
+  return {
+    instituciones: instituciones.filas,
+    funciones: funciones.filas,
+    relaciones: relaciones.filas,
+    cargos: cargos.filas,
+    preceptos: preceptos.filas,
+    normas: normas.filas,
+  };
+}

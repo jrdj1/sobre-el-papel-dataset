@@ -395,9 +395,15 @@ cita = "La iniciativa legislativa corresponde al Gobierno, al Congreso y al Sena
 
 [[funcion]]
 institucion = "gobierno"
-etiqueta = "Declara el estado de alarma y, con autorización del Congreso, el de excepción"
+etiqueta = "Declara el estado de alarma"
 art = "116.2"
 cita = "El estado de alarma será declarado por el Gobierno mediante decreto acordado en Consejo de Ministros"
+
+[[funcion]]
+institucion = "gobierno"
+etiqueta = "Declara el estado de excepción, previa autorización del Congreso"
+art = "116.3"
+cita = "El estado de excepción será declarado por el Gobierno mediante decreto acordado en Consejo de Ministros, previa autorización del Congreso de los Diputados."
 
 [[funcion]]
 institucion = "administracion-estado"

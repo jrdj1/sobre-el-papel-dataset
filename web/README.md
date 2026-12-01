@@ -8,4 +8,4 @@ npm install
 npm run dev                  # http://localhost:3000
 ```
 
-Páginas: `/` (lo último), `/votaciones`, `/votaciones/[id]`, `/boe/[fecha]` y `/metodologia`. Los datos se cachean una hora (`cacheLife("hours")`).
+Páginas: `/` (lo último), `/votaciones`, `/votaciones/[id]`, `/estado` (contrapesos y árbol de instituciones), `/boe/[fecha]` y `/metodologia`. Los datos se cachean una hora (`cacheLife("hours")`).

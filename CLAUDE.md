@@ -92,7 +92,7 @@ Pendiente:
 - [x] Quitar de `cargar_db.py` las tablas del canal.
 - [x] Paso de carga a Supabase en el workflow diario (se salta si faltan los secrets).
 - [x] Proyecto de Supabase creado (región UE), migraciones 0001 y 0002 aplicadas y primera carga real hecha el 30/11/2026 (30/09–02/10: 23 votaciones, 7.000 votos, 567 disposiciones; coincide con SQLite y con el `por_grupo` de los JSON).
-- [x] Web en `web/` (Next.js 16) funcionando en local contra Supabase: inicio, votaciones, detalle, BOE y metodología.
+- [x] Web en `web/` (Next.js 16) funcionando en local contra Supabase: inicio, votaciones, detalle, BOE, metodología y `/estado` (diagrama de contrapesos y árbol de instituciones con los artículos de la Constitución).
 - [ ] Visualizaciones (hemiciclo, afinidad, cohesión) y despliegue en Vercel.
 - [x] Repo de GitHub público. Licencias: código MIT (`LICENSE`), datos CC BY 4.0 (`LICENSE-datos.md`).
 - [x] Repo en GitHub: https://github.com/jrdj1/sobre-el-papel-dataset (público, `main` subido el 30/11/2026).
@@ -100,6 +100,6 @@ Pendiente:
 - [ ] Desglose de votaciones por llamamiento desde el Diario de Sesiones.
 - [ ] Datos de diputados y grupos (circunscripción, partido, nombre completo del grupo) desde Open Data.
 - [ ] Informes en PDF.
-- [x] Estructura del Estado, capa 1 (núcleo constitucional): 24 instituciones, 42 funciones, 60 relaciones y 11 cargos, cada uno con su cita literal validada contra el BOE. Probada en SQLite y PGlite y cargada en Supabase el 01/12/2026 (migraciones 0003 y 0004).
+- [x] Estructura del Estado, capa 1 (núcleo constitucional): 24 instituciones, 43 funciones, 60 relaciones y 11 cargos, cada uno con su cita literal validada contra el BOE. Probada en SQLite y PGlite y cargada en Supabase el 01/12/2026 (migraciones 0003 y 0004).
 - [ ] Estructura, capa 2: quién ocupa cada cargo (mandatos desde los nombramientos y ceses del BOE).
 - [ ] Estructura, capas 3-5: Administración General del Estado, comunidades autónomas y entidades locales.

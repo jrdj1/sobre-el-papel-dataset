@@ -18,6 +18,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </Link>
           <nav>
             <Link href="/votaciones">Votaciones</Link>
+            <Link href="/estado">Estado</Link>
             <Link href="/boe">BOE</Link>
             <Link href="/metodologia">Metodología</Link>
           </nav>
