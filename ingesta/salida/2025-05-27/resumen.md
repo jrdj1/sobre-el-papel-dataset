@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Socialista, Orgánica por la que se
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion114/20250527/Votacion002/VOT_20250527201601.json
 
 ## BOE del día
-292 disposiciones publicadas, 1 destacadas.
+293 disposiciones publicadas, 1 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/526/2025, de 20 de mayo, por la que, a propuesta del Departamento de Educación de la Comunidad Foral de Navarra, se nombra personal funcionario de carrera de los Cuerpos de Profesores de Enseñanza Secundaria, Profesores de Artes Plásticas y Diseño, y Profesores Especialistas en Sectores Singulares de Formación Profesional, a personas seleccionadas en los procedimientos selectivos convocados por Resolución 244/2022, de 3 de noviembre. ([BOE-A-2025-10415](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-10415))

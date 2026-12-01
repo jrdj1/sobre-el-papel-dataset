@@ -292,7 +292,7 @@ _Acuerdo de tramitación directa y en lectura única de la Proposición de Ley O
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion183/20260528/Votacion016/VOT_20260528125358.json
 
 ## BOE del día
-212 disposiciones publicadas, 36 destacadas.
+213 disposiciones publicadas, 36 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES**: Real Decreto 419/2026, de 27 de mayo, por el que se nombra Fiscal Jefa Inspectora de la Inspección Fiscal de la Fiscalía General del Estado a doña María José Osuna Cerezo. ([BOE-A-2026-11476](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-11476))

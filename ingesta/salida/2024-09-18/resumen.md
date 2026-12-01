@@ -132,7 +132,7 @@ _Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion060/20240918/Votacion007/VOT_20240919102655.json
 
 ## BOE del día
-199 disposiciones publicadas, 8 destacadas.
+202 disposiciones publicadas, 8 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN**: Real Decreto 927/2024, de 17 de septiembre, por el que se nombra Secretario General para la Unión Europea a don David Navarro García. ([BOE-A-2024-18626](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-18626))

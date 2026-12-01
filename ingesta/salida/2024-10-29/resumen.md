@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Popular en el Congreso, para garant
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion071/20241029/Votacion002/VOT_20241029212332.json
 
 ## BOE del día
-297 disposiciones publicadas, 6 destacadas.
+298 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **TRIBUNAL CONSTITUCIONAL**: Recurso de inconstitucionalidad n.º 7245-2024, contra los apartados 1 y 2 del artículo 12 de la Ley de la Comunidad Autónoma de La Rioja 13/2023, de 28 de diciembre, de medidas fiscales y administrativas para el año 2024. ([BOE-A-2024-22204](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-22204))

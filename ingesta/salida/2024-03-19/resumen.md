@@ -39,9 +39,10 @@ _Proposición de Ley del Grupo Parlamentario Junts per Catalunya, para mejorar l
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion031/20240319/Votacion002/VOT_20240319201819.json
 
 ## BOE del día
-297 disposiciones publicadas, 1 destacadas.
+301 disposiciones publicadas, 2 destacadas.
 
 ### Destacadas
+- **TRIBUNAL CONSTITUCIONAL**: Recurso de inconstitucionalidad n.º 1301-2024, contra los artículos 3, 10.2, 15.1.d), 15.1.e), 16, 17 y 18; disposición adicional tercera; disposición transitoria segunda.1; disposición final primera, apartados uno, tres y seis, y disposición final cuarta de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda. ([BOE-A-2024-5393](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-5393))
 - **MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA**: Resolución de 13 de marzo de 2024, de la Secretaría de Estado de Función Pública, por la que se corrigen errores en la de 14 de febrero de 2024, por la que se nombra personal funcionario de carrera, por el sistema general de acceso libre, del Cuerpo de Ingenieros Industriales del Estado. ([BOE-A-2024-5405](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-5405))
 
 ### Nombramientos y ceses (13)

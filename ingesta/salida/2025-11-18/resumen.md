@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Popular en el Congreso, para garant
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion147/20251118/Votacion002/VOT_20251118204741.json
 
 ## BOE del día
-335 disposiciones publicadas, 10 destacadas.
+336 disposiciones publicadas, 10 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE SANIDAD**: Corrección de errores del Real Decreto 969/2025, de 28 de octubre, por el que se establecen los criterios que definen los procesos irreversibles y de alta complejidad de cuidados que conforman el ámbito de aplicación de la Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible. ([BOE-A-2025-23279](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-23279))

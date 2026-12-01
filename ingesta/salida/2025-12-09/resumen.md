@@ -57,7 +57,7 @@ _Proposición de Ley del Sr. Rufián Romero y otros 23 Diputados, Orgánica de g
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion152/20251209/Votacion003/VOT_20251209205653.json
 
 ## BOE del día
-314 disposiciones publicadas, 7 destacadas.
+315 disposiciones publicadas, 7 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/1415/2025, de 2 de diciembre, por la que, a propuesta de la Consejería de Educación de la Comunidad de Castilla y León, se nombra personal funcionario de carrera de los Cuerpos de Profesores de Enseñanza Secundaria y Profesores Especialistas en Sectores Singulares de Formación Profesional a las personas seleccionadas en el procedimiento selectivo convocado por Orden EDU/1406/2023, de 4 de diciembre. ([BOE-A-2025-25045](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25045))

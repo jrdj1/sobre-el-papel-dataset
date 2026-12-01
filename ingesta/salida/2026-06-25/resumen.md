@@ -548,7 +548,7 @@ _Solicitud de la Comisión de Juventud e Infancia, de prórroga del plazo para l
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion191/20260625/Votacion030/VOT_20260625150832.json
 
 ## BOE del día
-245 disposiciones publicadas, 14 destacadas.
+246 disposiciones publicadas, 14 destacadas.
 
 ### Destacadas
 - **UNIVERSIDADES**: Resolución de 11 de junio de 2026, de la Universidad de Barcelona, por la que se nombra Profesora Titular de Universidad a doña Carmen Gómez Vaquero. ([BOE-A-2026-13768](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-13768))

@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Popular en el Congreso, Orgánica p
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion027/20240312/Votacion002/VOT_20240312204248.json
 
 ## BOE del día
-264 disposiciones publicadas, 12 destacadas.
+265 disposiciones publicadas, 12 destacadas.
 
 ### Destacadas
 - **COMUNIDAD AUTÓNOMA DEL PAÍS VASCO**: Ley 1/2024, de 8 de febrero, de Transición Energética y Cambio Climático. ([BOE-A-2024-4783](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-4783))

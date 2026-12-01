@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario VOX, Orgánica por la que se modifi
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion024/20240227/Votacion002/VOT_20240227205808.json
 
 ## BOE del día
-204 disposiciones publicadas, 4 destacadas.
+209 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE HACIENDA**: Resolución de 26 de febrero de 2024, de la Secretaría de Estado de Presupuestos y Gastos, por la que se dictan instrucciones complementarias para el pago al personal del sector público estatal de los atrasos correspondientes al incremento retributivo complementario del 0,5 por ciento vinculado a la evolución del PIB previsto en el artículo 19.Dos.2.b) de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023. ([BOE-A-2024-3736](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3736))

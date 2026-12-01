@@ -797,7 +797,7 @@ _Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion076/20241114/Votacion045/VOT_20241114151055.json
 
 ## BOE del día
-235 disposiciones publicadas, 22 destacadas.
+237 disposiciones publicadas, 22 destacadas.
 
 ### Destacadas
 - **JEFATURA DEL ESTADO**: Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa. ([BOE-A-2024-23630](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-23630))

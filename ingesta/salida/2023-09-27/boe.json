@@ -1,5 +1,15 @@
 [
   {
+    "id": "BOE-A-2023-20113",
+    "titulo": "Orden ETD/1066/2023, de 22 de septiembre, por la que se acuerda la emisión, acuñación y puesta en circulación de monedas de colección de 40 euro \"Mayoría de edad de Su Alteza Real la Princesa de Asturias\".",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "MINISTERIO DE ASUNTOS ECONÓMICOS Y TRANSFORMACIÓN DIGITAL",
+    "epigrafe": "Moneda metálica. Acuñación",
+    "url_pdf": "https://www.boe.es/boe/dias/2023/09/27/pdfs/BOE-A-2023-20113.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-20113"
+  },
+  {
     "id": "BOE-A-2023-20114",
     "titulo": "Resolución de 25 de septiembre de 2023, de la Subsecretaría, por la que se resuelve parcialmente la convocatoria de libre designación, efectuada por Resolución de 28 de julio de 2023.",
     "seccion": "2A",
@@ -1158,5 +1168,35 @@
     "epigrafe": null,
     "url_pdf": "https://www.boe.es/boe/dias/2023/09/27/pdfs/BOE-B-2023-27823.pdf",
     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2023-27823"
+  },
+  {
+    "id": "BOE-B-2023-27824",
+    "titulo": "COMUNIDAD DE REGANTES DE AGUILAS",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2023/09/27/pdfs/BOE-B-2023-27824.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2023-27824"
+  },
+  {
+    "id": "BOE-B-2023-27825",
+    "titulo": "COMUNIDAD DE REGANTES \"FUENTE DEL ARQUILLO\".",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2023/09/27/pdfs/BOE-B-2023-27825.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2023-27825"
+  },
+  {
+    "id": "BOE-B-2023-27826",
+    "titulo": "IMANTIA FUTURO, FI (FONDO ABSORBENTE) E IMANTIA FUTURO HEALTHY, FI (FONDO ABSORBIDO).",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2023/09/27/pdfs/BOE-B-2023-27826.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2023-27826"
   }
 ]

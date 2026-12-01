@@ -172,7 +172,7 @@ _Sin desglose en Open Data: el voto por diputado está en el Diario de Sesiones.
 Fuente: https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-20.PDF#page=22
 
 ## BOE del día
-234 disposiciones publicadas, 4 destacadas.
+236 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Acuerdo de 18 de enero de 2024, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se nombra Magistrada suplente para el año judicial 2023/2024, en el ámbito del Tribunal Superior de Justicia de Cataluña. ([BOE-A-2024-1696](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-1696))

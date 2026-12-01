@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Popular en el Congreso, para la rec
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion096/20250311/Votacion002/VOT_20250311203734.json
 
 ## BOE del día
-223 disposiciones publicadas, 1 destacadas.
+224 disposiciones publicadas, 1 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Acuerdo de 26 de febrero de 2025, del Pleno del Consejo General del Poder Judicial, por el que se nombra Jueza sustituta para el año judicial 2024/2025, en el ámbito del Tribunal Superior de Justicia de Castilla y León. ([BOE-A-2025-4757](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-4757))

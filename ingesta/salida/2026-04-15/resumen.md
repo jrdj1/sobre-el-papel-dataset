@@ -327,7 +327,7 @@ _Acuerdo de Sede entre el Reino de España y el Secretariado de la Unión por el
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion172/20260415/Votacion018/VOT_20260415133929.json
 
 ## BOE del día
-172 disposiciones publicadas, 13 destacadas.
+178 disposiciones publicadas, 13 destacadas.
 
 ### Destacadas
 - **JEFATURA DEL ESTADO**: Real Decreto-ley 9/2026, de 14 de abril, de medidas urgentes en materia de transporte. ([BOE-A-2026-8283](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-8283))

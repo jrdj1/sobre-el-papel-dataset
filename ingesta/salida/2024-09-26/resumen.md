@@ -173,7 +173,7 @@ _Solicitud de avocación por el Pleno de la Cámara de la deliberación y votaci
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion063/20240926/Votacion009/VOT_20240926161701.json
 
 ## BOE del día
-217 disposiciones publicadas, 7 destacadas.
+218 disposiciones publicadas, 7 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES**: Orden PJC/1020/2024, de 16 de septiembre, por la que se corrigen errores en la Orden PJC/748/2024, de 17 de julio, por la que se nombra personal funcionario de carrera del Cuerpo de Médicos Forenses a las personas que han superado el proceso selectivo, convocado por Orden JUS/1287/2022, de 27 de diciembre. ([BOE-A-2024-19290](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-19290))

@@ -21,7 +21,7 @@ _Proposición de Ley del Parlamento de Cataluña, de modificación de la prescri
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion074/20241112/Votacion002/VOT_20241112152835.json
 
 ## BOE del día
-314 disposiciones publicadas, 8 destacadas.
+316 disposiciones publicadas, 8 destacadas.
 
 ### Destacadas
 - **JEFATURA DEL ESTADO**: Real Decreto-ley 7/2024, de 11 de noviembre, por el que se adoptan medidas urgentes para el impulso del Plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024. ([BOE-A-2024-23422](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-23422))

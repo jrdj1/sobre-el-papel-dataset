@@ -832,7 +832,7 @@ _Dictamen de la Comisión del Estatuto de los Diputados sobre declaración de ac
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion052/20240627/Votacion046/VOT_20240627130419.json
 
 ## BOE del día
-191 disposiciones publicadas, 9 destacadas.
+192 disposiciones publicadas, 9 destacadas.
 
 ### Destacadas
 - **JEFATURA DEL ESTADO**: Real Decreto-ley 4/2024, de 26 de junio, por el que se prorrogan determinadas medidas para afrontar las consecuencias económicas y sociales derivadas de los conflictos en Ucrania y Oriente Próximo y se adoptan medidas urgentes en materia fiscal, energética y social. ([BOE-A-2024-12944](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12944))

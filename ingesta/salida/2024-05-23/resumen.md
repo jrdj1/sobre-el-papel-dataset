@@ -1103,7 +1103,7 @@ _Votación de la solicitud de avocación por el Pleno de la Cámara de la delibe
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion040/20240523/Votacion061/VOT_20240523141032.json
 
 ## BOE del día
-191 disposiciones publicadas, 5 destacadas.
+194 disposiciones publicadas, 5 destacadas.
 
 ### Destacadas
 - **MINISTERIO DEL INTERIOR**: Orden INT/482/2024, de 16 de mayo, por la que se nombra para el Mando de la 12.ª Zona de la Guardia Civil, Comunidad de Castilla y León (León) al General de Brigada don José Antonio Fernández de Luz de las Heras. ([BOE-A-2024-10334](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-10334))

@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Euskal Herria Bildu, sobre control 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion135/20251007/Votacion002/VOT_20251007214330.json
 
 ## BOE del día
-240 disposiciones publicadas, 6 destacadas.
+242 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/1087/2025, de 2 de octubre, por la que, a propuesta de la Consejería de Educación, Ciencia y Universidades de la Comunidad de Madrid, se nombra funcionaria de carrera del Cuerpo de Profesores de Escuelas Oficiales de Idiomas a doña Sonia Remiro Fondevilla. ([BOE-A-2025-19909](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-19909))

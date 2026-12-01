@@ -762,7 +762,7 @@ _Proposición de Ley del Parlamento de Cataluña, de modificación de algunas di
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion185/20260611/Votacion042/VOT_20260611145754.json
 
 ## BOE del día
-229 disposiciones publicadas, 5 destacadas.
+230 disposiciones publicadas, 5 destacadas.
 
 ### Destacadas
 - **PRESIDENCIA DEL GOBIERNO**: Real Decreto 476/2026, de 10 de junio, por el que se nombra Presidente de la Junta de Castilla y León a don Alfonso Fernández Mañueco. ([BOE-A-2026-12615](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-12615))

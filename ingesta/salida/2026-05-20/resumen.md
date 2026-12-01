@@ -239,7 +239,13 @@ _Tramitación como Proyecto de Ley por el procedimiento de urgencia del Real Dec
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion180/20260520/Votacion013/VOT_20260520142338.json
 
 ## BOE del día
-182 disposiciones publicadas, 0 destacadas.
+185 disposiciones publicadas, 1 destacadas.
+
+### Destacadas
+- **UNIVERSIDADES**: Resolución de 8 de mayo de 2026, de la Universidad de Vigo, por la que se nombra Profesor Titular de Universidad a don José Manuel Salgado Seara. ([BOE-A-2026-10820](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10820))
+
+### Nombramientos y ceses (1)
+- UNIVERSIDADES: Resolución de 8 de mayo de 2026, de la Universidad de Vigo, por la que se nombra Profesor Titular de Universidad a don José Manuel Salgado Seara.
 
 ---
 _Datos: BOE (boe.es/datosabiertos) y Congreso de los Diputados (Open Data)._

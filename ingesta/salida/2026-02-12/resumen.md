@@ -455,7 +455,7 @@ _Votación de la solicitud de avocación por el Pleno de la Cámara de la delibe
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion159/20260212/Votacion025/VOT_20260212114346.json
 
 ## BOE del día
-183 disposiciones publicadas, 13 destacadas.
+184 disposiciones publicadas, 13 destacadas.
 
 ### Destacadas
 - **JEFATURA DEL ESTADO**: Corrección de errores del Real Decreto-ley 1/2026, de 27 de enero, de ayudas a las víctimas de los accidentes ferroviarios de Adamuz (Córdoba) y Gélida (Barcelona). ([BOE-A-2026-3206](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3206))

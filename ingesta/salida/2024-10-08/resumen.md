@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Socialista, Orgánica por la que se
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion064/20241008/Votacion002/VOT_20241008205544.json
 
 ## BOE del día
-299 disposiciones publicadas, 3 destacadas.
+303 disposiciones publicadas, 3 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE DEFENSA**: Resolución 400/38401/2024, de 30 de septiembre, de la Subsecretaría, por la que se nombra personal estatutario fijo en plazas de la categoría de Titulado/a Especialista en la Red Hospitalaria de la Defensa. ([BOE-A-2024-20297](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-20297))

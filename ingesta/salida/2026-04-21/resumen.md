@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Socialista, de modificación de la 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion173/20260421/Votacion002/VOT_20260421201010.json
 
 ## BOE del día
-251 disposiciones publicadas, 7 destacadas.
+252 disposiciones publicadas, 7 destacadas.
 
 ### Destacadas
 - **TRIBUNAL CONSTITUCIONAL**: Recurso de inconstitucionalidad n.º 2331-2026, contra los artículos 7.2, 8.6, 9.2, 13.6, 23.1 y la disposición final segunda [que modifica la Ley 44/2002, de 22 de noviembre, de Medidas de Reforma del Sistema Financiero, en lo que se refiere a su punto Uno, que introduce los artículos 9 ter, apartado 2, y 29 septies, apartado 4, y a su punto Dos, que añade una letra e) a la disposición final tercera] de la Ley 10/2025, de 26 de diciembre, por la que se regulan los servicios de atención a la clientela. ([BOE-A-2026-8697](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-8697))

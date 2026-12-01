@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la pr
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion041/20240528/Votacion002/VOT_20240528203933.json
 
 ## BOE del día
-241 disposiciones publicadas, 1 destacadas.
+245 disposiciones publicadas, 1 destacadas.
 
 ### Destacadas
 - **JUNTA ELECTORAL CENTRAL**: Corrección de erratas de la Resolución de 24 de mayo de 2024, de la Presidencia de la Junta Electoral Central, de designación de los Vocales no judiciales de las Juntas Electorales Provinciales a los que se refiere el artículo 10.1.b) de la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General, en relación con las elecciones al Parlamento Europeo de 9 de junio de 2024. ([BOE-A-2024-10688](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-10688))

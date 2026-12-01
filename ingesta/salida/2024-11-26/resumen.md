@@ -21,7 +21,7 @@ _Proposición de Ley del Grupo Parlamentario VOX, para la garantía, a nivel est
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion080/20241126/Votacion003/VOT_20241126173408.json
 
 ## BOE del día
-264 disposiciones publicadas, 9 destacadas.
+267 disposiciones publicadas, 9 destacadas.
 
 ### Destacadas
 - **TRIBUNAL CONSTITUCIONAL**: Resolución de 19 de noviembre de 2024, de la Presidencia del Tribunal Constitucional, por la que se adjudica plaza de personal laboral, convocada por Resolución de 29 de abril de 2024. ([BOE-A-2024-24590](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-24590))

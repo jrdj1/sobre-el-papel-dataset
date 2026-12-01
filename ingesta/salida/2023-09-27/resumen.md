@@ -10,7 +10,7 @@ _Sin desglose en Open Data: el voto por diputado está en el Diario de Sesiones.
 Fuente: https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-5.PDF#page=41
 
 ## BOE del día
-116 disposiciones publicadas, 8 destacadas.
+120 disposiciones publicadas, 8 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE HACIENDA Y FUNCIÓN PÚBLICA**: Orden HFP/1068/2023, de 22 de septiembre, por la que se nombra personal funcionario de carrera, por el sistema de promoción interna, de la Escala de funcionarios de administración local con habilitación de carácter nacional, Subescala de Intervención-Tesorería, categoría Superior. ([BOE-A-2023-20116](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-20116))

@@ -57,7 +57,7 @@ _Votación de la enmienda a la totalidad de texto alternativo al Proyecto de Ley
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion067/20241015/Votacion003/VOT_20241015205434.json
 
 ## BOE del día
-338 disposiciones publicadas, 6 destacadas.
+341 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/1114/2024, de 8 de octubre, por la que, a propuesta de la Consejería de Educación y Empleo de la Comunidad Autónoma de La Rioja, se nombra personal funcionario de carrera de los Cuerpos de Profesores de Enseñanza Secundaria, Profesores de Escuelas Oficiales de Idiomas, Profesores Especialistas en Sectores Singulares de Formación Profesional, Profesores de Música y Artes Escénicas, Profesores de Artes Plásticas y Diseño, Maestros de Taller de Artes Plásticas y Diseño y Maestros, a las personas seleccionadas en los procedimientos selectivos extraordinarios de estabilización convocados por Resolución 166/2022, de 15 de noviembre. ([BOE-A-2024-21002](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21002))

@@ -1398,7 +1398,7 @@ _Acuerdo del Gobierno por el que se fijan los objetivos de estabilidad presupues
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion056/20240723/Votacion077/VOT_20240723221749.json
 
 ## BOE del día
-221 disposiciones publicadas, 6 destacadas.
+233 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **COMUNIDAD DE CASTILLA Y LEÓN**: Ley 6/2024, de 17 de junio, de modificación de la Ley 6/1994, de 19 de mayo, de Sanidad Animal de Castilla y León. ([BOE-A-2024-15101](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15101))

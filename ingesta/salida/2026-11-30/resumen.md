@@ -4,7 +4,7 @@
 _No hay votaciones publicadas para este día._
 
 ## BOE del día
-264 disposiciones publicadas, 17 destacadas.
+266 disposiciones publicadas, 17 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES**: Orden PJC/1280/2026, de 23 de noviembre, por la que se otorga destino y se modifica la Orden PJC/21/2025, de 9 de enero, por la que se nombra personal funcionario de carrera del Cuerpo Especial de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses. ([BOE-A-2026-25084](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25084))

@@ -75,7 +75,7 @@ _Proposición de reforma del Reglamento del Congreso de los Diputados._
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion003/20230921/Votacion004/VOT_20230921120100.json
 
 ## BOE del día
-133 disposiciones publicadas, 13 destacadas.
+135 disposiciones publicadas, 13 destacadas.
 
 ### Destacadas
 - **MINISTERIO DEL INTERIOR**: Orden INT/1040/2023, de 12 de septiembre, por la que se nombra Asesor de la Dirección Adjunta Operativa de la Dirección General de la Guardia Civil al General de Brigada don José Santiago Martín Gómez. ([BOE-A-2023-19763](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-19763))

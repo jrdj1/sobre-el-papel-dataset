@@ -2074,7 +2074,7 @@ _Proyecto de Ley de Movilidad Sostenible._
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion146/20251113/Votacion115/VOT_20251113131443.json
 
 ## BOE del día
-232 disposiciones publicadas, 8 destacadas.
+233 disposiciones publicadas, 8 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Acuerdo de 22 de octubre de 2025, del Pleno del Consejo General del Poder Judicial, por el que se nombra Letrado Titular del Gabinete Técnico al servicio del Tribunal Supremo, en el orden contencioso-administrativo. ([BOE-A-2025-22962](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-22962))

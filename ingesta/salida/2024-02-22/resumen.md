@@ -327,7 +327,7 @@ _Votación de la solicitud de avocación por el Pleno de la Cámara de la delibe
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion023/20240222/Votacion018/VOT_20240222110809.json
 
 ## BOE del día
-175 disposiciones publicadas, 9 destacadas.
+176 disposiciones publicadas, 9 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/144/2024, de 15 de febrero, por la que, a propuesta del Departamento de Educación de la Comunidad Autónoma de Cataluña, se nombra personal funcionario de carrera de los Cuerpos de Profesores de Enseñanza Secundaria, Profesores Técnicos de Formación Profesional y Maestros, a las personas seleccionadas en el procedimiento selectivo convocado por Resolución EDU/1/2019, de 2 de enero. ([BOE-A-2024-3375](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3375))

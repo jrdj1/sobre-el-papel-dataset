@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Socialista, sobre el derecho a otor
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion083/20241210/Votacion002/VOT_20241210202032.json
 
 ## BOE del día
-328 disposiciones publicadas, 13 destacadas.
+329 disposiciones publicadas, 13 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/1389/2024, de 3 de diciembre, por la que, a propuesta de la Consejería de Educación, Cultura, Universidades y Empleo de la Comunitat Valenciana, se nombra personal funcionario de carrera del Cuerpo de Catedráticos de Enseñanza Secundaria y Catedráticos de Escuelas Oficiales de Idiomas, a las personas seleccionadas en el procedimiento selectivo convocado por Orden 44/2022, de 25 de julio. ([BOE-A-2024-25689](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-25689))

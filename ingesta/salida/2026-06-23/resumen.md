@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario VOX, Orgánica por la que se modifi
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion189/20260623/Votacion002/VOT_20260623202728.json
 
 ## BOE del día
-235 disposiciones publicadas, 6 destacadas.
+237 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS**: Ley 3/2026, de 27 de mayo, de modificación de la Ley 10/2005, de 21 de junio, de puertos de las Illes Balears. ([BOE-A-2026-13575](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-13575))

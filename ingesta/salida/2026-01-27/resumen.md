@@ -57,7 +57,7 @@ _Tramitación como Proyecto de Ley por el procedimiento de urgencia del Real Dec
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion156/20260127/Votacion003/VOT_20260127153139.json
 
 ## BOE del día
-210 disposiciones publicadas, 8 destacadas.
+211 disposiciones publicadas, 8 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Real Decreto 47/2026, de 21 de enero, por el que se nombra Presidenta del Tribunal de Instancia de Cartagena a la Magistrada doña Teresa Álvarez Medina. ([BOE-A-2026-1922](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1922))

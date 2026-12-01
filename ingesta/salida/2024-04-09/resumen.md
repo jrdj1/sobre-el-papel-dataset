@@ -345,7 +345,7 @@ _Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion034/20240409/Votacion019/VOT_20240409210648.json
 
 ## BOE del día
-259 disposiciones publicadas, 5 destacadas.
+261 disposiciones publicadas, 5 destacadas.
 
 ### Destacadas
 - **UNIVERSIDADES**: Resolución de 26 de marzo de 2024, de la Universidad de Murcia, por la que se nombra Profesor Titular de Universidad a don Félix Zapata Arráez. ([BOE-A-2024-6956](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-6956))

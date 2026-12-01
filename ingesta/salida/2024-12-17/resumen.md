@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Socialista, de modificación del Re
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion086/20241217/Votacion002/VOT_20241217205721.json
 
 ## BOE del día
-301 disposiciones publicadas, 12 destacadas.
+304 disposiciones publicadas, 12 destacadas.
 
 ### Destacadas
 - **CORTES GENERALES**: Resolución de 12 de diciembre de 2024, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 7/2024, de 11 de noviembre, por el que se adoptan medidas urgentes para el impulso del Plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024. ([BOE-A-2024-26250](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26250))

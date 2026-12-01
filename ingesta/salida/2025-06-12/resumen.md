@@ -328,7 +328,7 @@ _Votación conjunta de las enmiendas a la totalidad de devolución al Proyecto d
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion118/20250612/Votacion018/VOT_20250612132301.json
 
 ## BOE del día
-201 disposiciones publicadas, 12 destacadas.
+202 disposiciones publicadas, 12 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Real Decreto 462/2025, de 9 de junio, por el que se nombra Presidenta de la Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia de Castilla y León, sede en Burgos, a doña María Begoña González García. ([BOE-A-2025-11818](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-11818))

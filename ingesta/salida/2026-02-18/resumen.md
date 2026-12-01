@@ -221,7 +221,7 @@ _Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion161/20260218/Votacion012/VOT_20260218141936.json
 
 ## BOE del día
-169 disposiciones publicadas, 10 destacadas.
+171 disposiciones publicadas, 10 destacadas.
 
 ### Destacadas
 - **TRIBUNAL CONSTITUCIONAL**: Cuestión de inconstitucionalidad n.º 8318-2025, en relación con el artículo 5.2 de la Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia. ([BOE-A-2026-3730](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3730))

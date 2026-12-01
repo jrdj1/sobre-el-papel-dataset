@@ -1012,7 +1012,7 @@ _Proposición de Ley Orgánica de reforma de la Ley Orgánica 10/1995, de 23 de 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion192/20260714/Votacion056/VOT_20260714202105.json
 
 ## BOE del día
-205 disposiciones publicadas, 9 destacadas.
+207 disposiciones publicadas, 9 destacadas.
 
 ### Destacadas
 - **COMUNIDAD AUTÓNOMA DEL PAÍS VASCO**: Ley 5/2026, de 25 de junio, de Medidas para la Normalización Lingüística, por la que se modifica la Ley 11/2022, de 1 de diciembre, de Empleo Público Vasco. ([BOE-A-2026-15303](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-15303))

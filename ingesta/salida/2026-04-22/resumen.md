@@ -309,7 +309,7 @@ _Moción consecuencia de interpelación urgente del Grupo Parlamentario Mixto (S
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion174/20260422/Votacion017/VOT_20260422152006.json
 
 ## BOE del día
-166 disposiciones publicadas, 6 destacadas.
+169 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **CORTES GENERALES**: Resolución de 15 de abril de 2026, conjunta de las Presidencias del Congreso de los Diputados y del Senado, por la que se nombra funcionaria del Cuerpo Técnico-Administrativo de las Cortes Generales, a la aspirante que ha superado la oposición, convocada por Resolución de 18 de marzo de 2025. ([BOE-A-2026-8794](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-8794))

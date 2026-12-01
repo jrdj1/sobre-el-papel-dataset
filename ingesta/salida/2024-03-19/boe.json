@@ -1,5 +1,15 @@
 [
   {
+    "id": "BOE-A-2024-5393",
+    "titulo": "Recurso de inconstitucionalidad n.º 1301-2024, contra los artículos 3, 10.2, 15.1.d), 15.1.e), 16, 17 y 18; disposición adicional tercera; disposición transitoria segunda.1; disposición final primera, apartados uno, tres y seis, y disposición final cuarta de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda.",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "TRIBUNAL CONSTITUCIONAL",
+    "epigrafe": "Recursos de inconstitucionalidad",
+    "url_pdf": "https://www.boe.es/boe/dias/2024/03/19/pdfs/BOE-A-2024-5393.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-5393"
+  },
+  {
     "id": "BOE-A-2024-5394",
     "titulo": "Acuerdo de 7 de marzo de 2024, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se resuelve el concurso, convocado por Acuerdo de 17 de agosto de 2023, en el Centro de Documentación Judicial.",
     "seccion": "2A",
@@ -2968,5 +2978,35 @@
     "epigrafe": null,
     "url_pdf": "https://www.boe.es/boe/dias/2024/03/19/pdfs/BOE-B-2024-9956.pdf",
     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-9956"
+  },
+  {
+    "id": "BOE-B-2024-9957",
+    "titulo": "ASOCIACIÓN ESPAÑOLA DE CODIFICACIÓN COMERCIAL.",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2024/03/19/pdfs/BOE-B-2024-9957.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-9957"
+  },
+  {
+    "id": "BOE-B-2024-9958",
+    "titulo": "FUNDACIÓN COCA-COLA.",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2024/03/19/pdfs/BOE-B-2024-9958.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-9958"
+  },
+  {
+    "id": "BOE-B-2024-9959",
+    "titulo": "PELAYO MUTUA DE SEGUROS Y REASEGUROS A PRIMA FIJA.",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2024/03/19/pdfs/BOE-B-2024-9959.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-9959"
   }
 ]

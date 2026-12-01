@@ -57,7 +57,7 @@ _Proposición del Sr. Álvaro Vidal y otros 20 Diputados, de reforma del Reglame
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion181/20260526/Votacion003/VOT_20260526210644.json
 
 ## BOE del día
-251 disposiciones publicadas, 2 destacadas.
+253 disposiciones publicadas, 2 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/505/2026, de 19 de mayo, por la que, a propuesta del Departamento de Educación de la Comunidad Foral de Navarra, se nombra funcionaria de carrera del Cuerpo de Profesores Técnicos de Formación Profesional a doña María Concepción Aguirre Martínez. ([BOE-A-2026-11325](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-11325))

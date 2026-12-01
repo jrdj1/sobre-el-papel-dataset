@@ -57,7 +57,7 @@ _Proposición de Ley del Grupo Parlamentario Socialista, por la que se modifica 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion102/20250325/Votacion003/VOT_20250325212233.json
 
 ## BOE del día
-239 disposiciones publicadas, 4 destacadas.
+242 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
 - **MINISTERIO FISCAL**: Decreto de 14 de marzo de 2025, del Fiscal General del Estado, por el que nombra Fiscal Delegada de Cooperación Internacional de la Fiscalía Provincial de Albacete a doña Nuria Tornero Tendero. ([BOE-A-2025-5928](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-5928))

@@ -968,7 +968,7 @@ _Sin desglose en Open Data: el voto por diputado está en el Diario de Sesiones.
 Fuente: https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-32.PDF#page=19
 
 ## BOE del día
-199 disposiciones publicadas, 18 destacadas.
+201 disposiciones publicadas, 18 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE**: Real Decreto 266/2024, de 13 de marzo, por el que se dispone el cese de doña María Cristina Tarrero Martos como Directora General de Programación Económica y Presupuestos. ([BOE-A-2024-4967](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-4967))

@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Vasco (EAJ-PNV), por la que se modi
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion094/20250225/Votacion002/VOT_20250225201647.json
 
 ## BOE del día
-229 disposiciones publicadas, 3 destacadas.
+231 disposiciones publicadas, 3 destacadas.
 
 ### Destacadas
 - **MINISTERIO DEL INTERIOR**: Resolución de 10 de febrero de 2025, de la Secretaría de Estado de Seguridad, por la que se nombra personal funcionario de carrera de la Policía Nacional, Escala Ejecutiva, segunda categoría, y se asciende a dicha escala y categoría a los/as Subinspectores/as que han superado el proceso selectivo. ([BOE-A-2025-3718](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-3718))

@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario VOX, de modificación de la Ley 7/1
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion092/20250218/Votacion002/VOT_20250218194308.json
 
 ## BOE del día
-289 disposiciones publicadas, 7 destacadas.
+291 disposiciones publicadas, 7 destacadas.
 
 ### Destacadas
 - **COMUNIDAD AUTÓNOMA DEL PRINCIPADO DE ASTURIAS**: Ley 7/2024, de 20 de diciembre, de Proyectos de Interés Estratégico. ([BOE-A-2025-3123](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-3123))

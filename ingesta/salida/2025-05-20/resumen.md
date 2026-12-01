@@ -166,7 +166,7 @@ _Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion112/20250520/Votacion009/VOT_20250520203922.json
 
 ## BOE del día
-238 disposiciones publicadas, 7 destacadas.
+244 disposiciones publicadas, 7 destacadas.
 
 ### Destacadas
 - **TRIBUNAL CONSTITUCIONAL**: Conflicto entre órganos constitucionales n.º 2764-2025, en relación con la publicación en el «Boletín Oficial del Estado» número 10, de 11 de enero de 2025, de la corrección de errores de la Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia, que afecta a la disposición final decimotercera por la que se modifica el anexo II.2, «Complemento de destino de los miembros de la Carrera Judicial», de la Ley 15/2003, de 26 de mayo, reguladora del régimen retributivo de las Carreras Judicial y Fiscal. ([BOE-A-2025-9914](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-9914))

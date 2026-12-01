@@ -134,7 +134,7 @@ Se vota en sus términos._
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion019/20240206/Votacion007/VOT_20240206213130.json
 
 ## BOE del día
-214 disposiciones publicadas, 3 destacadas.
+226 disposiciones publicadas, 3 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/85/2024, de 29 de enero, por la que, a propuesta de la Consejería de Educación y Universidades de la Comunidad Autónoma de las Illes Balears, en estimación de recurso, se nombra funcionaria de carrera del Cuerpo de Maestros a doña Maria del Mar Cabot Ripoll. ([BOE-A-2024-2206](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-2206))

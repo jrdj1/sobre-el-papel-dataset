@@ -489,7 +489,7 @@ _Votación de la solicitud de avocación por el Pleno de la Cámara de la delibe
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion132/20250917/Votacion027/VOT_20250917194054.json
 
 ## BOE del día
-207 disposiciones publicadas, 8 destacadas.
+210 disposiciones publicadas, 8 destacadas.
 
 ### Destacadas
 - **MINISTERIO DEL INTERIOR**: Real Decreto 827/2025, de 16 de septiembre, por el que se nombra Director General de Coordinación y Estudios a don Eugenio Pereiro Blanco. ([BOE-A-2025-18368](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-18368))

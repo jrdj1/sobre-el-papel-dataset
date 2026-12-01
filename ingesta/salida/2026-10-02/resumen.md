@@ -17,7 +17,7 @@ _Sin desglose en Open Data: el voto por diputado está en el Diario de Sesiones.
 Fuente: https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-210.PDF#page=63
 
 ## BOE del día
-156 disposiciones publicadas, 8 destacadas.
+158 disposiciones publicadas, 8 destacadas.
 
 ### Destacadas
 - **COMUNIDAD AUTÓNOMA DE ARAGÓN**: Decreto-ley 2/2026, de 29 de julio, del Gobierno de Aragón, por el que se aprueban medidas urgentes, entre el 10 y el 13 de agosto, para la prevención y anticipación de emergencias como consecuencia del eclipse total visible en Aragón el 12 de agosto de 2026. ([BOE-A-2026-20473](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20473))

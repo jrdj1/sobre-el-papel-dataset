@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Vasco (EAJ-PNV), Orgánica de refor
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion133/20250923/Votacion002/VOT_20250923211049.json
 
 ## BOE del día
-262 disposiciones publicadas, 6 destacadas.
+263 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Acuerdo de 10 de septiembre de 2025, del Pleno del Consejo General del Poder Judicial, por el que se nombra Juez sustituto para el año judicial 2025/2026, en el ámbito del Tribunal Superior de Justicia de Castilla y León. ([BOE-A-2025-18747](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-18747))

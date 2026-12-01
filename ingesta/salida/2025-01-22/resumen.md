@@ -82,7 +82,7 @@ _Sin desglose en Open Data: el voto por diputado está en el Diario de Sesiones.
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion089/20250122/Votacion005/VOT_20250122154430.json
 
 ## BOE del día
-220 disposiciones publicadas, 16 destacadas.
+221 disposiciones publicadas, 16 destacadas.
 
 ### Destacadas
 - **JEFATURA DEL ESTADO**: Corrección de errores del Real Decreto-ley 9/2024, de 23 de diciembre, por el que se adoptan medidas urgentes en materia económica, tributaria, de transporte y de Seguridad Social, y se prorrogan determinadas medidas para hacer frente a situaciones de vulnerabilidad social. ([BOE-A-2025-994](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-994))

@@ -57,7 +57,7 @@ _Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion175/20260428/Votacion003/VOT_20260428200330.json
 
 ## BOE del día
-261 disposiciones publicadas, 17 destacadas.
+262 disposiciones publicadas, 17 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Acuerdo de 22 de abril de 2026, del Pleno del Consejo General del Poder Judicial, por el que se nombra Juez sustituto para el año judicial 2025/2026, en el ámbito del Tribunal Superior de Justicia de Cataluña. ([BOE-A-2026-9198](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9198))

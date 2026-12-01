@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, de creación d
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion131/20250916/Votacion002/VOT_20250916211206.json
 
 ## BOE del día
-159 disposiciones publicadas, 6 destacadas.
+160 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **TRIBUNAL CONSTITUCIONAL**: Cuestión de inconstitucionalidad n.º 3107-2025, en relación con la disposición transitoria tercera, párrafo segundo, de la Ley Orgánica 8/2012, de 27 de diciembre, de medidas de eficiencia presupuestaria en la Administración de Justicia, por la que se modifica la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial. ([BOE-A-2025-18301](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-18301))

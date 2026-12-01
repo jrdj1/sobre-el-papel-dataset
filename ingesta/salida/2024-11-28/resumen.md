@@ -334,9 +334,10 @@ _Votación de la enmienda a la totalidad de texto alternativo a la Proposición 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion082/20241128/Votacion018/VOT_20241128143728.json
 
 ## BOE del día
-215 disposiciones publicadas, 3 destacadas.
+217 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
+- **COMUNIDAD AUTÓNOMA DE CANTABRIA**: Ley 1/2024, de 8 de noviembre, de Derogación de la Ley de Cantabria 8/2021, de 17 de noviembre, de Memoria Histórica y Democrática de Cantabria. ([BOE-A-2024-24767](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-24767))
 - **UNIVERSIDADES**: Resolución de 18 de noviembre de 2024, de la Universidad de Alcalá, por la que se nombra Profesora Titular de Universidad a doña Raquel Viaña Fernández. ([BOE-A-2024-24770](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-24770))
 - **UNIVERSIDADES**: Resolución de 20 de noviembre de 2024, de la Universidad de Murcia, por la que se nombra Profesora Titular de Universidad, con plaza vinculada, a doña Eva Abad Corpa. ([BOE-A-2024-24772](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-24772))
 - **JUNTA ELECTORAL CENTRAL**: Resolución de 21 de noviembre de 2024, de la Presidencia de la Junta Electoral Central, por la que se anuncia propuesta de designación de concejal del Ayuntamiento de Manganeses de la Lampreana (Zamora), en aplicación de lo previsto en el artículo 182.2 de la Ley Orgánica del Régimen Electoral General, de conformidad con lo dispuesto en el número 2 del apartado segundo de la Instrucción de la Junta Electoral Central de 10 de julio de 2003 sobre sustitución de cargos representativos locales. ([BOE-A-2024-24832](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-24832))

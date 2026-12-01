@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Socialista, sobre la reducción de 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion099/20250318/Votacion002/VOT_20250318201322.json
 
 ## BOE del día
-233 disposiciones publicadas, 2 destacadas.
+237 disposiciones publicadas, 2 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE HACIENDA**: Orden HAC/255/2025, de 10 de marzo, por la que se nombra Delegado de Economía y Hacienda en Burgos a don Mario Ruiz Lezcano. ([BOE-A-2025-5357](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-5357))

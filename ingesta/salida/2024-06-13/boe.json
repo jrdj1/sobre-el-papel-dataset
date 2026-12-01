@@ -550,6 +550,16 @@
     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12015"
   },
   {
+    "id": "BOE-B-2024-21792",
+    "titulo": "SECCIÓN DE ENJUICIAMIENTO",
+    "seccion": "4",
+    "seccion_nombre": "IV. Administración de Justicia",
+    "departamento": "TRIBUNAL DE CUENTAS",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2024/06/13/pdfs/BOE-B-2024-21792.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-21792"
+  },
+  {
     "id": "BOE-B-2024-21793",
     "titulo": "Anuncio de licitación de: Tribunal Constitucional. Objeto: Servicios de mantenimiento de los portales web del Tribunal Constitucional. Expediente: 2024/00340.",
     "seccion": "5A",
@@ -1888,5 +1898,35 @@
     "epigrafe": null,
     "url_pdf": "https://www.boe.es/boe/dias/2024/06/13/pdfs/BOE-B-2024-21926.pdf",
     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-21926"
+  },
+  {
+    "id": "BOE-B-2024-21927",
+    "titulo": "FUNDACION ADECCO.",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2024/06/13/pdfs/BOE-B-2024-21927.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-21927"
+  },
+  {
+    "id": "BOE-B-2024-21928",
+    "titulo": "FUNDACIÓN INSTITUTO CAMERAL PARA LA CREACIÓN Y DESARROLLO DE LA EMPRESA (FUNDACIÓN INCYDE).",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2024/06/13/pdfs/BOE-B-2024-21928.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-21928"
+  },
+  {
+    "id": "BOE-B-2024-21929",
+    "titulo": "IBERMUTUA, MUTUA COLABORADORA CON LA SEGURIDAD SOCIAL NÚM. 274.",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2024/06/13/pdfs/BOE-B-2024-21929.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-21929"
   }
 ]

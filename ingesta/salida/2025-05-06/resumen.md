@@ -57,7 +57,7 @@ _Acuerdo de tramitación directa y en lectura única del Proyecto de Ley Orgáni
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion107/20250506/Votacion003/VOT_20250506211455.json
 
 ## BOE del día
-214 disposiciones publicadas, 2 destacadas.
+236 disposiciones publicadas, 2 destacadas.
 
 ### Destacadas
 - **MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA**: Resolución de 24 de abril de 2025, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por el sistema general de acceso libre y promoción interna, del Cuerpo Superior de Técnicos Comerciales y Economistas del Estado. ([BOE-A-2025-8912](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-8912))

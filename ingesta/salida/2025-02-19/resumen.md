@@ -273,7 +273,7 @@ _Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion093/20250219/Votacion016/VOT_20250219135557.json
 
 ## BOE del día
-228 disposiciones publicadas, 10 destacadas.
+230 disposiciones publicadas, 10 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES**: Real Decreto 107/2025, de 18 de febrero, por el que se nombra Fiscal de la Unidad de Apoyo de la Fiscalía General del Estado a doña María Luisa García Iglesias. ([BOE-A-2025-3195](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-3195))

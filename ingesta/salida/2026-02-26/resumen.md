@@ -490,7 +490,7 @@ _Solicitud de la Comisión de Educación, Formación Profesional y Deportes, de 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion164/20260226/Votacion027/VOT_20260226153435.json
 
 ## BOE del día
-251 disposiciones publicadas, 4 destacadas.
+252 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
 - **UNIVERSIDADES**: Resolución de 16 de febrero de 2026, de la Universidad Rey Juan Carlos, por la que se nombra Profesora Titular de Universidad a doña María Teresa Expósito Espinosa. ([BOE-A-2026-4385](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-4385))

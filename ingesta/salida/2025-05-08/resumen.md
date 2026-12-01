@@ -328,7 +328,7 @@ _Solicitud de la Comisión de Igualdad, de prórroga de seis meses del plazo par
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion109/20250508/Votacion018/VOT_20250508130810.json
 
 ## BOE del día
-186 disposiciones publicadas, 2 destacadas.
+189 disposiciones publicadas, 2 destacadas.
 
 ### Destacadas
 - **MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA**: Resolución de 30 de abril de 2025, de la Secretaría de Estado de Función Pública, por la que, en estimación de recurso, se modifica la de 3 de julio de 2024, por la que se nombra personal funcionario de carrera, por el sistema general de acceso libre, en el Cuerpo General Administrativo de la Administración del Estado. ([BOE-A-2025-9065](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-9065))

@@ -453,7 +453,7 @@ _Votación de la enmienda a la totalidad de texto alternativo a la Proposición 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion049/20240620/Votacion025/VOT_20240620132747.json
 
 ## BOE del día
-179 disposiciones publicadas, 2 destacadas.
+182 disposiciones publicadas, 2 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Acuerdo de 13 de junio de 2024, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se nombra Magistrado suplente para el año judicial 2023/2024, en el ámbito del Tribunal Superior de Justicia de Illes Balears. ([BOE-A-2024-12505](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12505))

@@ -1260,6 +1260,16 @@
     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-23755"
   },
   {
+    "id": "BOE-B-2024-41276",
+    "titulo": "VALENCIA",
+    "seccion": "4",
+    "seccion_nombre": "IV. Administración de Justicia",
+    "departamento": "JUZGADOS DE LO MERCANTIL",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2024/11/14/pdfs/BOE-B-2024-41276.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-41276"
+  },
+  {
     "id": "BOE-B-2024-41277",
     "titulo": "Anuncio de formalización de contratos de: Junta de Contratación de la Secretaría de Estado de Justicia. Objeto: Renovación del licenciamiento de la Plataforma LowCode de Gestión de Casos en modalidad Software as a Service en la nube. Expediente: ASU/2024/076.",
     "seccion": "5A",
@@ -2348,5 +2358,15 @@
     "epigrafe": null,
     "url_pdf": "https://www.boe.es/boe/dias/2024/11/14/pdfs/BOE-B-2024-41385.pdf",
     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-41385"
+  },
+  {
+    "id": "BOE-B-2024-41386",
+    "titulo": "ILUSTRE COLEGIO NOTARIAL DE MADRID",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2024/11/14/pdfs/BOE-B-2024-41386.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-41386"
   }
 ]

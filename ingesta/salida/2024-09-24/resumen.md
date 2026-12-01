@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Mixto, Orgánica para el impulso de
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion061/20240924/Votacion002/VOT_20240924203511.json
 
 ## BOE del día
-311 disposiciones publicadas, 1 destacadas.
+313 disposiciones publicadas, 1 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/1009/2024, de 19 de septiembre, por la que, a propuesta de la Consejería de Educación de la Comunidad de Castilla y León, en ejecución de sentencia, se nombra funcionaria de carrera del Cuerpo de Profesores de Enseñanza Secundaria a doña María Teresa Abad Rojo. ([BOE-A-2024-19073](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-19073))

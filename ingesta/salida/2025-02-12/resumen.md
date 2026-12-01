@@ -328,7 +328,7 @@ _Solicitud de la Comisión de Sanidad, de prórroga del plazo para la conclusió
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion091/20250212/Votacion018/VOT_20250212154053.json
 
 ## BOE del día
-199 disposiciones publicadas, 7 destacadas.
+201 disposiciones publicadas, 7 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Real Decreto 67/2025, de 28 de enero, por el que se nombra Decano de los Juzgados de Terrassa (Barcelona) al Magistrado don Jordi Álvarez Morales. ([BOE-A-2025-2579](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2579))

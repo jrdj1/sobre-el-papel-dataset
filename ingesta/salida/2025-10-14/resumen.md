@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de Concilia
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion137/20251014/Votacion002/VOT_20251014202758.json
 
 ## BOE del día
-248 disposiciones publicadas, 2 destacadas.
+252 disposiciones publicadas, 2 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/1133/2025, de 8 de octubre, por la que, a propuesta de la Consejería de Educación de la Comunidad de Castilla y León, en ejecución de sentencia, se nombra personal funcionario de carrera del Cuerpo de Catedráticos de Enseñanza Secundaria a personas seleccionadas en el procedimiento selectivo convocado por Orden EDU/110/2020, de 10 de febrero. ([BOE-A-2025-20508](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-20508))

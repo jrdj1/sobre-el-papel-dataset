@@ -491,7 +491,7 @@ _Acuerdo de extradición entre el Reino de España y la República Árabe de Egi
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion188/20260618/Votacion027/VOT_20260618162257.json
 
 ## BOE del día
-239 disposiciones publicadas, 9 destacadas.
+240 disposiciones publicadas, 9 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Real Decreto 479/2026, de 10 de junio, por el que se nombra Presidente de la Sala de lo Social del Tribunal Superior de Justicia de Illes Balears a don Alejandro Roa Nonide. ([BOE-A-2026-13205](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-13205))

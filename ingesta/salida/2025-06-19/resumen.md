@@ -192,7 +192,7 @@ _Solicitud de la Comisión de Juventud e Infancia, de prórroga del plazo para l
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion121/20250619/Votacion010/VOT_20250619120748.json
 
 ## BOE del día
-238 disposiciones publicadas, 12 destacadas.
+239 disposiciones publicadas, 12 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Real Decreto 475/2025, de 17 de junio, por el que se nombra Vocal Togado del Tribunal Militar Territorial Quinto de Santa Cruz de Tenerife al Comandante Auditor don Juan José Germes García. ([BOE-A-2025-12419](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-12419))

@@ -327,7 +327,7 @@ _Acuerdo del Gobierno por el que se fijan los objetivos de estabilidad presupues
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion151/20251127/Votacion018/VOT_20251127124111.json
 
 ## BOE del día
-237 disposiciones publicadas, 13 destacadas.
+240 disposiciones publicadas, 13 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL**: Real Decreto 1065/2025, de 26 de noviembre, por el que se desarrolla el régimen del contrato formativo, previsto en el artículo 11 del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre. ([BOE-A-2025-24011](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24011))

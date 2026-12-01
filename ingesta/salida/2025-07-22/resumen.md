@@ -347,7 +347,7 @@ _Tramitación como Proyecto de Ley por el procedimiento de urgencia del Real Dec
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion128/20250722/Votacion019/VOT_20250722200833.json
 
 ## BOE del día
-216 disposiciones publicadas, 1 destacadas.
+219 disposiciones publicadas, 1 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/777/2025, de 12 de julio, por la que, a propuesta del Departamento de Educación y Formación Profesional de la Comunidad Autónoma de Cataluña, se nombra personal funcionario de carrera de los Cuerpos de Profesores de Enseñanza Secundaria, Profesores de Escuelas Oficiales de Idiomas, Profesores Técnicos de Formación Profesional, Profesores de Artes Plásticas y Diseño, Maestros de Taller de Artes Plásticas y Diseño y Maestros, a las personas seleccionadas en los procedimientos selectivos convocados por Resolución EDU/2563/2022, de 16 de agosto. ([BOE-A-2025-15145](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-15145))

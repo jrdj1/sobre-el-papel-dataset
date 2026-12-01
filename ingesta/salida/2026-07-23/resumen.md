@@ -366,7 +366,7 @@ Se votan los objetivos de estabilidad presupuestaria y de deuda pública propues
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion193/20260723/Votacion020/VOT_20260723212002.json
 
 ## BOE del día
-179 disposiciones publicadas, 8 destacadas.
+184 disposiciones publicadas, 8 destacadas.
 
 ### Destacadas
 - **COMUNIDAD DE MADRID**: Ley 3/2026, de 30 de junio, de Apoyo a la Empresa Familiar. ([BOE-A-2026-16019](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16019))

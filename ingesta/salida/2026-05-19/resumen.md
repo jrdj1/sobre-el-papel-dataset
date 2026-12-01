@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Socialista, Orgánica para la modif
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion179/20260519/Votacion002/VOT_20260519203504.json
 
 ## BOE del día
-286 disposiciones publicadas, 9 destacadas.
+287 disposiciones publicadas, 9 destacadas.
 
 ### Destacadas
 - **MINISTERIO FISCAL**: Decreto de 6 de marzo de 2026, de la Fiscal General del Estado, por el que se nombra Fiscal Delegada de Delitos Económicos en la Fiscalía Provincial de Guadalajara a doña Ana Isabel Pérez González. ([BOE-A-2026-10750](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10750))

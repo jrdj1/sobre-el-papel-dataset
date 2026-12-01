@@ -1,5 +1,25 @@
 [
   {
+    "id": "BOE-A-2025-20002",
+    "titulo": "Real Decreto 905/2025, de 7 de octubre, por el que se modifican el Real Decreto 640/2021, de 27 de julio, de creación, reconocimiento y autorización de universidades y centros universitarios, y acreditación institucional de centros universitarios; el Real Decreto 1509/2008, de 12 de septiembre, por el que se regula el Registro de Universidades, Centros y Títulos; el Real Decreto 1002/2010, de 5 de agosto, sobre expedición de títulos universitarios oficiales; y el Real Decreto 822/2021, de 28 de septiembre, por el que se establece la organización de las enseñanzas universitarias y del procedimiento de aseguramiento de su calidad.",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+    "epigrafe": "Universidades",
+    "url_pdf": "https://www.boe.es/boe/dias/2025/10/08/pdfs/BOE-A-2025-20002.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-20002"
+  },
+  {
+    "id": "BOE-A-2025-20003",
+    "titulo": "Real Decreto 906/2025, de 7 de octubre, por el que se regula la concesión directa de subvenciones a entidades relacionadas con la investigación y el conocimiento.",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+    "epigrafe": "Subvenciones",
+    "url_pdf": "https://www.boe.es/boe/dias/2025/10/08/pdfs/BOE-A-2025-20003.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-20003"
+  },
+  {
     "id": "BOE-A-2025-20004",
     "titulo": "Resolución 430/38442/2025, de 29 de septiembre, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución 400/38316/2025, de 8 de julio.",
     "seccion": "2A",
@@ -1888,5 +1908,15 @@
     "epigrafe": null,
     "url_pdf": "https://www.boe.es/boe/dias/2025/10/08/pdfs/BOE-B-2025-36341.pdf",
     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2025-36341"
+  },
+  {
+    "id": "BOE-B-2025-36342",
+    "titulo": "MUTUAFONDO DINERO, FI (FONDO ABSORBENTE) MUTUAFONDO 2025 II, FI (FONDO ABSORBIDO).",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2025/10/08/pdfs/BOE-B-2025-36342.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2025-36342"
   }
 ]

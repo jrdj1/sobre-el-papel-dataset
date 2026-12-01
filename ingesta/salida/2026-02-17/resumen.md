@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario VOX, Orgánica para la protección 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion160/20260217/Votacion002/VOT_20260217203204.json
 
 ## BOE del día
-257 disposiciones publicadas, 9 destacadas.
+262 disposiciones publicadas, 9 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Real Decreto 120/2026, de 11 de febrero, por el que se nombra Presidente de la Sala de lo Social del Tribunal Superior de Justicia de Andalucía, Ceuta y Melilla, sede Málaga, a don Manuel Martín Hernández-Carrillo. ([BOE-A-2026-3636](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3636))

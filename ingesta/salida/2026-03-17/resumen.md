@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Popular en el Congreso, Orgánica d
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion165/20260317/Votacion002/VOT_20260317205749.json
 
 ## BOE del día
-257 disposiciones publicadas, 4 destacadas.
+259 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE DEFENSA**: Real Decreto 202/2026, de 13 de marzo, por el que se nombra Jefe del Mando de Apoyo Logístico del Ejército del Aire y del Espacio al Teniente General del Cuerpo General del Ejército del Aire y del Espacio don Carlos Pérez Martínez. ([BOE-A-2026-6233](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6233))

@@ -75,10 +75,14 @@ _Tramitación como Proyecto de Ley por el procedimiento de urgencia del Real Dec
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion129/20250909/Votacion004/VOT_20250909221803.json
 
 ## BOE del día
-239 disposiciones publicadas, 1 destacadas.
+241 disposiciones publicadas, 2 destacadas.
 
 ### Destacadas
 - **COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA**: Ley 3/2025, de 6 de junio, de determinación de la representatividad de las organizaciones profesionales agrarias en Castilla-La Mancha. ([BOE-A-2025-17857](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-17857))
+- **MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA**: Resolución de 4 de septiembre de 2025, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por el sistema general de acceso libre, del Cuerpo de Observadores de Meteorología del Estado. ([BOE-A-2025-17858](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-17858))
+
+### Nombramientos y ceses (1)
+- MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA: Resolución de 4 de septiembre de 2025, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por el sistema general de acceso libre, del Cuerpo de Observadores de Meteorología del Estado.
 
 ---
 _Datos: BOE (boe.es/datosabiertos) y Congreso de los Diputados (Open Data)._

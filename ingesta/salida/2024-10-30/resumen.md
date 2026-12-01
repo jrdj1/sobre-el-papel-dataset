@@ -39,7 +39,7 @@ _Tramitación como Proyecto de Ley por el procedimiento de urgencia del Real Dec
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion073/20241030/Votacion002/VOT_20241030123352.json
 
 ## BOE del día
-220 disposiciones publicadas, 4 destacadas.
+223 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/1190/2024, de 22 de octubre, por la que, a propuesta de la Consejería de Educación de la Comunidad de Castilla y León, se nombra personal funcionario de carrera del Cuerpo de Maestros, a aspirantes seleccionados en los procedimientos selectivos convocados por Orden EDU/147/2022, de 24 de febrero. ([BOE-A-2024-22317](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-22317))

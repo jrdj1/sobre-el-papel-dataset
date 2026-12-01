@@ -1929,7 +1929,7 @@ _Propuesta de la Comisión de Juventud e Infancia, de creación de una Subcomisi
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion088/20241219/Votacion107/VOT_20241219162909.json
 
 ## BOE del día
-256 disposiciones publicadas, 11 destacadas.
+257 disposiciones publicadas, 11 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE SANIDAD**: Resolución de 11 de diciembre de 2024, del Instituto Nacional de Gestión Sanitaria, por la que se nombra a personal estatutario fijo en plazas de la categoría de Pinche. ([BOE-A-2024-26490](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26490))

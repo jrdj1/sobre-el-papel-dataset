@@ -266,7 +266,7 @@ _Solicitud de los Grupos Parlamentarios Popular en el Congreso, Socialista y Plu
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion013/20231219/Votacion014/VOT_20231219233133.json
 
 ## BOE del día
-276 disposiciones publicadas, 16 destacadas.
+278 disposiciones publicadas, 16 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE HACIENDA Y FUNCIÓN PÚBLICA**: Resolución de 12 de diciembre de 2023, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por el sistema de promoción interna, de la Escala de Titulados de Escuelas Técnicas de Grado Medio de Organismos Autónomos del Ministerio de Medio Ambiente. ([BOE-A-2023-25633](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25633))

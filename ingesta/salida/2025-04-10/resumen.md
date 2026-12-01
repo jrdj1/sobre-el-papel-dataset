@@ -383,7 +383,7 @@ _Votación de la solicitud de avocación por el Pleno de la Cámara de la delibe
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion106/20250410/Votacion021/VOT_20250410155202.json
 
 ## BOE del día
-229 disposiciones publicadas, 7 destacadas.
+232 disposiciones publicadas, 7 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES**: Real Decreto 274/2025, de 9 de abril, por el que se nombra Director General de Gestión Migratoria a don Santiago Antonio Yerga Cobos. ([BOE-A-2025-7197](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7197))

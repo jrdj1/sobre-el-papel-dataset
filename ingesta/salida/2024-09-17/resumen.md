@@ -57,7 +57,7 @@ _Proyecto de Ley Orgánica por la que se modifica la Ley Orgánica 7/2014, de 12
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion059/20240917/Votacion003/VOT_20240917204419.json
 
 ## BOE del día
-325 disposiciones publicadas, 8 destacadas.
+326 disposiciones publicadas, 8 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES**: Corrección de errores en la Orden ISM/812/2024, de 26 de julio, por la que se modifica la Orden ISM/386/2024, de 29 de abril, por la que se regula la suscripción de convenio especial con la Seguridad Social a efectos del cómputo de la cotización por los períodos de prácticas formativas y de prácticas académicas externas reguladas en la disposición adicional quincuagésima segunda del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre, realizadas con anterioridad a su fecha de entrada en vigor. ([BOE-A-2024-18531](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-18531))

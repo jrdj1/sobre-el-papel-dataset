@@ -118,10 +118,16 @@ def parsear_boe(datos: dict) -> list[dict]:
             nombre_seccion = seccion.get("nombre", "")
             for depto in _como_lista(seccion.get("departamento")):
                 nombre_depto = depto.get("nombre", "")
-                # Los items cuelgan del departamento o de sus epígrafes.
-                grupos = [(None, depto)] + [
-                    (ep.get("nombre"), ep) for ep in _como_lista(depto.get("epigrafe"))
-                ]
+                # Los items cuelgan del departamento o de sus epígrafes. A veces el
+                # sumario mete esos epígrafes e items dentro de una clave "texto"
+                # (p. ej. el BOE extraordinario 312 del 29/12/2023).
+                grupos = []
+                for base in (depto, depto.get("texto") if isinstance(depto.get("texto"), dict) else None):
+                    if base is None:
+                        continue
+                    grupos += [(None, base)] + [
+                        (ep.get("nombre"), ep) for ep in _como_lista(base.get("epigrafe"))
+                    ]
                 for epigrafe, contenedor in grupos:
                     for item in _como_lista(contenedor.get("item")):
                         disposiciones.append({

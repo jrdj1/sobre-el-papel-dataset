@@ -4,7 +4,7 @@
 _No hay votaciones publicadas para este día._
 
 ## BOE del día
-255 disposiciones publicadas, 6 destacadas.
+258 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA**: Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por el sistema general de acceso libre, en la Escala de Titulados Superiores de Organismos Autónomos del Ministerio de Industria, Comercio y Turismo, especialidad de Propiedad Industrial. ([BOE-A-2026-25193](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25193))

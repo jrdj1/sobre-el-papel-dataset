@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Vasco (EAJ-PNV), Orgánica de refor
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion162/20260224/Votacion002/VOT_20260224201928.json
 
 ## BOE del día
-201 disposiciones publicadas, 3 destacadas.
+206 disposiciones publicadas, 3 destacadas.
 
 ### Destacadas
 - **MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA**: Resolución de 17 de febrero de 2026, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por el sistema general de acceso libre, en la Escala de Médicos Inspectores del Cuerpo de Inspección Sanitaria de la Administración de la Seguridad Social. ([BOE-A-2026-4239](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-4239))

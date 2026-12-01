@@ -239,7 +239,7 @@ _Moción consecuencia de interpelación urgente del Grupo Parlamentario Popular 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion103/20250326/Votacion013/VOT_20250326194447.json
 
 ## BOE del día
-195 disposiciones publicadas, 14 destacadas.
+199 disposiciones publicadas, 14 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Real Decreto 223/2025, de 25 de marzo, por el que se nombra Presidente de la Audiencia Nacional a don Juan Manuel Fernández Martínez. ([BOE-A-2025-6005](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-6005))

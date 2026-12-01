@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de modifica
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion110/20250513/Votacion002/VOT_20250513201842.json
 
 ## BOE del día
-294 disposiciones publicadas, 7 destacadas.
+297 disposiciones publicadas, 7 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/455/2025, de 24 de abril, por la que, a propuesta de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes de la Comunidad Autónoma de Canarias, se nombra personal funcionario de carrera del Cuerpo de Profesores de Enseñanza Secundaria, a personas funcionarias de carrera del Cuerpo, a extinguir, de Profesores Técnicos de Formación Profesional, que han sido integradas en virtud del procedimiento convocado por Resolución de 17 de febrero de 2023. ([BOE-A-2025-9279](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-9279))

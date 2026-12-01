@@ -457,7 +457,7 @@ _Tramitación como Proyecto de Ley por el procedimiento de urgencia del Real Dec
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion046/20240613/Votacion025/VOT_20240613125237.json
 
 ## BOE del día
-189 disposiciones publicadas, 3 destacadas.
+193 disposiciones publicadas, 3 destacadas.
 
 ### Destacadas
 - **UNIVERSIDADES**: Resolución de 3 de junio de 2024, de la Universidad de Barcelona, por la que se nombra Profesor Titular de Universidad a don Jordi Bonet Martí. ([BOE-A-2024-11968](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-11968))

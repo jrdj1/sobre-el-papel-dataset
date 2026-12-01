@@ -1,5 +1,15 @@
 [
   {
+    "id": "BOE-A-2026-11320",
+    "titulo": "Real Decreto 399/2026, de 25 de mayo, por el que se modifica el Reglamento de especialidades fundamentales de las Fuerzas Armadas, aprobado por Real Decreto 711/2010, de 28 de mayo, y el Real Decreto 240/2013, de 5 de abril, por el que se aprueba el Estatuto del personal del Centro Nacional de Inteligencia.",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "MINISTERIO DE DEFENSA",
+    "epigrafe": "Fuerzas Armadas",
+    "url_pdf": "https://www.boe.es/boe/dias/2026/05/26/pdfs/BOE-A-2026-11320.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-11320"
+  },
+  {
     "id": "BOE-A-2026-11321",
     "titulo": "Acuerdo de 19 de mayo de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se resuelve el concurso, convocado por Acuerdo de 24 de marzo de 2026, en la Gerencia.",
     "seccion": "2A",
@@ -2508,5 +2518,15 @@
     "epigrafe": null,
     "url_pdf": "https://www.boe.es/boe/dias/2026/05/26/pdfs/BOE-B-2026-17320.pdf",
     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-17320"
+  },
+  {
+    "id": "BOE-B-2026-17321",
+    "titulo": "NOTARÍA DE MARÍA DEL CARMEN MADRIGAL HERNÁNDEZ",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2026/05/26/pdfs/BOE-B-2026-17321.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-17321"
   }
 ]

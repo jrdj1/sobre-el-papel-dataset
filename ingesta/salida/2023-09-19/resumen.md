@@ -41,7 +41,7 @@ _Acuerdo de tramitación directa y en lectura única de la Proposición de refor
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion002/20230919/Votacion002/VOT_20230919152013.json
 
 ## BOE del día
-182 disposiciones publicadas, 5 destacadas.
+184 disposiciones publicadas, 5 destacadas.
 
 ### Destacadas
 - **MINISTERIO FISCAL**: Decreto de 7 de septiembre de 2023, del Fiscal General del Estado, por el que se dispone el cese, por renuncia, de doña Miren Edurne Miranda Herrán como Fiscal Delegada de Trata de Personas y Extranjería en la Fiscalía Provincial de Bizkaia y se nombra a doña Mónica Arias Robles. ([BOE-A-2023-19664](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-19664))

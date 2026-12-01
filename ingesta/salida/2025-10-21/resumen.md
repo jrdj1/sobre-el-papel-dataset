@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Socialista, para la regulación del
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion140/20251021/Votacion002/VOT_20251021205507.json
 
 ## BOE del día
-217 disposiciones publicadas, 4 destacadas.
+218 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/1165/2025, de 14 de octubre, por la que, a propuesta de la Consejería de Educación, Ciencia, Universidades y Formación Profesional de la Comunidad Autónoma de Galicia, se nombra personal funcionario de carrera de los Cuerpos de Profesores de Enseñanza Secundaria, Profesores de Escuelas Oficiales de Idiomas, Maestros y Profesores Especialistas en Sectores Singulares de la Formación Profesional, a las personas seleccionadas en los procedimientos selectivos convocados por Orden de 31 de enero de 2024. ([BOE-A-2025-21130](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21130))

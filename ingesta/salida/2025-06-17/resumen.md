@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario VOX, Orgánica por la que se modifi
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion119/20250617/Votacion002/VOT_20250617203252.json
 
 ## BOE del día
-336 disposiciones publicadas, 9 destacadas.
+340 disposiciones publicadas, 9 destacadas.
 
 ### Destacadas
 - **TRIBUNAL CONSTITUCIONAL**: Recurso de inconstitucionalidad n.º 1840-2025, contra los artículos 37.5 y 6, 39.9 y 54.19, disposición adicional séptima, disposición transitoria cuarta y disposición derogatoria única, letras m) y n), de la Ley 7/2024, de 11 de diciembre, de medidas urgentes de simplificación y racionalización administrativas de las administraciones públicas de las Illes Balears. ([BOE-A-2025-12196](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-12196))

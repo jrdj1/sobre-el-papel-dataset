@@ -10,9 +10,10 @@ _Sin desglose en Open Data: el voto por diputado está en el Diario de Sesiones.
 Fuente: https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-8.PDF#page=43
 
 ## BOE del día
-200 disposiciones publicadas, 9 destacadas.
+207 disposiciones publicadas, 10 destacadas.
 
 ### Destacadas
+- **COMUNIDAD AUTÓNOMA DEL PAÍS VASCO**: Ley 9/2023, de 28 de septiembre, de Memoria Histórica y Democrática de Euskadi. ([BOE-A-2023-23216](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23216))
 - **MINISTERIO DEL INTERIOR**: Orden INT/1231/2023, de 10 de noviembre, por la que se nombra para el Mando de la Jefatura de Costas y Policía Marítima (Madrid) al General de Brigada don Francisco Javier Moscoso Sicardo. ([BOE-A-2023-23224](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23224))
 - **UNIVERSIDADES**: Resolución de 25 de octubre de 2023, de la Universidad Miguel Hernández de Elche, por la que se nombra Profesora Titular de Universidad a doña María del Mar Ortega-Villaizan Romo. ([BOE-A-2023-23226](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23226))
 - **UNIVERSIDADES**: Resolución de 26 de octubre de 2023, de la Universidad de Oviedo, por la que se nombra Catedrático de Universidad a don Levi Pérez Carcedo. ([BOE-A-2023-23227](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23227))

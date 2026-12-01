@@ -1,5 +1,75 @@
 [
   {
+    "id": "BOE-A-2023-23216",
+    "titulo": "Ley 9/2023, de 28 de septiembre, de Memoria Histórica y Democrática de Euskadi.",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "COMUNIDAD AUTÓNOMA DEL PAÍS VASCO",
+    "epigrafe": "Memoria histórica",
+    "url_pdf": "https://www.boe.es/boe/dias/2023/11/16/pdfs/BOE-A-2023-23216.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23216"
+  },
+  {
+    "id": "BOE-A-2023-23217",
+    "titulo": "Decreto Legislativo 2/2023, de 21 de septiembre, por el que se aprueba el texto refundido de la Ley de la Escuela Pública Vasca.",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "COMUNIDAD AUTÓNOMA DEL PAÍS VASCO",
+    "epigrafe": "Educación",
+    "url_pdf": "https://www.boe.es/boe/dias/2023/11/16/pdfs/BOE-A-2023-23217.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23217"
+  },
+  {
+    "id": "BOE-A-2023-23218",
+    "titulo": "Decreto Legislativo 3/2023, de 21 de septiembre, por el que se aprueba el texto refundido de la Ley sobre Régimen Jurídico del Instituto Vasco de Administración Pública.",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "COMUNIDAD AUTÓNOMA DEL PAÍS VASCO",
+    "epigrafe": "Organización",
+    "url_pdf": "https://www.boe.es/boe/dias/2023/11/16/pdfs/BOE-A-2023-23218.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23218"
+  },
+  {
+    "id": "BOE-A-2023-23219",
+    "titulo": "Decreto Legislativo 4/2023, de 21 de septiembre, por el que se aprueba el texto refundido de la Ley de Cuerpos Docentes de la Enseñanza no Universitaria de la Comunidad Autónoma del País Vasco.",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "COMUNIDAD AUTÓNOMA DEL PAÍS VASCO",
+    "epigrafe": "Cuerpos de funcionarios docentes",
+    "url_pdf": "https://www.boe.es/boe/dias/2023/11/16/pdfs/BOE-A-2023-23219.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23219"
+  },
+  {
+    "id": "BOE-A-2023-23220",
+    "titulo": "Decreto Legislativo 5/2023, de 21 de septiembre, por el que se aprueba el texto refundido de la Ley sobre el Himno Oficial de Euskadi.",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "COMUNIDAD AUTÓNOMA DEL PAÍS VASCO",
+    "epigrafe": "Himno de Euskadi",
+    "url_pdf": "https://www.boe.es/boe/dias/2023/11/16/pdfs/BOE-A-2023-23220.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23220"
+  },
+  {
+    "id": "BOE-A-2023-23221",
+    "titulo": "Decreto Legislativo 6/2023, de 21 de septiembre, por el que se aprueba el texto refundido de la Ley de Sede de las Instituciones de la Comunidad Autónoma del País Vasco.",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "COMUNIDAD AUTÓNOMA DEL PAÍS VASCO",
+    "epigrafe": "Instituciones. Sedes",
+    "url_pdf": "https://www.boe.es/boe/dias/2023/11/16/pdfs/BOE-A-2023-23221.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23221"
+  },
+  {
+    "id": "BOE-A-2023-23222",
+    "titulo": "Decreto Legislativo 7/2023, de 21 de septiembre, por el que se aprueba el texto refundido de la Ley de Reconocimiento de la Universidad «Mondragon Unibertsitatea».",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "COMUNIDAD AUTÓNOMA DEL PAÍS VASCO",
+    "epigrafe": "Universidades privadas",
+    "url_pdf": "https://www.boe.es/boe/dias/2023/11/16/pdfs/BOE-A-2023-23222.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23222"
+  },
+  {
     "id": "BOE-A-2023-23223",
     "titulo": "Resolución de 7 de noviembre de 2023, de la Dirección General para el Servicio Público de Justicia, por la que se declara la jubilación de doña Lucía Ferrer Baró, Teniente Fiscal con destino en la Fiscalía Provincial de Barcelona.",
     "seccion": "2A",

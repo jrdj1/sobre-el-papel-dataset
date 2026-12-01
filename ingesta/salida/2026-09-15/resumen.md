@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Plurinacional SUMAR, para la modifi
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion197/20260915/Votacion002/VOT_20260915204523.json
 
 ## BOE del día
-175 disposiciones publicadas, 1 destacadas.
+176 disposiciones publicadas, 1 destacadas.
 
 ### Destacadas
 - **MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA**: Resolución de 11 de septiembre de 2026, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Estadísticos del Estado. ([BOE-A-2026-19208](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19208))

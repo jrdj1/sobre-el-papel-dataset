@@ -57,7 +57,7 @@ _Votación de la enmienda a la totalidad de devolución al Proyecto de Ley por l
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion069/20241022/Votacion003/VOT_20241022211825.json
 
 ## BOE del día
-316 disposiciones publicadas, 7 destacadas.
+317 disposiciones publicadas, 7 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE HACIENDA**: Orden HAC/1142/2024, de 8 de octubre, por la que se nombra Directora del Gabinete de la Secretaria de Estado de Presupuestos y Gastos a doña Marta Fano González. ([BOE-A-2024-21596](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21596))

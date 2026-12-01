@@ -220,7 +220,7 @@ _Acuerdo entre el Reino de España y la República Portuguesa para la seguridad 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion111/20250514/Votacion012/VOT_20250514165642.json
 
 ## BOE del día
-219 disposiciones publicadas, 11 destacadas.
+221 disposiciones publicadas, 11 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Real Decreto 383/2025, de 9 de mayo, por el que se nombra Decano de los Juzgados Centrales al Magistrado don Celestino Salgado Carrero. ([BOE-A-2025-9389](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-9389))

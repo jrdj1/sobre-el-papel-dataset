@@ -10,7 +10,7 @@ _Sin desglose en Open Data: el voto por diputado está en el Diario de Sesiones.
 Fuente: https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-6.PDF#page=17
 
 ## BOE del día
-87 disposiciones publicadas, 2 destacadas.
+90 disposiciones publicadas, 2 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE HACIENDA Y FUNCIÓN PÚBLICA**: Resolución de 21 de septiembre de 2023, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por el sistema general de acceso libre y promoción interna, de la Escala de Técnicos Facultativos Superiores de Organismos Autónomos del Ministerio de Agricultura, Pesca y Alimentación. ([BOE-A-2023-20257](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-20257))

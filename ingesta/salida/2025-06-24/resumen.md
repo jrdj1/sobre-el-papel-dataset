@@ -57,7 +57,7 @@ _Acuerdo de tramitación directa y en lectura única del Proyecto de Ley por la 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion122/20250624/Votacion003/VOT_20250624202326.json
 
 ## BOE del día
-225 disposiciones publicadas, 3 destacadas.
+228 disposiciones publicadas, 3 destacadas.
 
 ### Destacadas
 - **UNIVERSIDADES**: Resolución de 11 de junio de 2025, de la Universidad Nacional de Educación a Distancia, por la que se nombra Profesora Titular de Universidad a doña Yolanda Peña Cervantes. ([BOE-A-2025-12823](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-12823))

@@ -1,5 +1,15 @@
 [
   {
+    "id": "BOE-A-2024-19072",
+    "titulo": "Real Decreto 954/2024, de 23 de septiembre, por el que se modifica el Real Decreto 890/2023, de 27 de noviembre, por el que se aprueba la estructura de la Presidencia del Gobierno.",
+    "seccion": "1",
+    "seccion_nombre": "I. Disposiciones generales",
+    "departamento": "PRESIDENCIA DEL GOBIERNO",
+    "epigrafe": "Organización",
+    "url_pdf": "https://www.boe.es/boe/dias/2024/09/24/pdfs/BOE-A-2024-19072.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-19072"
+  },
+  {
     "id": "BOE-A-2024-19073",
     "titulo": "Orden EFD/1009/2024, de 19 de septiembre, por la que, a propuesta de la Consejería de Educación de la Comunidad de Castilla y León, en ejecución de sentencia, se nombra funcionaria de carrera del Cuerpo de Profesores de Enseñanza Secundaria a doña María Teresa Abad Rojo.",
     "seccion": "2A",
@@ -3108,5 +3118,15 @@
     "epigrafe": null,
     "url_pdf": "https://www.boe.es/boe/dias/2024/09/24/pdfs/BOE-B-2024-33862.pdf",
     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-33862"
+  },
+  {
+    "id": "BOE-B-2024-33863",
+    "titulo": "NOTARÍA DE MARÍA GLORIA ROSILLO GUTIÉRREZ",
+    "seccion": "5C",
+    "seccion_nombre": "V. Anuncios. - C. Anuncios particulares",
+    "departamento": "ANUNCIOS PARTICULARES",
+    "epigrafe": null,
+    "url_pdf": "https://www.boe.es/boe/dias/2024/09/24/pdfs/BOE-B-2024-33863.pdf",
+    "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-33863"
   }
 ]

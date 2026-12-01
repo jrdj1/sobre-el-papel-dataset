@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Popular en el Congreso, relativa a 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion167/20260324/Votacion002/VOT_20260324205013.json
 
 ## BOE del día
-223 disposiciones publicadas, 4 destacadas.
+224 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/260/2026, de 18 de marzo, por la que, a propuesta de la Consejería de Educación de la Comunidad de Castilla y León, se nombra funcionario de carrera del Cuerpo de Maestros a don Fernando Rey Curiel. ([BOE-A-2026-6793](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6793))

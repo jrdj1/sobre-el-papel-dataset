@@ -2109,7 +2109,7 @@ _Votación de la solicitud de avocación por el Pleno de la Cámara de la delibe
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion136/20251008/Votacion117/VOT_20251008195431.json
 
 ## BOE del día
-189 disposiciones publicadas, 7 destacadas.
+192 disposiciones publicadas, 7 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA**: Real Decreto 908/2025, de 7 de octubre, por el que se nombra Directora de la Oficina española para la Reconstrucción de Ucrania a doña Clara Guzmán Zapater. ([BOE-A-2025-20005](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-20005))

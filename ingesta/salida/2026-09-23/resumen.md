@@ -203,7 +203,7 @@ _Tramitación como Proyecto de Ley por el procedimiento de urgencia del Real Dec
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion200/20260923/Votacion011/VOT_20260923145130.json
 
 ## BOE del día
-151 disposiciones publicadas, 6 destacadas.
+153 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA**: Resolución de 16 de septiembre de 2026, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por el sistema general de acceso libre, del Cuerpo de Médicos Titulares. ([BOE-A-2026-19704](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19704))

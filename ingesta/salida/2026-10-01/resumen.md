@@ -4,7 +4,7 @@
 _No hay votaciones publicadas para este día._
 
 ## BOE del día
-200 disposiciones publicadas, 8 destacadas.
+201 disposiciones publicadas, 8 destacadas.
 
 ### Destacadas
 - **JEFATURA DEL ESTADO**: Real Decreto-ley 27/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para reforzar la estabilidad de los contratos de arrendamiento de vivienda habitual. ([BOE-A-2026-20385](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20385))

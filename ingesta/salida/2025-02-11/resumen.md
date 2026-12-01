@@ -41,7 +41,7 @@ _Proposición de Ley del Grupo Parlamentario Popular en el Congreso, relativa a 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion090/20250211/Votacion002/VOT_20250211202649.json
 
 ## BOE del día
-229 disposiciones publicadas, 6 destacadas.
+234 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **CONSEJO GENERAL DEL PODER JUDICIAL**: Real Decreto 44/2025, de 21 de enero, por el que se nombra Decano de los Juzgados de Alcalá de Henares (Madrid) al Magistrado don Manuel Chacón Alonso. ([BOE-A-2025-2501](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2501))

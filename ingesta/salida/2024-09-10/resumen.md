@@ -58,7 +58,7 @@ _Requiere mayoría absoluta (176): comprobar en el Diario de Sesiones._
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion057/20240910/Votacion003/VOT_20240910210838.json
 
 ## BOE del día
-202 disposiciones publicadas, 0 destacadas.
+203 disposiciones publicadas, 0 destacadas.
 
 ### Nombramientos y ceses (9)
 - CONSEJO GENERAL DEL PODER JUDICIAL: Acuerdo de 20 de junio de 2024, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se declara la jubilación forzosa de la Magistrada doña Alicia Martínez Serrano.

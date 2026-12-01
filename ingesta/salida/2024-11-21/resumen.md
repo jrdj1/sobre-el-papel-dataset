@@ -1175,7 +1175,7 @@ _Proyecto de Ley Orgánica por la que se modifica la Ley Orgánica 13/1982, de 1
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion079/20241121/Votacion065/VOT_20241121173902.json
 
 ## BOE del día
-260 disposiciones publicadas, 4 destacadas.
+266 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
 - **JEFATURA DEL ESTADO**: Real Decreto 1169/2024, de 20 de noviembre, por el que se nombra Presidenta del Tribunal de Cuentas a doña Enriqueta Chicano Jávega. ([BOE-A-2024-24221](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-24221))

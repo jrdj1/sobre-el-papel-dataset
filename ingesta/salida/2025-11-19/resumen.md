@@ -131,7 +131,7 @@ _Tramitación como Proyecto de Ley por el procedimiento de urgencia del Real Dec
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion148/20251119/Votacion007/VOT_20251119145822.json
 
 ## BOE del día
-191 disposiciones publicadas, 4 destacadas.
+193 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/1304/2025, de 12 de noviembre, por la que, a propuesta de la Consejería de Desarrollo Educativo y Formación Profesional de la Comunidad Autónoma de Andalucía, se nombra personal funcionario de carrera a las personas seleccionadas en el procedimiento selectivo convocado por Orden de 9 de noviembre de 2023. ([BOE-A-2025-23375](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-23375))

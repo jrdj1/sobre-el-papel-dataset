@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Popular en el Congreso, Orgánica d
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion044/20240611/Votacion002/VOT_20240611203613.json
 
 ## BOE del día
-255 disposiciones publicadas, 4 destacadas.
+256 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
 - **JEFATURA DEL ESTADO**: Ley Orgánica 1/2024, de 10 de junio, de amnistía para la normalización institucional, política y social en Cataluña. ([BOE-A-2024-11776](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-11776))

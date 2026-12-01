@@ -39,9 +39,10 @@ _Tramitación como Proyecto de Ley por el procedimiento de urgencia del Real Dec
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion195/20260909/Votacion002/VOT_20260909195432.json
 
 ## BOE del día
-158 disposiciones publicadas, 1 destacadas.
+160 disposiciones publicadas, 2 destacadas.
 
 ### Destacadas
+- **JEFATURA DEL ESTADO**: Real Decreto-ley 23/2026, de 8 de septiembre, por el que se adoptan medidas fiscales y financieras urgentes que contribuyan a la reconstrucción económica y social de la isla de La Palma, así como medidas tendentes a promover la ejecución de inversiones por parte de las comunidades autónomas que han registrado superávits presupuestarios y excesos de financiación pendientes de aplicar de ejercicios anteriores a 2026. ([BOE-A-2026-18828](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18828))
 - **MINISTERIO DE HACIENDA**: Orden HAC/940/2026, de 8 de septiembre, por la que se extienden los efectos de la Orden HAC/674/2026, de 2 de julio, por la que se establecen adaptaciones y concreciones relativas a las ayudas a los sectores del transporte terrestre por carretera contempladas en los artículos 55 y 58 del Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio, en materia de adecuación al régimen de ayudas de Estado. ([BOE-A-2026-18874](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18874))
 
 ### Nombramientos y ceses (8)

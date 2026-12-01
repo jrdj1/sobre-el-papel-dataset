@@ -21,9 +21,11 @@ _Proposición de Ley de los Grupos Parlamentarios Popular en el Congreso y Socia
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion053/20240704/Votacion001/VOT_20240704135014.json
 
 ## BOE del día
-200 disposiciones publicadas, 1 destacadas.
+202 disposiciones publicadas, 3 destacadas.
 
 ### Destacadas
+- **COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS**: Decreto-ley 1/2024, de 22 de marzo, por el cual se regulan determinados aspectos de la actividad sanitaria urgente y emergente en las Illes Balears. ([BOE-A-2024-13579](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-13579))
+- **COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS**: Decreto-ley 2/2024, de 10 de mayo, por el turismo responsable y la mejora de la calidad en zonas turísticas, de modificación del Decreto-ley 1/2020, de 17 de enero. ([BOE-A-2024-13580](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-13580))
 - **MINISTERIO FISCAL**: Decreto de 17 de junio de 2024, del Fiscal General del Estado, por el que se acepta la renuncia de doña Mercedes Monje Herrero como Fiscal Delegada de Seguridad Vial en la Fiscalía Provincial de Guipúzcoa y se nombra a doña Amaia Irizar Iracheta. ([BOE-A-2024-13589](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-13589))
 
 ### Nombramientos y ceses (10)

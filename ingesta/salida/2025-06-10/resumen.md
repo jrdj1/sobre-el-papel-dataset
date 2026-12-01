@@ -39,7 +39,7 @@ _Proposición del Grupo Parlamentario Socialista, de reforma del Reglamento del 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion116/20250610/Votacion002/VOT_20250610202447.json
 
 ## BOE del día
-275 disposiciones publicadas, 6 destacadas.
+281 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **COMUNIDAD AUTÓNOMA DEL PAÍS VASCO**: Ley 4/2025, de 22 de mayo, de creación del Euskadiko Ingurumen Zientzietako Tituludunen Elkargo Profesionala-Colegio Profesional de Personas Tituladas en Ciencias Ambientales de Euskadi. ([BOE-A-2025-11645](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-11645))

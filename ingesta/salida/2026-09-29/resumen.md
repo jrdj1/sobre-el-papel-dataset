@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Socialista, por la que se modifica 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion201/20260929/Votacion002/VOT_20260929202713.json
 
 ## BOE del día
-250 disposiciones publicadas, 2 destacadas.
+253 disposiciones publicadas, 2 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES**: Orden EFD/1010/2026, de 21 de septiembre, por la que, a propuesta de la Consejería de Educación de la Comunidad de Castilla y León, se modifican la Orden EDU/343/2011, de 4 de febrero, por la que se nombran funcionarios de carrera del Cuerpo de Maestros, a los seleccionados en el procedimiento selectivo convocado por Orden ADM/786/2009, de 3 de abril; y la Orden EFD/445/2025, de 29 de abril, por la que se nombra personal funcionario de carrera del Cuerpo de Maestros, a las personas seleccionadas en el procedimiento selectivo convocado por Orden EDU/1867/2022, de 19 de diciembre. ([BOE-A-2026-20157](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20157))

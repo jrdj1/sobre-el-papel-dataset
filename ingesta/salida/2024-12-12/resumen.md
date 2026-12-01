@@ -256,7 +256,7 @@ _Solicitud de la Comisión de seguimiento y evaluación de los acuerdos del Pact
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion085/20241212/Votacion014/VOT_20241212130600.json
 
 ## BOE del día
-204 disposiciones publicadas, 18 destacadas.
+205 disposiciones publicadas, 18 destacadas.
 
 ### Destacadas
 - **TRIBUNAL CONSTITUCIONAL**: Recurso de inconstitucionalidad n.º 6486-2024, contra la Ley Orgánica 1/2024, de 10 de junio, de amnistía para la normalización institucional, política y social en Cataluña. ([BOE-A-2024-25861](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-25861))

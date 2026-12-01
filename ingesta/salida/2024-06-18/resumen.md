@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de protecci
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion047/20240618/Votacion002/VOT_20240618211339.json
 
 ## BOE del día
-245 disposiciones publicadas, 6 destacadas.
+249 disposiciones publicadas, 6 destacadas.
 
 ### Destacadas
 - **JEFATURA DEL ESTADO**: Corrección de errores del Real Decreto-ley 3/2024, de 4 de junio, de medidas de promoción del uso del transporte público colectivo terrestre por parte de los jóvenes para los viajes realizados en el periodo estival de 2024. ([BOE-A-2024-12289](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12289))

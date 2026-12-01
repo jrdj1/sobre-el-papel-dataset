@@ -184,7 +184,7 @@ _Acuerdo de tramitación directa y en lectura única de la Proposición de refor
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion166/20260318/Votacion010/VOT_20260318175340.json
 
 ## BOE del día
-168 disposiciones publicadas, 21 destacadas.
+171 disposiciones publicadas, 21 destacadas.
 
 ### Destacadas
 - **MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES**: Real Decreto 217/2026, de 17 de marzo, por el que se nombra Fiscal de Sala Jefe de la Fiscalía del Tribunal Supremo (Sección Penal) a don José Javier Huete Nogueras. ([BOE-A-2026-6310](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6310))

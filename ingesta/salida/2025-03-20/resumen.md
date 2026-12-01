@@ -1173,7 +1173,7 @@ _Votación de la solicitud de avocación por el Pleno de la Cámara de la delibe
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion101/20250320/Votacion065/VOT_20250320125815.json
 
 ## BOE del día
-206 disposiciones publicadas, 17 destacadas.
+209 disposiciones publicadas, 17 destacadas.
 
 ### Destacadas
 - **COMUNIDAD AUTÓNOMA DE CANARIAS**: Corrección de errores de la Ley 5/2024, de 26 de diciembre, de Presupuestos Generales de la Comunidad Autónoma de Canarias para 2025. ([BOE-A-2025-5521](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-5521))

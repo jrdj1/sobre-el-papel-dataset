@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Mixto, de jubilación sin penalizac
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion199/20260922/Votacion002/VOT_20260922205122.json
 
 ## BOE del día
-243 disposiciones publicadas, 8 destacadas.
+246 disposiciones publicadas, 8 destacadas.
 
 ### Destacadas
 - **TRIBUNAL SUPREMO**: Sentencia de 8 de julio de 2026, de la Sala Tercera del Tribunal Supremo, que estima parcialmente el recurso contencioso-administrativo 19/2025, interpuesto por la Asociación Coordinadora de Barrios para el seguimiento de menores y jóvenes, la Asociación Pro Derechos Humanos de España, y Extranjeristas en Red, contra el Real Decreto 1155/2024, de 19 de noviembre, por el que se aprueba el Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social y Auto de Rectificación de 1 de septiembre de 2026. ([BOE-A-2026-19632](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19632))

@@ -220,7 +220,7 @@ _Votación conjunta de las enmiendas a la totalidad de devolución al Proyecto d
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion177/20260430/Votacion012/VOT_20260430125200.json
 
 ## BOE del día
-189 disposiciones publicadas, 10 destacadas.
+192 disposiciones publicadas, 10 destacadas.
 
 ### Destacadas
 - **CORTES GENERALES**: Resolución de 28 de abril de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de derogación del Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán. ([BOE-A-2026-9359](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9359))

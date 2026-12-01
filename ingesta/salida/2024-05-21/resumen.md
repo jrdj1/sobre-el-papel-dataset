@@ -39,7 +39,7 @@ _Proposición de Ley del Grupo Parlamentario Socialista, Orgánica por la que se
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion038/20240521/Votacion002/VOT_20240521203902.json
 
 ## BOE del día
-333 disposiciones publicadas, 4 destacadas.
+342 disposiciones publicadas, 4 destacadas.
 
 ### Destacadas
 - **COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA**: Ley 1/2024, de 15 de marzo, de Medidas Administrativas y de Creación de la Agencia de Transformación Digital de Castilla-La Mancha. ([BOE-A-2024-10149](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-10149))

@@ -179,7 +179,7 @@ _Sin desglose en Open Data: el voto por diputado está en el Diario de Sesiones.
 Fuente: https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-16.PDF#page=135
 
 ## BOE del día
-152 disposiciones publicadas, 22 destacadas.
+156 disposiciones publicadas, 22 destacadas.
 
 ### Destacadas
 - **PRESIDENCIA DEL GOBIERNO**: Real Decreto 4/2024, de 9 de enero, por el que se nombra Director del Departamento de Políticas Públicas del Gabinete de la Presidencia del Gobierno a don José Fernández Albertos. ([BOE-A-2024-527](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-527))
