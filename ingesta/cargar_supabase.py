@@ -31,6 +31,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+import estructura
 from normalizar import carpetas_de_salida, normalizar_dia
 
 RAIZ = Path(__file__).resolve().parent
@@ -49,14 +50,24 @@ def leer_env(ruta: Path) -> None:
         os.environ.setdefault(clave.strip(), valor.strip().strip('"').strip("'"))
 
 
-def llamar_cargar_dia(url_base: str, clave: str, datos: dict) -> dict:
+def credenciales() -> tuple[str, str]:
+    leer_env(RAIZ_REPO / ".env")
+    url_base = os.environ.get("SUPABASE_URL", "").strip()
+    clave = os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "").strip()
+    if not url_base or not clave:
+        sys.exit("Faltan SUPABASE_URL o SUPABASE_SERVICE_ROLE_KEY (en el entorno o en .env).")
+    return url_base, clave
+
+
+def llamar_cargar_dia(url_base: str, clave: str, datos: dict, funcion: str = "cargar_dia",
+                      etiqueta: str | None = None) -> dict:
     cuerpo = json.dumps({"datos": datos}, ensure_ascii=False).encode("utf-8")
     cabeceras = {"apikey": clave, "Content-Type": "application/json"}
     # Las claves nuevas (sb_secret_…) no son JWT y van solo en `apikey`.
     if not clave.startswith("sb_"):
         cabeceras["Authorization"] = f"Bearer {clave}"
     peticion = urllib.request.Request(
-        f"{url_base.rstrip('/')}/rest/v1/rpc/cargar_dia",
+        f"{url_base.rstrip('/')}/rest/v1/rpc/{funcion}",
         data=cuerpo, headers=cabeceras, method="POST")
     try:
         with urllib.request.urlopen(peticion, timeout=120) as r:
@@ -64,7 +75,7 @@ def llamar_cargar_dia(url_base: str, clave: str, datos: dict) -> dict:
     except urllib.error.HTTPError as e:
         # No se muestra la petición: llevaría la clave en las cabeceras.
         detalle = e.read().decode("utf-8", errors="replace")[:500]
-        raise SystemExit(f"Supabase respondió {e.code} para {datos['fecha']}: {detalle}")
+        raise SystemExit(f"Supabase respondió {e.code} para {etiqueta or datos.get('fecha')}: {detalle}")
     except urllib.error.URLError as e:
         raise SystemExit(f"No se pudo conectar con Supabase: {e.reason}")
 
@@ -80,7 +91,22 @@ def main() -> None:
     p.add_argument("--dias", type=int, help="Cargar los N días que acaban en --fecha (o en hoy).")
     p.add_argument("--volcar", metavar="CARPETA",
                    help="No conecta: escribe en CARPETA el JSON que enviaría por día.")
+    p.add_argument("--estructura", action="store_true",
+                   help="Carga solo la estructura del Estado (estructura/*.toml) con cargar_estructura().")
     args = p.parse_args()
+
+    if args.estructura:
+        datos = estructura.filas()  # valida antes de enviar nada
+        if args.volcar:
+            destino = Path(args.volcar)
+            destino.mkdir(parents=True, exist_ok=True)
+            (destino / "estructura.json").write_text(json.dumps(datos, ensure_ascii=False), encoding="utf-8")
+            print(f"→ estructura: volcada en {destino / 'estructura.json'}")
+            return
+        url_base, clave = credenciales()
+        r = llamar_cargar_dia(url_base, clave, datos, "cargar_estructura", "la estructura")
+        print("→ estructura: " + ", ".join(f"{v} {k}" for k, v in r.items()))
+        return
 
     carpetas = carpetas_de_salida(Path(args.salida), args.fecha, args.dias)
     if not carpetas:
@@ -97,11 +123,7 @@ def main() -> None:
             print(f"→ {c.name}: volcado en {destino / (c.name + '.json')}")
         return
 
-    leer_env(RAIZ_REPO / ".env")
-    url_base = os.environ.get("SUPABASE_URL", "").strip()
-    clave = os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "").strip()
-    if not url_base or not clave:
-        sys.exit("Faltan SUPABASE_URL o SUPABASE_SERVICE_ROLE_KEY (en el entorno o en .env).")
+    url_base, clave = credenciales()
 
     for c in carpetas:
         r = llamar_cargar_dia(url_base, clave, normalizar_dia(c))

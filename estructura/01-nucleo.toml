@@ -1,0 +1,1075 @@
+# =============================================================================
+# Capa 1 · Núcleo constitucional
+# =============================================================================
+# Cada elemento lleva su fundamento:
+#   art  = "artículo[.apartado]"   (p. ej. "99.3", "62.a", "161.1.a")
+#   cita = fragmento LITERAL del artículo; `ingesta/estructura.py validar`
+#          comprueba que aparece tal cual en el texto descargado del BOE.
+#   norma = identificador del BOE (por defecto, la Constitución).
+#   bloque = id del artículo en la API del BOE, solo si no es "a<N>".
+# Las etiquetas son descripciones breves y neutras para navegar; lo que vale es
+# el texto del artículo. Ver docs/modelo-datos.md, "Estructura del Estado".
+# =============================================================================
+
+capa = 1
+
+[[norma]]
+id = "BOE-A-1978-31229"
+titulo = "Constitución Española"
+rango = "Constitución"
+
+[[norma]]
+id = "BOE-A-1985-11672"
+titulo = "Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General"
+rango = "Ley Orgánica"
+
+# -----------------------------------------------------------------------------
+# Instituciones (árbol). El orden del archivo es el orden entre hermanos.
+# -----------------------------------------------------------------------------
+
+[[institucion]]
+id = "espana"
+nombre = "Estado español"
+tipo = "estado"
+art = "1.3"
+cita = "La forma política del Estado español es la Monarquía parlamentaria."
+
+[[institucion]]
+id = "pueblo"
+nombre = "Pueblo español (soberanía nacional)"
+tipo = "soberania"
+padre = "espana"
+art = "1.2"
+cita = "La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado."
+
+[[institucion]]
+id = "corona"
+nombre = "La Corona (el Rey)"
+tipo = "jefatura_estado"
+padre = "espana"
+art = "56.1"
+cita = "El Rey es el Jefe del Estado, símbolo de su unidad y permanencia"
+
+[[institucion]]
+id = "cortes-generales"
+nombre = "Cortes Generales"
+tipo = "parlamento"
+poder = "legislativo"
+padre = "espana"
+art = "66.1"
+cita = "Las Cortes Generales representan al pueblo español y están formadas por el Congreso de los Diputados y el Senado."
+
+[[institucion]]
+id = "congreso"
+nombre = "Congreso de los Diputados"
+tipo = "camara"
+poder = "legislativo"
+padre = "cortes-generales"
+art = "68.1"
+cita = "El Congreso se compone de un mínimo de 300 y un máximo de 400 Diputados"
+
+[[institucion]]
+id = "diputacion-permanente-congreso"
+nombre = "Diputación Permanente del Congreso"
+tipo = "organo_auxiliar"
+poder = "legislativo"
+padre = "congreso"
+art = "78.1"
+cita = "En cada Cámara habrá una Diputación Permanente compuesta por un mínimo de veintiún miembros"
+
+[[institucion]]
+id = "senado"
+nombre = "Senado"
+tipo = "camara"
+poder = "legislativo"
+padre = "cortes-generales"
+art = "69.1"
+cita = "El Senado es la Cámara de representación territorial."
+
+[[institucion]]
+id = "diputacion-permanente-senado"
+nombre = "Diputación Permanente del Senado"
+tipo = "organo_auxiliar"
+poder = "legislativo"
+padre = "senado"
+art = "78.1"
+cita = "En cada Cámara habrá una Diputación Permanente compuesta por un mínimo de veintiún miembros"
+
+[[institucion]]
+id = "defensor-pueblo"
+nombre = "Defensor del Pueblo"
+tipo = "organo_auxiliar"
+padre = "cortes-generales"
+art = "54"
+cita = "como alto comisionado de las Cortes Generales, designado por éstas"
+
+[[institucion]]
+id = "tribunal-cuentas"
+nombre = "Tribunal de Cuentas"
+tipo = "organo_auxiliar"
+padre = "cortes-generales"
+art = "136.1"
+cita = "Dependerá directamente de las Cortes Generales"
+
+[[institucion]]
+id = "gobierno"
+nombre = "Gobierno"
+tipo = "gobierno"
+poder = "ejecutivo"
+padre = "espana"
+art = "97"
+cita = "Ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes."
+
+[[institucion]]
+id = "administracion-estado"
+nombre = "Administración General del Estado"
+tipo = "administracion"
+poder = "ejecutivo"
+padre = "gobierno"
+art = "103.2"
+cita = "Los órganos de la Administración del Estado son creados, regidos y coordinados de acuerdo con la ley."
+
+[[institucion]]
+id = "consejo-estado"
+nombre = "Consejo de Estado"
+tipo = "organo_consultivo"
+padre = "gobierno"
+art = "107"
+cita = "El Consejo de Estado es el supremo órgano consultivo del Gobierno."
+
+[[institucion]]
+id = "fuerzas-seguridad"
+nombre = "Fuerzas y Cuerpos de Seguridad"
+tipo = "fuerzas"
+poder = "ejecutivo"
+padre = "gobierno"
+art = "104.1"
+cita = "Las Fuerzas y Cuerpos de seguridad, bajo la dependencia del Gobierno"
+
+[[institucion]]
+id = "fuerzas-armadas"
+nombre = "Fuerzas Armadas"
+tipo = "fuerzas"
+padre = "espana"
+art = "8.1"
+cita = "Las Fuerzas Armadas, constituidas por el Ejército de Tierra, la Armada y el Ejército del Aire"
+
+[[institucion]]
+id = "poder-judicial"
+nombre = "Poder Judicial"
+tipo = "organo_judicial"
+poder = "judicial"
+padre = "espana"
+art = "117.1"
+cita = "La justicia emana del pueblo y se administra en nombre del Rey por Jueces y Magistrados integrantes del poder judicial"
+
+[[institucion]]
+id = "cgpj"
+nombre = "Consejo General del Poder Judicial"
+tipo = "organo_constitucional"
+poder = "judicial"
+padre = "poder-judicial"
+art = "122.2"
+cita = "El Consejo General del Poder Judicial es el órgano de gobierno del mismo."
+
+[[institucion]]
+id = "tribunal-supremo"
+nombre = "Tribunal Supremo"
+tipo = "organo_judicial"
+poder = "judicial"
+padre = "poder-judicial"
+art = "123.1"
+cita = "es el órgano jurisdiccional superior en todos los órdenes, salvo lo dispuesto en materia de garantías constitucionales"
+
+[[institucion]]
+id = "juzgados-tribunales"
+nombre = "Juzgados y Tribunales"
+tipo = "organo_judicial"
+poder = "judicial"
+padre = "poder-judicial"
+art = "117.3"
+cita = "corresponde exclusivamente a los Juzgados y Tribunales determinados por las leyes"
+
+[[institucion]]
+id = "ministerio-fiscal"
+nombre = "Ministerio Fiscal"
+tipo = "ministerio_fiscal"
+padre = "poder-judicial"
+art = "124.1"
+cita = "tiene por misión promover la acción de la justicia en defensa de la legalidad"
+
+[[institucion]]
+id = "tribunal-constitucional"
+nombre = "Tribunal Constitucional"
+tipo = "organo_constitucional"
+padre = "espana"
+art = "161.1"
+cita = "El Tribunal Constitucional tiene jurisdicción en todo el territorio español"
+
+[[institucion]]
+id = "comunidades-autonomas"
+nombre = "Comunidades Autónomas"
+tipo = "territorial"
+ambito = "autonomico"
+padre = "espana"
+art = "137"
+cita = "El Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan."
+
+[[institucion]]
+id = "provincias"
+nombre = "Provincias (Diputaciones)"
+tipo = "territorial"
+ambito = "local"
+padre = "espana"
+art = "141.1"
+cita = "La provincia es una entidad local con personalidad jurídica propia"
+
+[[institucion]]
+id = "municipios"
+nombre = "Municipios (Ayuntamientos)"
+tipo = "territorial"
+ambito = "local"
+padre = "espana"
+art = "140"
+cita = "Su gobierno y administración corresponde a sus respectivos Ayuntamientos, integrados por los Alcaldes y los Concejales."
+
+# -----------------------------------------------------------------------------
+# Funciones
+# -----------------------------------------------------------------------------
+
+[[funcion]]
+institucion = "espana"
+etiqueta = "Estado social y democrático de Derecho"
+art = "1.1"
+cita = "España se constituye en un Estado social y democrático de Derecho"
+
+[[funcion]]
+institucion = "espana"
+etiqueta = "Unidad de la Nación y derecho a la autonomía de nacionalidades y regiones"
+art = "2"
+cita = "reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la integran"
+
+[[funcion]]
+institucion = "pueblo"
+etiqueta = "Decide en referéndum las decisiones políticas de especial trascendencia"
+art = "92.1"
+cita = "podrán ser sometidas a referéndum consultivo de todos los ciudadanos"
+
+[[funcion]]
+institucion = "pueblo"
+etiqueta = "Participa en la Administración de Justicia mediante el Jurado"
+art = "125"
+cita = "participar en la Administración de Justicia mediante la institución del Jurado"
+
+[[funcion]]
+institucion = "corona"
+etiqueta = "Arbitra y modera el funcionamiento regular de las instituciones"
+art = "56.1"
+cita = "arbitra y modera el funcionamiento regular de las instituciones"
+
+[[funcion]]
+institucion = "corona"
+etiqueta = "Más alta representación del Estado en las relaciones internacionales"
+art = "56.1"
+cita = "asume la más alta representación del Estado español en las relaciones internacionales"
+
+[[funcion]]
+institucion = "corona"
+etiqueta = "Sus actos necesitan refrendo; sin él no son válidos"
+art = "56.3"
+cita = "Sus actos estarán siempre refrendados en la forma establecida en el artículo 64, careciendo de validez sin dicho refrendo"
+
+[[funcion]]
+institucion = "corona"
+etiqueta = "Ejerce el derecho de gracia (no puede autorizar indultos generales)"
+art = "62.i"
+cita = "Ejercer el derecho de gracia con arreglo a la ley, que no podrá autorizar indultos generales."
+
+[[funcion]]
+institucion = "corona"
+etiqueta = "Manifiesta el consentimiento del Estado en los tratados internacionales"
+art = "63.2"
+cita = "Al Rey corresponde manifestar el consentimiento del Estado para obligarse internacionalmente por medio de tratados"
+
+[[funcion]]
+institucion = "cortes-generales"
+etiqueta = "Ejercen la potestad legislativa"
+art = "66.2"
+cita = "Las Cortes Generales ejercen la potestad legislativa del Estado"
+
+[[funcion]]
+institucion = "cortes-generales"
+etiqueta = "Aprueban los Presupuestos del Estado"
+art = "66.2"
+cita = "aprueban sus Presupuestos"
+
+[[funcion]]
+institucion = "cortes-generales"
+etiqueta = "Controlan la acción del Gobierno"
+art = "66.2"
+cita = "controlan la acción del Gobierno"
+
+[[funcion]]
+institucion = "cortes-generales"
+etiqueta = "Aprueban la reforma de la Constitución"
+art = "167.1"
+cita = "Los proyectos de reforma constitucional deberán ser aprobados por una mayoría de tres quintos de cada una de las Cámaras."
+
+[[funcion]]
+institucion = "congreso"
+etiqueta = "Elegido por sufragio universal cada cuatro años; la circunscripción es la provincia"
+art = "68.2"
+cita = "La circunscripción electoral es la provincia."
+
+[[funcion]]
+institucion = "congreso"
+etiqueta = "Tiene la iniciativa legislativa (con el Gobierno y el Senado)"
+art = "87.1"
+cita = "La iniciativa legislativa corresponde al Gobierno, al Congreso y al Senado"
+
+[[funcion]]
+institucion = "senado"
+etiqueta = "Cámara de representación territorial"
+art = "69.1"
+cita = "El Senado es la Cámara de representación territorial."
+
+[[funcion]]
+institucion = "senado"
+etiqueta = "Puede vetar o enmendar los proyectos de ley aprobados por el Congreso"
+art = "90.2"
+cita = "puede, mediante mensaje motivado, oponer su veto o introducir enmiendas al mismo"
+
+[[funcion]]
+institucion = "diputacion-permanente-congreso"
+etiqueta = "Asume las facultades de la Cámara cuando está disuelta o ha expirado su mandato"
+art = "78.2"
+cita = "la de asumir las facultades que correspondan a las Cámaras, de acuerdo con los artículos 86 y 116, en caso de que éstas hubieren sido disueltas o hubiere expirado su mandato"
+
+[[funcion]]
+institucion = "diputacion-permanente-senado"
+etiqueta = "Asume las facultades de la Cámara cuando está disuelta o ha expirado su mandato"
+art = "78.2"
+cita = "la de asumir las facultades que correspondan a las Cámaras, de acuerdo con los artículos 86 y 116, en caso de que éstas hubieren sido disueltas o hubiere expirado su mandato"
+
+[[funcion]]
+institucion = "defensor-pueblo"
+etiqueta = "Defiende los derechos fundamentales"
+art = "54"
+cita = "para la defensa de los derechos comprendidos en este Título"
+
+[[funcion]]
+institucion = "tribunal-cuentas"
+etiqueta = "Supremo órgano fiscalizador de las cuentas y la gestión económica del Estado"
+art = "136.1"
+cita = "El Tribunal de Cuentas es el supremo órgano fiscalizador de las cuentas y de la gestión económica de Estado, así como del sector público."
+
+[[funcion]]
+institucion = "gobierno"
+etiqueta = "Dirige la política interior y exterior y la defensa del Estado"
+art = "97"
+cita = "El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado."
+
+[[funcion]]
+institucion = "gobierno"
+etiqueta = "Ejerce la función ejecutiva y la potestad reglamentaria"
+art = "97"
+cita = "Ejerce la función ejecutiva y la potestad reglamentaria"
+
+[[funcion]]
+institucion = "gobierno"
+etiqueta = "Elabora los Presupuestos Generales del Estado"
+art = "134.1"
+cita = "Corresponde al Gobierno la elaboración de los Presupuestos Generales del Estado"
+
+[[funcion]]
+institucion = "gobierno"
+etiqueta = "Dicta decretos-leyes en caso de extraordinaria y urgente necesidad"
+art = "86.1"
+cita = "En caso de extraordinaria y urgente necesidad, el Gobierno podrá dictar disposiciones legislativas provisionales que tomarán la forma de Decretos-leyes"
+
+[[funcion]]
+institucion = "gobierno"
+etiqueta = "Tiene la iniciativa legislativa (proyectos de ley)"
+art = "87.1"
+cita = "La iniciativa legislativa corresponde al Gobierno, al Congreso y al Senado"
+
+[[funcion]]
+institucion = "gobierno"
+etiqueta = "Declara el estado de alarma y, con autorización del Congreso, el de excepción"
+art = "116.2"
+cita = "El estado de alarma será declarado por el Gobierno mediante decreto acordado en Consejo de Ministros"
+
+[[funcion]]
+institucion = "administracion-estado"
+etiqueta = "Sirve con objetividad los intereses generales, sometida a la ley y al Derecho"
+art = "103.1"
+cita = "La Administración Pública sirve con objetividad los intereses generales"
+
+[[funcion]]
+institucion = "fuerzas-seguridad"
+etiqueta = "Protegen los derechos y libertades y garantizan la seguridad ciudadana"
+art = "104.1"
+cita = "tendrán como misión proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana"
+
+[[funcion]]
+institucion = "fuerzas-armadas"
+etiqueta = "Garantizan la soberanía e independencia de España y el orden constitucional"
+art = "8.1"
+cita = "tienen como misión garantizar la soberanía e independencia de España, defender su integridad territorial y el ordenamiento constitucional"
+
+[[funcion]]
+institucion = "poder-judicial"
+etiqueta = "Jueces y magistrados independientes, inamovibles y sometidos solo a la ley"
+art = "117.1"
+cita = "independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley"
+
+[[funcion]]
+institucion = "juzgados-tribunales"
+etiqueta = "Juzgan y hacen ejecutar lo juzgado"
+art = "117.3"
+cita = "El ejercicio de la potestad jurisdiccional en todo tipo de procesos, juzgando y haciendo ejecutar lo juzgado"
+
+[[funcion]]
+institucion = "cgpj"
+etiqueta = "Gobierna el Poder Judicial: nombramientos, ascensos, inspección y disciplina"
+art = "122.2"
+cita = "en particular en materia de nombramientos, ascensos, inspección y régimen disciplinario"
+
+[[funcion]]
+institucion = "tribunal-supremo"
+etiqueta = "Órgano jurisdiccional superior en todos los órdenes"
+art = "123.1"
+cita = "es el órgano jurisdiccional superior en todos los órdenes"
+
+[[funcion]]
+institucion = "ministerio-fiscal"
+etiqueta = "Promueve la acción de la justicia en defensa de la legalidad"
+art = "124.1"
+cita = "tiene por misión promover la acción de la justicia en defensa de la legalidad, de los derechos de los ciudadanos y del interés público tutelado por la ley"
+
+[[funcion]]
+institucion = "ministerio-fiscal"
+etiqueta = "Vela por la independencia de los Tribunales"
+art = "124.1"
+cita = "velar por la independencia de los Tribunales"
+
+[[funcion]]
+institucion = "tribunal-constitucional"
+etiqueta = "Resuelve los recursos de inconstitucionalidad contra leyes"
+art = "161.1.a"
+cita = "Del recurso de inconstitucionalidad contra leyes y disposiciones normativas con fuerza de ley."
+
+[[funcion]]
+institucion = "tribunal-constitucional"
+etiqueta = "Resuelve los recursos de amparo por violación de derechos fundamentales"
+art = "161.1.b"
+cita = "Del recurso de amparo por violación de los derechos y libertades"
+
+[[funcion]]
+institucion = "tribunal-constitucional"
+etiqueta = "Resuelve los conflictos de competencia entre el Estado y las Comunidades Autónomas"
+art = "161.1.c"
+cita = "De los conflictos de competencia entre el Estado y las Comunidades Autónomas o de los de éstas entre sí."
+
+[[funcion]]
+institucion = "comunidades-autonomas"
+etiqueta = "Autogobierno: Asamblea Legislativa, Consejo de Gobierno y Presidente"
+art = "152.1"
+cita = "la organización institucional autonómica se basará en una Asamblea Legislativa"
+
+[[funcion]]
+institucion = "municipios"
+etiqueta = "Autonomía municipal garantizada por la Constitución"
+art = "140"
+cita = "La Constitución garantiza la autonomía de los municipios."
+
+[[funcion]]
+institucion = "provincias"
+etiqueta = "Gobierno y administración a cargo de las Diputaciones"
+art = "141.2"
+cita = "El gobierno y la administración autónoma de las provincias estarán encomendados a Diputaciones u otras Corporaciones de carácter representativo."
+
+# -----------------------------------------------------------------------------
+# Relaciones (red de contrapesos): origen → destino
+# -----------------------------------------------------------------------------
+
+# Origen del poder: el pueblo elige
+[[relacion]]
+origen = "pueblo"
+destino = "congreso"
+tipo = "elige"
+etiqueta = "Elige a los Diputados por sufragio universal"
+art = "68.1"
+cita = "Diputados, elegidos por sufragio universal, libre, igual, directo y secreto"
+
+[[relacion]]
+origen = "pueblo"
+destino = "senado"
+tipo = "elige"
+etiqueta = "Elige a cuatro Senadores por provincia"
+art = "69.2"
+cita = "En cada provincia se elegirán cuatro Senadores por sufragio universal"
+
+[[relacion]]
+origen = "pueblo"
+destino = "municipios"
+tipo = "elige"
+etiqueta = "Los vecinos eligen a los Concejales"
+art = "140"
+cita = "Los Concejales serán elegidos por los vecinos del municipio mediante sufragio universal"
+
+[[relacion]]
+origen = "comunidades-autonomas"
+destino = "senado"
+tipo = "designa"
+etiqueta = "Designan Senadores (uno más otro por cada millón de habitantes)"
+art = "69.5"
+cita = "Las Comunidades Autónomas designarán además un Senador y otro más por cada millón de habitantes de su respectivo territorio."
+
+# Corona
+[[relacion]]
+origen = "corona"
+destino = "cortes-generales"
+tipo = "sanciona"
+etiqueta = "Sanciona y promulga las leyes aprobadas por las Cortes"
+art = "91"
+cita = "El Rey sancionará en el plazo de quince días las leyes aprobadas por las Cortes Generales"
+
+[[relacion]]
+origen = "corona"
+destino = "cortes-generales"
+tipo = "convoca"
+etiqueta = "Convoca y disuelve las Cortes y convoca elecciones"
+art = "62.b"
+cita = "Convocar y disolver las Cortes Generales y convocar elecciones en los términos previstos en la Constitución."
+
+[[relacion]]
+origen = "corona"
+destino = "gobierno"
+tipo = "propone"
+etiqueta = "Propone el candidato a la Presidencia del Gobierno, tras consultar a los grupos"
+art = "99.1"
+cita = "previa consulta con los representantes designados por los Grupos políticos con representación parlamentaria"
+
+[[relacion]]
+origen = "corona"
+destino = "gobierno"
+tipo = "nombra"
+etiqueta = "Nombra al Presidente del Gobierno investido por el Congreso"
+art = "99.3"
+cita = "otorgare su confianza a dicho candidato, el Rey le nombrará Presidente"
+
+[[relacion]]
+origen = "corona"
+destino = "gobierno"
+tipo = "nombra"
+etiqueta = "Nombra y separa a los ministros, a propuesta del Presidente"
+art = "100"
+cita = "Los demás miembros del Gobierno serán nombrados y separados por el Rey, a propuesta de su Presidente."
+
+[[relacion]]
+origen = "corona"
+destino = "fuerzas-armadas"
+tipo = "dirige"
+etiqueta = "Ostenta el mando supremo de las Fuerzas Armadas"
+art = "62.h"
+cita = "El mando supremo de las Fuerzas Armadas."
+
+[[relacion]]
+origen = "corona"
+destino = "pueblo"
+tipo = "convoca"
+etiqueta = "Convoca referéndum a propuesta del Presidente, autorizado por el Congreso"
+art = "92.2"
+cita = "El referéndum será convocado por el Rey, mediante propuesta del Presidente del Gobierno, previamente autorizada por el Congreso de los Diputados."
+
+[[relacion]]
+origen = "corona"
+destino = "tribunal-constitucional"
+tipo = "nombra"
+etiqueta = "Nombra a los 12 magistrados del Tribunal Constitucional"
+art = "159.1"
+cita = "El Tribunal Constitucional se compone de 12 miembros nombrados por el Rey"
+
+[[relacion]]
+origen = "corona"
+destino = "cgpj"
+tipo = "nombra"
+etiqueta = "Nombra a los 20 vocales del CGPJ"
+art = "122.3"
+cita = "veinte miembros nombrados por el Rey por un período de cinco años"
+
+[[relacion]]
+origen = "corona"
+destino = "tribunal-supremo"
+tipo = "nombra"
+etiqueta = "Nombra al Presidente del Tribunal Supremo, a propuesta del CGPJ"
+art = "123.2"
+cita = "El Presidente del Tribunal Supremo será nombrado por el Rey, a propuesta del Consejo General del Poder Judicial"
+
+[[relacion]]
+origen = "corona"
+destino = "ministerio-fiscal"
+tipo = "nombra"
+etiqueta = "Nombra al Fiscal General del Estado, a propuesta del Gobierno"
+art = "124.4"
+cita = "El Fiscal General del Estado será nombrado por el Rey, a propuesta del Gobierno"
+
+# Refrendo de los actos del Rey
+[[relacion]]
+origen = "gobierno"
+destino = "corona"
+tipo = "refrenda"
+etiqueta = "El Presidente y los ministros refrendan los actos del Rey y responden de ellos"
+art = "64.1"
+cita = "Los actos del Rey serán refrendados por el Presidente del Gobierno y, en su caso, por los Ministros competentes."
+
+[[relacion]]
+origen = "congreso"
+destino = "corona"
+tipo = "refrenda"
+etiqueta = "El Presidente del Congreso refrenda la propuesta y el nombramiento del Presidente del Gobierno"
+art = "64.1"
+cita = "La propuesta y el nombramiento del Presidente del Gobierno, y la disolución prevista en el artículo 99, serán refrendados por el Presidente del Congreso."
+
+[[relacion]]
+origen = "cortes-generales"
+destino = "corona"
+tipo = "nombra"
+etiqueta = "Nombran la Regencia si no hay a quien corresponda"
+art = "59.3"
+cita = "Si no hubiere ninguna persona a quien corresponda la Regencia, ésta será nombrada por las Cortes Generales"
+
+# Cortes y Congreso frente al Gobierno
+[[relacion]]
+origen = "congreso"
+destino = "gobierno"
+tipo = "inviste"
+etiqueta = "Otorga la confianza al candidato a Presidente (investidura)"
+art = "99.3"
+cita = "Si el Congreso de los Diputados, por el voto de la mayoría absoluta de sus miembros, otorgare su confianza a dicho candidato"
+
+[[relacion]]
+origen = "congreso"
+destino = "gobierno"
+tipo = "censura"
+etiqueta = "Puede exigir la responsabilidad política del Gobierno con una moción de censura"
+art = "113.1"
+cita = "El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría absoluta de la moción de censura."
+
+[[relacion]]
+origen = "gobierno"
+destino = "congreso"
+tipo = "solicita_confianza"
+etiqueta = "El Presidente puede plantear una cuestión de confianza"
+art = "112"
+cita = "puede plantear ante el Congreso de los Diputados la cuestión de confianza"
+
+[[relacion]]
+origen = "cortes-generales"
+destino = "gobierno"
+tipo = "controla"
+etiqueta = "Someten al Gobierno a interpelaciones y preguntas"
+art = "111.1"
+cita = "El Gobierno y cada uno de sus miembros están sometidos a las interpelaciones y preguntas que se le formulen en las Cámaras."
+
+[[relacion]]
+origen = "cortes-generales"
+destino = "gobierno"
+tipo = "controla"
+etiqueta = "Pueden reclamar la presencia de los miembros del Gobierno"
+art = "110.1"
+cita = "Las Cámaras y sus Comisiones pueden reclamar la presencia de los miembros del Gobierno."
+
+[[relacion]]
+origen = "cortes-generales"
+destino = "gobierno"
+tipo = "aprueba"
+etiqueta = "Examinan, enmiendan y aprueban los Presupuestos que elabora el Gobierno"
+art = "134.1"
+cita = "a las Cortes Generales, su examen, enmienda y aprobación"
+
+[[relacion]]
+origen = "congreso"
+destino = "gobierno"
+tipo = "aprueba"
+etiqueta = "Convalida o deroga los decretos-leyes del Gobierno"
+art = "86.2"
+cita = "El Congreso habrá de pronunciarse expresamente dentro de dicho plazo sobre su convalidación o derogación"
+
+[[relacion]]
+origen = "cortes-generales"
+destino = "gobierno"
+tipo = "delega"
+etiqueta = "Pueden delegar en el Gobierno la potestad de dictar normas con rango de ley"
+art = "82.1"
+cita = "Las Cortes Generales podrán delegar en el Gobierno la potestad de dictar normas con rango de ley"
+
+[[relacion]]
+origen = "congreso"
+destino = "gobierno"
+tipo = "autoriza"
+etiqueta = "Autoriza la prórroga del estado de alarma"
+art = "116.2"
+cita = "sin cuya autorización no podrá ser prorrogado dicho plazo"
+
+[[relacion]]
+origen = "senado"
+destino = "congreso"
+tipo = "revisa"
+etiqueta = "Puede vetar o enmendar los proyectos aprobados por el Congreso, que decide al final"
+art = "90.2"
+cita = "El veto deberá ser aprobado por mayoría absoluta."
+
+# Gobierno frente a las Cortes y otros órganos
+[[relacion]]
+origen = "gobierno"
+destino = "cortes-generales"
+tipo = "disuelve"
+etiqueta = "El Presidente puede proponer la disolución de las Cámaras, que decreta el Rey"
+art = "115.1"
+cita = "podrá proponer la disolución del Congreso, del Senado o de las Cortes Generales, que será decretada por el Rey"
+
+[[relacion]]
+origen = "gobierno"
+destino = "administracion-estado"
+tipo = "dirige"
+etiqueta = "Dirige la Administración civil y militar"
+art = "97"
+cita = "la Administración civil y militar"
+
+[[relacion]]
+origen = "gobierno"
+destino = "fuerzas-armadas"
+tipo = "dirige"
+etiqueta = "Dirige la defensa del Estado"
+art = "97"
+cita = "y la defensa del Estado"
+
+[[relacion]]
+origen = "consejo-estado"
+destino = "gobierno"
+tipo = "asesora"
+etiqueta = "Supremo órgano consultivo del Gobierno"
+art = "107"
+cita = "El Consejo de Estado es el supremo órgano consultivo del Gobierno."
+
+[[relacion]]
+origen = "gobierno"
+destino = "comunidades-autonomas"
+tipo = "controla"
+etiqueta = "Puede adoptar medidas para obligar a una Comunidad a cumplir, con aprobación del Senado (art. 155)"
+art = "155.1"
+cita = "con la aprobación por mayoría absoluta del Senado, podrá adoptar las medidas necesarias para obligar a aquélla al cumplimiento forzoso de dichas obligaciones"
+
+[[relacion]]
+origen = "senado"
+destino = "gobierno"
+tipo = "autoriza"
+etiqueta = "Aprueba por mayoría absoluta las medidas del art. 155"
+art = "155.1"
+cita = "con la aprobación por mayoría absoluta del Senado"
+
+[[relacion]]
+origen = "gobierno"
+destino = "tribunal-constitucional"
+tipo = "recurre"
+etiqueta = "Puede impugnar ante el TC disposiciones de las Comunidades Autónomas"
+art = "161.2"
+cita = "El Gobierno podrá impugnar ante el Tribunal Constitucional las disposiciones y resoluciones adoptadas por los órganos de las Comunidades Autónomas."
+
+# Composición del Tribunal Constitucional
+[[relacion]]
+origen = "congreso"
+destino = "tribunal-constitucional"
+tipo = "propone"
+etiqueta = "Propone 4 magistrados por mayoría de tres quintos"
+art = "159.1"
+cita = "cuatro a propuesta del Congreso por mayoría de tres quintos de sus miembros"
+
+[[relacion]]
+origen = "senado"
+destino = "tribunal-constitucional"
+tipo = "propone"
+etiqueta = "Propone 4 magistrados por mayoría de tres quintos"
+art = "159.1"
+cita = "cuatro a propuesta del Senado, con idéntica mayoría"
+
+[[relacion]]
+origen = "gobierno"
+destino = "tribunal-constitucional"
+tipo = "propone"
+etiqueta = "Propone 2 magistrados"
+art = "159.1"
+cita = "dos a propuesta del Gobierno"
+
+[[relacion]]
+origen = "cgpj"
+destino = "tribunal-constitucional"
+tipo = "propone"
+etiqueta = "Propone 2 magistrados"
+art = "159.1"
+cita = "dos a propuesta del Consejo General del Poder Judicial"
+
+# Composición del CGPJ
+[[relacion]]
+origen = "congreso"
+destino = "cgpj"
+tipo = "propone"
+etiqueta = "Propone 4 vocales juristas por mayoría de tres quintos"
+art = "122.3"
+cita = "cuatro a propuesta del Congreso de los Diputados"
+
+[[relacion]]
+origen = "senado"
+destino = "cgpj"
+tipo = "propone"
+etiqueta = "Propone 4 vocales juristas por mayoría de tres quintos"
+art = "122.3"
+cita = "cuatro a propuesta del Senado, elegidos en ambos casos por mayoría de tres quintos de sus miembros"
+
+[[relacion]]
+origen = "cgpj"
+destino = "tribunal-supremo"
+tipo = "propone"
+etiqueta = "Propone al Presidente del Tribunal Supremo"
+art = "123.2"
+cita = "a propuesta del Consejo General del Poder Judicial"
+
+[[relacion]]
+origen = "cgpj"
+destino = "juzgados-tribunales"
+tipo = "gobierna"
+etiqueta = "Gobierna a jueces y magistrados: nombramientos, ascensos, inspección y disciplina"
+art = "122.2"
+cita = "en particular en materia de nombramientos, ascensos, inspección y régimen disciplinario"
+
+# Fiscal General
+[[relacion]]
+origen = "gobierno"
+destino = "ministerio-fiscal"
+tipo = "propone"
+etiqueta = "Propone al Fiscal General del Estado"
+art = "124.4"
+cita = "a propuesta del Gobierno, oído el Consejo General del Poder Judicial"
+
+[[relacion]]
+origen = "cgpj"
+destino = "ministerio-fiscal"
+tipo = "informa"
+etiqueta = "Es oído antes del nombramiento del Fiscal General"
+art = "124.4"
+cita = "oído el Consejo General del Poder Judicial"
+
+# Control judicial y constitucional
+[[relacion]]
+origen = "juzgados-tribunales"
+destino = "gobierno"
+tipo = "controla"
+etiqueta = "Controlan la potestad reglamentaria y la legalidad de la actuación administrativa"
+art = "106.1"
+cita = "Los Tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa"
+
+[[relacion]]
+origen = "tribunal-supremo"
+destino = "gobierno"
+tipo = "juzga"
+etiqueta = "Juzga la responsabilidad criminal del Presidente y los ministros"
+art = "102.1"
+cita = "La responsabilidad criminal del Presidente y los demás miembros del Gobierno será exigible, en su caso, ante la Sala de lo Penal del Tribunal Supremo."
+
+[[relacion]]
+origen = "tribunal-supremo"
+destino = "cortes-generales"
+tipo = "juzga"
+etiqueta = "Juzga las causas contra Diputados y Senadores"
+art = "71.3"
+cita = "En las causas contra Diputados y Senadores será competente la Sala de lo Penal del Tribunal Supremo."
+
+[[relacion]]
+origen = "tribunal-constitucional"
+destino = "cortes-generales"
+tipo = "controla"
+etiqueta = "Controla la constitucionalidad de las leyes"
+art = "161.1.a"
+cita = "Del recurso de inconstitucionalidad contra leyes y disposiciones normativas con fuerza de ley."
+
+[[relacion]]
+origen = "tribunal-constitucional"
+destino = "comunidades-autonomas"
+tipo = "controla"
+etiqueta = "Controla la constitucionalidad de las normas autonómicas con fuerza de ley"
+art = "153.a"
+cita = "Por el Tribunal Constitucional, el relativo a la constitucionalidad de sus disposiciones normativas con fuerza de ley."
+
+[[relacion]]
+origen = "juzgados-tribunales"
+destino = "tribunal-constitucional"
+tipo = "recurre"
+etiqueta = "Plantean cuestiones de inconstitucionalidad sobre leyes aplicables a un caso"
+art = "163"
+cita = "planteará la cuestión ante el Tribunal Constitucional"
+
+[[relacion]]
+origen = "defensor-pueblo"
+destino = "tribunal-constitucional"
+tipo = "recurre"
+etiqueta = "Puede interponer recurso de inconstitucionalidad"
+art = "162.1.a"
+cita = "el Presidente del Gobierno, el Defensor del Pueblo, 50 Diputados, 50 Senadores"
+
+[[relacion]]
+origen = "congreso"
+destino = "tribunal-constitucional"
+tipo = "recurre"
+etiqueta = "50 Diputados pueden interponer recurso de inconstitucionalidad"
+art = "162.1.a"
+cita = "50 Diputados"
+
+[[relacion]]
+origen = "senado"
+destino = "tribunal-constitucional"
+tipo = "recurre"
+etiqueta = "50 Senadores pueden interponer recurso de inconstitucionalidad"
+art = "162.1.a"
+cita = "50 Senadores"
+
+[[relacion]]
+origen = "comunidades-autonomas"
+destino = "tribunal-constitucional"
+tipo = "recurre"
+etiqueta = "Sus gobiernos y asambleas pueden interponer recurso de inconstitucionalidad"
+art = "162.1.a"
+cita = "los órganos colegiados ejecutivos de las Comunidades Autónomas y, en su caso, las Asambleas de las mismas"
+
+# Órganos de las Cortes
+[[relacion]]
+origen = "cortes-generales"
+destino = "defensor-pueblo"
+tipo = "designa"
+etiqueta = "Designan al Defensor del Pueblo, que les da cuenta"
+art = "54"
+cita = "designado por éstas"
+
+[[relacion]]
+origen = "defensor-pueblo"
+destino = "administracion-estado"
+tipo = "supervisa"
+etiqueta = "Supervisa la actividad de la Administración"
+art = "54"
+cita = "podrá supervisar la actividad de la Administración, dando cuenta a las Cortes Generales"
+
+[[relacion]]
+origen = "tribunal-cuentas"
+destino = "gobierno"
+tipo = "fiscaliza"
+etiqueta = "Fiscaliza las cuentas del Estado y del sector público"
+art = "136.2"
+cita = "Las cuentas del Estado y del sector público estatal se rendirán al Tribunal de Cuentas y serán censuradas por éste."
+
+[[relacion]]
+origen = "tribunal-cuentas"
+destino = "cortes-generales"
+tipo = "informa"
+etiqueta = "Remite a las Cortes un informe anual"
+art = "136.2"
+cita = "remitirá a las Cortes Generales un informe anual"
+
+[[relacion]]
+origen = "tribunal-cuentas"
+destino = "comunidades-autonomas"
+tipo = "fiscaliza"
+etiqueta = "Ejerce el control económico y presupuestario de las Comunidades Autónomas"
+art = "153.d"
+cita = "Por el Tribunal de Cuentas, el económico y presupuestario."
+
+# -----------------------------------------------------------------------------
+# Cargos
+# -----------------------------------------------------------------------------
+
+[[cargo]]
+id = "rey"
+institucion = "corona"
+nombre = "Rey"
+plazas = 1
+art = "56.1"
+cita = "El Rey es el Jefe del Estado"
+
+[[cargo]]
+id = "diputado"
+institucion = "congreso"
+nombre = "Diputado"
+plazas = 350
+norma = "BOE-A-1985-11672"
+art = "162.1"
+bloque = "acientosesentaydos"   # id del artículo en la API del BOE
+cita = "El Congreso está formado por trescientos cincuenta Diputados."
+
+[[cargo]]
+id = "senador"
+institucion = "senado"
+nombre = "Senador"
+art = "69.2"
+cita = "En cada provincia se elegirán cuatro Senadores"
+
+[[cargo]]
+id = "presidente-gobierno"
+institucion = "gobierno"
+nombre = "Presidente del Gobierno"
+plazas = 1
+art = "98.2"
+cita = "El Presidente dirige la acción del Gobierno y coordina las funciones de los demás miembros del mismo"
+
+[[cargo]]
+id = "vicepresidente-gobierno"
+institucion = "gobierno"
+nombre = "Vicepresidente del Gobierno"
+art = "98.1"
+cita = "de los Vicepresidentes, en su caso"
+
+[[cargo]]
+id = "ministro"
+institucion = "gobierno"
+nombre = "Ministro"
+art = "98.1"
+cita = "de los Ministros"
+
+[[cargo]]
+id = "magistrado-tc"
+institucion = "tribunal-constitucional"
+nombre = "Magistrado del Tribunal Constitucional"
+plazas = 12
+art = "159.1"
+cita = "El Tribunal Constitucional se compone de 12 miembros"
+
+[[cargo]]
+id = "presidente-ts-cgpj"
+institucion = "cgpj"
+nombre = "Presidente del Tribunal Supremo y del CGPJ"
+plazas = 1
+art = "122.3"
+cita = "por el Presidente del Tribunal Supremo, que lo presidirá"
+
+[[cargo]]
+id = "vocal-cgpj"
+institucion = "cgpj"
+nombre = "Vocal del Consejo General del Poder Judicial"
+plazas = 20
+art = "122.3"
+cita = "veinte miembros nombrados por el Rey por un período de cinco años"
+
+[[cargo]]
+id = "fiscal-general"
+institucion = "ministerio-fiscal"
+nombre = "Fiscal General del Estado"
+plazas = 1
+art = "124.4"
+cita = "El Fiscal General del Estado será nombrado por el Rey"
+
+[[cargo]]
+id = "defensor-pueblo"
+institucion = "defensor-pueblo"
+nombre = "Defensor del Pueblo"
+plazas = 1
+art = "54"
+cita = "la institución del Defensor del Pueblo"

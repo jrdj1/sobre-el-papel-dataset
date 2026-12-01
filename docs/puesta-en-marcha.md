@@ -25,7 +25,9 @@ Pasos manuales para dejar el dataset en la nube. Las cuentas, los proyectos y la
 2. Aplica las migraciones en orden. En el panel: **SQL Editor** → nueva consulta → pega el contenido completo del archivo → *Run*.
    1. `supabase/migrations/0001_esquema.sql`
    2. `supabase/migrations/0002_cargar_dia.sql`
-3. Comprueba en **Table Editor** que hay 9 tablas, todas con el candado de RLS activado.
+   3. `supabase/migrations/0003_estructura.sql` (estructura del Estado)
+   4. `supabase/migrations/0004_cargar_estructura_where.sql` (corrige la función de carga de 0003; después: `python ingesta/cargar_supabase.py --estructura`)
+3. Comprueba en **Table Editor** que hay 18 tablas (9 con 0001-0002 y 9 más con 0003), todas con el candado de RLS activado.
 4. En **Project Settings → API** (o *Data API* / *API Keys*), copia:
    - la **Project URL**;
    - la clave **secreta**: `service_role` (pestaña *Legacy*) o una `sb_secret_…`.

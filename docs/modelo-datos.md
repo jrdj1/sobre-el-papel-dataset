@@ -47,6 +47,48 @@ Acceso:
 - RLS activado en todas las tablas. La única política es de lectura (`SELECT`) para los roles `anon` y `authenticated`, y además se les retiran los permisos de escritura.
 - Solo escribe la carga (`ingesta/cargar_supabase.py`), con la clave `service_role`, que se salta el RLS y nunca sale de `.env` ni de los secrets de GitHub.
 
+## Estructura del Estado: `estructura/`
+
+Describe cómo está organizado el Estado: qué instituciones hay, qué hace cada una, cómo se controlan entre sí y qué cargos tienen. Es a la vez un árbol (cada institución tiene un padre) y una red (las relaciones entre instituciones cruzan el árbol).
+
+### Fuente de verdad
+
+- `estructura/*.toml`: anotación hecha a mano, versionada. Cada institución, función, relación y cargo lleva su **fundamento**: norma (identificador del BOE), artículo, apartado y una **cita literal** breve del artículo.
+- `estructura/preceptos.json`: texto literal de cada artículo citado, descargado de la API de legislación consolidada del BOE (`https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/<norma>/texto/bloque/a<N>`). Lo genera `ingesta/estructura.py descargar`. Se guarda la última versión vigente del artículo.
+- `ingesta/estructura.py validar` comprueba, sin red, que cada cita aparece literalmente en el texto de su artículo, que no hay identificadores repetidos y que todas las referencias (padre, origen, destino) existen. Si algo no cuadra, no se carga.
+
+Las anotaciones (`etiqueta` de funciones y relaciones, `padre` de cada institución) son descripciones breves y neutras escritas por el dataset para poder navegar. Lo que tiene valor de fuente es el texto literal del artículo, que siempre acompaña a la anotación. El `padre` sigue la dependencia que fija la norma (el Tribunal de Cuentas «dependerá directamente de las Cortes Generales»; el Consejo de Estado es «órgano consultivo del Gobierno») y, si no la fija, el título en que se regula (el Ministerio Fiscal cuelga del Poder Judicial porque la Constitución lo regula en su Título VI). Si un artículo de otra norma no tiene en la API el identificador `a<N>` (la LOREG los escribe en letra: `acientosesentaydos`), la anotación lo indica con `bloque`.
+
+### Capas
+
+1. **Núcleo constitucional** (`01-nucleo.toml`): Estado, soberanía, Corona, Cortes, Gobierno, Poder Judicial, Tribunal Constitucional, órganos constitucionales y organización territorial, con sus funciones y contrapesos según la Constitución.
+2. **Quién ocupa cada cargo** (pendiente): `persona`, `mandato` y `afiliacion`, a partir de los nombramientos y ceses del BOE (sección 2A).
+3. **Administración General del Estado** (pendiente): ministerios hasta direcciones generales, según sus reales decretos de estructura.
+4. **Comunidades autónomas** y 5. **Entidades locales y organismos públicos** (pendiente).
+
+### Tablas
+
+| Tabla | Campos | Notas |
+|---|---|---|
+| `norma` | id, titulo, rango, url | id del BOE, p. ej. `BOE-A-1978-31229` (Constitución) |
+| `precepto` | norma_id, articulo, titulo, texto, fecha_vigencia, url | Texto literal del artículo. Clave: (norma_id, articulo) |
+| `institucion` | id, nombre, tipo, poder, ambito, padre_id, orden, *fundamento* | `poder` ∈ {legislativo, ejecutivo, judicial} o vacío |
+| `funcion` | id, institucion_id, etiqueta, *fundamento* | |
+| `relacion` | id, origen_id, destino_id, tipo, etiqueta, *fundamento* | Contrapesos: quién elige, nombra, controla… a quién |
+| `cargo` | id, institucion_id, nombre, plazas, *fundamento* | `plazas` vacío si la norma no fija un número |
+| `persona` | id, nombre | Capa 2. Solo el nombre: nada de datos privados |
+| `mandato` | id, persona_id, cargo_id, desde, hasta, propuesto_por, fuente_nombramiento, fuente_cese | Capa 2. `propuesto_por` es una institución, tal como consta en el nombramiento |
+| `afiliacion` | persona_id, formacion, desde, hasta, fuente | Capa 2. Solo si una fuente oficial la publica; si no, no hay fila |
+
+*fundamento* = `norma_id`, `articulo`, `apartado`, `cita`. `(norma_id, articulo)` apunta a `precepto`.
+
+Valores cerrados:
+- `institucion.tipo` ∈ {`estado`, `soberania`, `jefatura_estado`, `camara`, `parlamento`, `gobierno`, `administracion`, `organo_constitucional`, `organo_auxiliar`, `organo_consultivo`, `organo_judicial`, `ministerio_fiscal`, `fuerzas`, `territorial`}
+- `institucion.ambito` ∈ {`estatal`, `autonomico`, `local`}
+- `relacion.tipo` ∈ {`elige`, `designa`, `nombra`, `propone`, `inviste`, `censura`, `solicita_confianza`, `controla`, `disuelve`, `convoca`, `sanciona`, `refrenda`, `aprueba`, `autoriza`, `delega`, `revisa`, `recurre`, `juzga`, `fiscaliza`, `supervisa`, `asesora`, `dirige`, `gobierna`, `informa`}
+
+Carga: `cargar_db.py` incluye la estructura en SQLite; `cargar_supabase.py --estructura` la envía a la función `cargar_estructura(datos jsonb)` (migración `0003`), que reemplaza funciones y relaciones y actualiza el resto en una sola transacción.
+
 ## JSON diarios: `ingesta/salida/AAAA-MM-DD/`
 
 - `boe.json`: lista de disposiciones `{id, titulo, seccion, seccion_nombre, departamento, epigrafe, url_pdf, url_html}`.

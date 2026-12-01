@@ -20,6 +20,7 @@ import sqlite3
 import sys
 from pathlib import Path
 
+import estructura
 from normalizar import TABLAS, carpetas_de_salida, normalizar_dia
 
 RAIZ = Path(__file__).resolve().parent
@@ -121,6 +122,101 @@ CREATE TABLE IF NOT EXISTS fuente (
     consultado  TEXT
 );
 
+-- Estructura del Estado (estructura/*.toml; ver docs/modelo-datos.md).
+CREATE TABLE IF NOT EXISTS norma (
+    id      TEXT PRIMARY KEY,                  -- 'BOE-A-1978-31229'
+    titulo  TEXT NOT NULL,
+    rango   TEXT,
+    url     TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS precepto (
+    norma_id        TEXT NOT NULL REFERENCES norma(id),
+    articulo        TEXT NOT NULL,
+    titulo          TEXT,
+    texto           TEXT NOT NULL,             -- literal, última versión vigente
+    fecha_vigencia  TEXT,
+    url             TEXT NOT NULL,
+    PRIMARY KEY (norma_id, articulo)
+);
+
+CREATE TABLE IF NOT EXISTS institucion (
+    id        TEXT PRIMARY KEY,
+    nombre    TEXT NOT NULL,
+    tipo      TEXT NOT NULL,
+    poder     TEXT,
+    ambito    TEXT NOT NULL DEFAULT 'estatal',
+    padre_id  TEXT REFERENCES institucion(id),
+    orden     INTEGER,
+    capa      INTEGER NOT NULL,
+    norma_id  TEXT NOT NULL,
+    articulo  TEXT NOT NULL,
+    apartado  TEXT,
+    cita      TEXT NOT NULL,
+    FOREIGN KEY (norma_id, articulo) REFERENCES precepto(norma_id, articulo)
+);
+
+CREATE TABLE IF NOT EXISTS funcion (
+    id              TEXT PRIMARY KEY,
+    institucion_id  TEXT NOT NULL REFERENCES institucion(id),
+    etiqueta        TEXT NOT NULL,
+    norma_id        TEXT NOT NULL,
+    articulo        TEXT NOT NULL,
+    apartado        TEXT,
+    cita            TEXT NOT NULL,
+    FOREIGN KEY (norma_id, articulo) REFERENCES precepto(norma_id, articulo)
+);
+
+CREATE TABLE IF NOT EXISTS relacion (
+    id          TEXT PRIMARY KEY,
+    origen_id   TEXT NOT NULL REFERENCES institucion(id),
+    destino_id  TEXT NOT NULL REFERENCES institucion(id),
+    tipo        TEXT NOT NULL,
+    etiqueta    TEXT NOT NULL,
+    norma_id    TEXT NOT NULL,
+    articulo    TEXT NOT NULL,
+    apartado    TEXT,
+    cita        TEXT NOT NULL,
+    FOREIGN KEY (norma_id, articulo) REFERENCES precepto(norma_id, articulo)
+);
+
+CREATE TABLE IF NOT EXISTS cargo (
+    id              TEXT PRIMARY KEY,
+    institucion_id  TEXT NOT NULL REFERENCES institucion(id),
+    nombre          TEXT NOT NULL,
+    plazas          INTEGER,
+    norma_id        TEXT NOT NULL,
+    articulo        TEXT NOT NULL,
+    apartado        TEXT,
+    cita            TEXT NOT NULL,
+    FOREIGN KEY (norma_id, articulo) REFERENCES precepto(norma_id, articulo)
+);
+
+CREATE TABLE IF NOT EXISTS persona (
+    id      TEXT PRIMARY KEY,
+    nombre  TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS mandato (
+    id                   TEXT PRIMARY KEY,
+    persona_id           TEXT NOT NULL REFERENCES persona(id),
+    cargo_id             TEXT NOT NULL REFERENCES cargo(id),
+    desde                TEXT,
+    hasta                TEXT,
+    propuesto_por        TEXT REFERENCES institucion(id),
+    fuente_nombramiento  TEXT,
+    fuente_cese          TEXT
+);
+
+CREATE TABLE IF NOT EXISTS afiliacion (
+    persona_id  TEXT NOT NULL REFERENCES persona(id),
+    formacion   TEXT NOT NULL,
+    desde       TEXT,
+    hasta       TEXT,
+    fuente      TEXT NOT NULL,
+    PRIMARY KEY (persona_id, formacion, fuente)
+);
+
 -- Tablas del canal de vídeos heredadas del diseño inicial: no son del dataset.
 DROP TABLE IF EXISTS afirmacion_fuente;
 DROP TABLE IF EXISTS afirmacion;
@@ -172,6 +268,41 @@ def cargar_dia(con: sqlite3.Connection, carpeta: Path) -> tuple[int, int, int]:
     return len(datos["disposiciones"]), len(datos["votaciones"]), len(datos["votos"])
 
 
+# Estructura: lista de filas → (tabla, clave primaria). Mismo orden y reglas que
+# la función cargar_estructura() de Postgres (migración 0003).
+ESTRUCTURA = [
+    ("normas", "norma", "id"),
+    ("preceptos", "precepto", "norma_id, articulo"),
+    ("instituciones", "institucion", "id"),
+    ("cargos", "cargo", "id"),
+    ("funciones", "funcion", "id"),
+    ("relaciones", "relacion", "id"),
+]
+
+
+def cargar_estructura(con: sqlite3.Connection) -> dict[str, int]:
+    datos = estructura.filas()  # valida antes de tocar la base
+    con.execute("DELETE FROM funcion")
+    con.execute("DELETE FROM relacion")
+    for lista, tabla, clave in ESTRUCTURA:
+        for fila in datos[lista]:
+            columnas = ", ".join(fila)
+            marcas = ", ".join("?" * len(fila))
+            claves = {c.strip() for c in clave.split(",")}
+            cambios = ", ".join(f"{c} = excluded.{c}" for c in fila if c not in claves)
+            con.execute(f"INSERT INTO {tabla}({columnas}) VALUES ({marcas}) "
+                        f"ON CONFLICT({clave}) DO UPDATE SET {cambios}", tuple(fila.values()))
+    # Lo que ya no está en la anotación.
+    for lista, tabla in (("cargos", "cargo"), ("instituciones", "institucion"), ("normas", "norma")):
+        ids = [f["id"] for f in datos[lista]]
+        con.execute(f"DELETE FROM {tabla} WHERE id NOT IN ({', '.join('?' * len(ids))})", ids)
+    pares = {(f["norma_id"], f["articulo"]) for f in datos["preceptos"]}
+    for par in con.execute("SELECT norma_id, articulo FROM precepto").fetchall():
+        if par not in pares:
+            con.execute("DELETE FROM precepto WHERE norma_id = ? AND articulo = ?", par)
+    return {k: len(v) for k, v in datos.items()}
+
+
 def main() -> None:
     for flujo in (sys.stdout, sys.stderr):
         if hasattr(flujo, "reconfigure"):
@@ -194,6 +325,9 @@ def main() -> None:
         for c in carpetas:
             n_boe, n_vot, n_votos = cargar_dia(con, c)
             print(f"→ {c.name}: {n_boe} BOE · {n_vot} votaciones · {n_votos} votos individuales")
+        if not args.fecha and estructura.PRECEPTOS.exists():
+            n = cargar_estructura(con)
+            print("→ estructura: " + ", ".join(f"{v} {k}" for k, v in n.items()))
     con.close()
 
 

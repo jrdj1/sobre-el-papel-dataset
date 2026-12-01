@@ -24,9 +24,12 @@ F:\Proyectos_GitHub\sobre-el-papel-dataset\
 │   ├── normalizar.py        # convierte salida/AAAA-MM-DD/ en filas (común a ambos cargadores)
 │   ├── cargar_db.py         # vuelca salida/ en db/radar.sqlite (idempotente)
 │   ├── cargar_supabase.py   # vuelca salida/ en Supabase vía cargar_dia() (idempotente)
+│   ├── estructura.py        # descarga y valida los artículos citados en estructura/
+│   ├── historico_congreso.py # todos los días con votaciones de una legislatura
 │   ├── db/radar.sqlite      # copia local, ignorada en git
 │   └── salida/AAAA-MM-DD/   # boe.json, votaciones.json, resumen.md
-├── supabase/migrations/     # esquema Postgres (0001) y función de carga (0002)
+├── supabase/migrations/     # esquema (0001), carga diaria (0002), estructura del Estado (0003-0004)
+├── estructura/              # anotación del Estado (*.toml, con cita literal) y preceptos.json (texto del BOE)
 ├── informes/                # (pendiente) informes .md y .pdf para consumidores
 ├── web/                     # (pendiente) Next.js desplegado en Vercel
 ├── .env.example             # variables necesarias, sin valores (copiar a .env)
@@ -54,6 +57,9 @@ python ingesta/cargar_db.py --fecha 2026-09-30
 python ingesta/cargar_supabase.py --fecha 2026-09-30   # necesita .env
 python ingesta/cargar_supabase.py --volcar carpeta/    # sin red: escribe lo que enviaría
 python ingesta/historico_congreso.py --legislatura XV  # todos los días con votaciones (reanudable)
+python ingesta/estructura.py descargar                # artículos citados en estructura/*.toml → preceptos.json
+python ingesta/estructura.py validar                  # sin red: cada cita aparece literal en su artículo
+python ingesta/cargar_supabase.py --estructura        # carga la estructura (necesita la migración 0003)
 npm --prefix web run dev                               # web en local (necesita web/.env.local)
 ```
 
@@ -94,3 +100,6 @@ Pendiente:
 - [ ] Desglose de votaciones por llamamiento desde el Diario de Sesiones.
 - [ ] Datos de diputados y grupos (circunscripción, partido, nombre completo del grupo) desde Open Data.
 - [ ] Informes en PDF.
+- [x] Estructura del Estado, capa 1 (núcleo constitucional): 24 instituciones, 42 funciones, 60 relaciones y 11 cargos, cada uno con su cita literal validada contra el BOE. Probada en SQLite y PGlite y cargada en Supabase el 01/12/2026 (migraciones 0003 y 0004).
+- [ ] Estructura, capa 2: quién ocupa cada cargo (mandatos desde los nombramientos y ceses del BOE).
+- [ ] Estructura, capas 3-5: Administración General del Estado, comunidades autónomas y entidades locales.
