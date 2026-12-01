@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { stratify, tree, type HierarchyPointNode } from "d3-hierarchy";
 import type { Estructura, Institucion, Relacion } from "@/lib/datos";
+import { fechaCorta } from "@/lib/formato";
 
 // --------------------------------------------------------------------------
 // Vocabulario
@@ -334,6 +335,27 @@ function Articulo({
   return p ? <a href={p.url} target="_blank" rel="noreferrer">{ref} {norma}</a> : <span>{ref}</span>;
 }
 
+function Titulares({ mandatos }: { mandatos: Estructura["mandatos"] }) {
+  if (!mandatos.length) return null;
+  return (
+    <ul className="titulares">
+      {mandatos.map((m) => (
+        <li key={m.id}>
+          <b>{m.persona?.nombre ?? m.persona_id}</b>
+          {m.denominacion && <span className="meta"> · {m.denominacion}</span>}
+          <span className="meta">
+            {" · "}
+            {m.fuente_nombramiento ? <a href={m.fuente_nombramiento} target="_blank" rel="noreferrer">desde {fechaCorta(m.desde ?? "")}</a> : `desde ${m.desde}`}
+            {m.en_funciones && m.hasta && (
+              <> · {m.fuente_cese ? <a href={m.fuente_cese} target="_blank" rel="noreferrer">en funciones</a> : "en funciones"} desde {fechaCorta(m.hasta)}</>
+            )}
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 function ListaRel({
   lista, otro, porId, preceptos, onSeleccion,
 }: {
@@ -439,7 +461,10 @@ function Panel({
           <h3>Cargos</h3>
           <ul>
             {cargos.map((c) => (
-              <li key={c.id}>{c.nombre}{c.plazas ? ` (${c.plazas})` : ""} <span className="meta">· <Articulo f={c} preceptos={preceptos} /></span></li>
+              <li key={c.id}>
+                {c.nombre}{c.plazas ? ` (${c.plazas})` : ""} <span className="meta">· <Articulo f={c} preceptos={preceptos} /></span>
+                <Titulares mandatos={datos.mandatos.filter((m) => m.cargo_id === c.id && (m.hasta === null || m.en_funciones))} />
+              </li>
             ))}
           </ul>
         </>

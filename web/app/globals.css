@@ -244,3 +244,22 @@ button.enlace { font: inherit; background: none; border: 0; padding: 0; color: v
 .nodo:focus-visible circle, .arista .zona:focus-visible { outline: none; stroke: var(--acento); }
 .arbol .enlaces path { fill: none; stroke: var(--linea); stroke-width: 1.5; }
 .nodo:focus, .arista .zona:focus { outline: none; }
+
+/* Línea de tiempo del Gobierno */
+.linea-gobierno { margin: 0; }
+.linea-gobierno svg { min-width: 720px; }
+.linea-gobierno text { font-size: 12px; fill: var(--texto); }
+.linea-gobierno .eje line { stroke: var(--linea); }
+.linea-gobierno .eje text { fill: var(--suave); }
+.barra rect:not([fill]) { fill: var(--eje); }
+.barra.presidente-gobierno rect:not([fill]) { fill: var(--texto); }
+.barra.vicepresidente-gobierno rect:not([fill]) { fill: var(--leg); }
+.fondo-rayado { fill: var(--panel); }
+.raya { stroke: var(--suave); stroke-width: 3; }
+.leyenda-linea { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; font-size: 0.85rem; margin-top: 0.6rem; align-items: center; }
+.muestra { display: inline-block; width: 1.4rem; height: 0.6rem; border-radius: 2px; vertical-align: middle; margin-right: 0.3rem; background: var(--eje); }
+.muestra.presidente-gobierno { background: var(--texto); }
+.muestra.vicepresidente-gobierno { background: var(--leg); }
+.muestra.rayado { background: repeating-linear-gradient(45deg, var(--suave) 0 2px, var(--panel) 2px 5px); }
+.titulares { list-style: none; padding: 0; margin: 0.3rem 0 0; }
+.titulares li { padding: 0.15rem 0; }

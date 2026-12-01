@@ -16,6 +16,7 @@ Uso:
 from __future__ import annotations
 
 import argparse
+import json
 import sqlite3
 import sys
 from pathlib import Path
@@ -201,8 +202,10 @@ CREATE TABLE IF NOT EXISTS mandato (
     id                   TEXT PRIMARY KEY,
     persona_id           TEXT NOT NULL REFERENCES persona(id),
     cargo_id             TEXT NOT NULL REFERENCES cargo(id),
+    denominacion         TEXT,                 -- literal del BOE: 'Ministra de Defensa'
     desde                TEXT,
     hasta                TEXT,
+    en_funciones         INTEGER NOT NULL DEFAULT 0,
     propuesto_por        TEXT REFERENCES institucion(id),
     fuente_nombramiento  TEXT,
     fuente_cese          TEXT
@@ -303,6 +306,31 @@ def cargar_estructura(con: sqlite3.Connection) -> dict[str, int]:
     return {k: len(v) for k, v in datos.items()}
 
 
+MANDATOS = RAIZ.parent / "estructura" / "mandatos.json"
+
+
+def cargar_mandatos(con: sqlite3.Connection) -> dict[str, int]:
+    """Capa 2 (estructura/mandatos.json): reemplaza todos los mandatos."""
+    # Bases creadas antes de la capa 2 no tienen estas columnas.
+    columnas = {c[1] for c in con.execute("PRAGMA table_info(mandato)")}
+    if "denominacion" not in columnas:
+        con.execute("ALTER TABLE mandato ADD COLUMN denominacion TEXT")
+    if "en_funciones" not in columnas:
+        con.execute("ALTER TABLE mandato ADD COLUMN en_funciones INTEGER NOT NULL DEFAULT 0")
+    datos = json.loads(MANDATOS.read_text(encoding="utf-8"))
+    con.execute("DELETE FROM mandato")
+    for p in datos["personas"]:
+        con.execute("INSERT INTO persona(id, nombre) VALUES (?, ?) "
+                    "ON CONFLICT(id) DO UPDATE SET nombre = excluded.nombre", (p["id"], p["nombre"]))
+    for m in datos["mandatos"]:
+        con.execute(f"INSERT INTO mandato({', '.join(m)}) VALUES ({', '.join('?' * len(m))})",
+                    tuple(int(v) if isinstance(v, bool) else v for v in m.values()))
+    ids = [p["id"] for p in datos["personas"]]
+    con.execute(f"DELETE FROM persona WHERE id NOT IN ({', '.join('?' * len(ids))}) "
+                "AND id NOT IN (SELECT persona_id FROM afiliacion)", ids)
+    return {"personas": len(datos["personas"]), "mandatos": len(datos["mandatos"])}
+
+
 def main() -> None:
     for flujo in (sys.stdout, sys.stderr):
         if hasattr(flujo, "reconfigure"):
@@ -328,6 +356,9 @@ def main() -> None:
         if not args.fecha and estructura.PRECEPTOS.exists():
             n = cargar_estructura(con)
             print("→ estructura: " + ", ".join(f"{v} {k}" for k, v in n.items()))
+            if MANDATOS.exists():
+                n = cargar_mandatos(con)
+                print("→ mandatos: " + ", ".join(f"{v} {k}" for k, v in n.items()))
     con.close()
 
 

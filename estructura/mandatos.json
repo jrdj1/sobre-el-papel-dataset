@@ -1,0 +1,571 @@
+{
+  "cobertura": {
+    "desde": "2023-11-17",
+    "hasta": "2026-12-01",
+    "cargos": [
+      "presidente-gobierno",
+      "vicepresidente-gobierno",
+      "ministro"
+    ]
+  },
+  "personas": [
+    {
+      "id": "ana-maria-del-carmen-redondo-garcia",
+      "nombre": "Ana María del Carmen Redondo García"
+    },
+    {
+      "id": "angel-victor-torres-perez",
+      "nombre": "Ángel Víctor Torres Pérez"
+    },
+    {
+      "id": "arcadi-espana-garcia",
+      "nombre": "Arcadi España García"
+    },
+    {
+      "id": "carlos-cuerpo-caballero",
+      "nombre": "Carlos Cuerpo Caballero"
+    },
+    {
+      "id": "diana-morant-ripoll",
+      "nombre": "Diana Morant Ripoll"
+    },
+    {
+      "id": "elma-saiz-delgado",
+      "nombre": "Elma Saiz Delgado"
+    },
+    {
+      "id": "ernest-urtasun-domenech",
+      "nombre": "Ernest Urtasun Domènech"
+    },
+    {
+      "id": "felix-bolanos-garcia",
+      "nombre": "Félix Bolaños García"
+    },
+    {
+      "id": "fernando-grande-marlaska-gomez",
+      "nombre": "Fernando Grande-Marlaska Gómez"
+    },
+    {
+      "id": "isabel-rodriguez-garcia",
+      "nombre": "Isabel Rodríguez García"
+    },
+    {
+      "id": "jordi-hereu-boher",
+      "nombre": "Jordi Hereu Boher"
+    },
+    {
+      "id": "jose-luis-escriva-belmonte",
+      "nombre": "José Luis Escrivá Belmonte"
+    },
+    {
+      "id": "jose-manuel-albares-bueno",
+      "nombre": "José Manuel Albares Bueno"
+    },
+    {
+      "id": "luis-planas-puchades",
+      "nombre": "Luis Planas Puchades"
+    },
+    {
+      "id": "maria-del-pilar-alegria-continente",
+      "nombre": "María del Pilar Alegría Continente"
+    },
+    {
+      "id": "maria-jesus-montero-cuadrado",
+      "nombre": "María Jesús Montero Cuadrado"
+    },
+    {
+      "id": "maria-margarita-robles-fernandez",
+      "nombre": "María Margarita Robles Fernández"
+    },
+    {
+      "id": "milagros-tolon-jaime",
+      "nombre": "Milagros Tolón Jaime"
+    },
+    {
+      "id": "monica-garcia-gomez",
+      "nombre": "Mónica García Gómez"
+    },
+    {
+      "id": "nadia-maria-calvino-santamaria",
+      "nombre": "Nadia María Calviño Santamaría"
+    },
+    {
+      "id": "oscar-lopez-agueda",
+      "nombre": "Óscar López Águeda"
+    },
+    {
+      "id": "oscar-puente-santiago",
+      "nombre": "Óscar Puente Santiago"
+    },
+    {
+      "id": "pablo-bustinduy-amador",
+      "nombre": "Pablo Bustinduy Amador"
+    },
+    {
+      "id": "pedro-sanchez-perez-castejon",
+      "nombre": "Pedro Sánchez Pérez-Castejón"
+    },
+    {
+      "id": "sara-aagesen-munoz",
+      "nombre": "Sara Aagesen Muñoz"
+    },
+    {
+      "id": "sira-abed-rego",
+      "nombre": "Sira Abed Rego"
+    },
+    {
+      "id": "teresa-ribera-rodriguez",
+      "nombre": "Teresa Ribera Rodríguez"
+    },
+    {
+      "id": "yolanda-diaz-perez",
+      "nombre": "Yolanda Díaz Pérez"
+    }
+  ],
+  "mandatos": [
+    {
+      "id": "pedro-sanchez-perez-castejon--presidente-gobierno--2023-11-17",
+      "persona_id": "pedro-sanchez-perez-castejon",
+      "cargo_id": "presidente-gobierno",
+      "denominacion": "Presidente del Gobierno",
+      "desde": "2023-11-17",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": null,
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23302",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185"
+    },
+    {
+      "id": "ana-maria-del-carmen-redondo-garcia--ministro--2023-11-21",
+      "persona_id": "ana-maria-del-carmen-redondo-garcia",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Igualdad",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "angel-victor-torres-perez--ministro--2023-11-21",
+      "persona_id": "angel-victor-torres-perez",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro de Política Territorial y Memoria Democrática",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "diana-morant-ripoll--ministro--2023-11-21",
+      "persona_id": "diana-morant-ripoll",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Ciencia, Innovación y Universidades",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "elma-saiz-delgado--ministro--2023-11-21",
+      "persona_id": "elma-saiz-delgado",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Inclusión, Seguridad Social y Migraciones",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "ernest-urtasun-domenech--ministro--2023-11-21",
+      "persona_id": "ernest-urtasun-domenech",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro de Cultura",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "felix-bolanos-garcia--ministro--2023-11-21",
+      "persona_id": "felix-bolanos-garcia",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro de la Presidencia, Justicia y Relaciones con las Cortes",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "fernando-grande-marlaska-gomez--ministro--2023-11-21",
+      "persona_id": "fernando-grande-marlaska-gomez",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro del Interior",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "isabel-rodriguez-garcia--ministro--2023-11-21",
+      "persona_id": "isabel-rodriguez-garcia",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Vivienda y Agenda Urbana",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "jordi-hereu-boher--ministro--2023-11-21",
+      "persona_id": "jordi-hereu-boher",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro de Industria y Turismo",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "jose-luis-escriva-belmonte--ministro--2023-11-21",
+      "persona_id": "jose-luis-escriva-belmonte",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro de Transformación Digital",
+      "desde": "2023-11-21",
+      "hasta": "2023-12-29",
+      "en_funciones": false,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26733"
+    },
+    {
+      "id": "jose-manuel-albares-bueno--ministro--2023-11-21",
+      "persona_id": "jose-manuel-albares-bueno",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro de Asuntos Exteriores, Unión Europea y Cooperación",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "luis-planas-puchades--ministro--2023-11-21",
+      "persona_id": "luis-planas-puchades",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro de Agricultura, Pesca y Alimentación",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "maria-del-pilar-alegria-continente--ministro--2023-11-21",
+      "persona_id": "maria-del-pilar-alegria-continente",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Educación, Formación Profesional y Deportes",
+      "desde": "2023-11-21",
+      "hasta": "2025-12-22",
+      "en_funciones": false,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26352"
+    },
+    {
+      "id": "maria-jesus-montero-cuadrado--ministro--2023-11-21",
+      "persona_id": "maria-jesus-montero-cuadrado",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Hacienda y Función Pública",
+      "desde": "2023-11-21",
+      "hasta": "2023-12-29",
+      "en_funciones": false,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26731"
+    },
+    {
+      "id": "maria-jesus-montero-cuadrado--vicepresidente-gobierno--2023-11-21",
+      "persona_id": "maria-jesus-montero-cuadrado",
+      "cargo_id": "vicepresidente-gobierno",
+      "denominacion": "Vicepresidenta Cuarta del Gobierno",
+      "desde": "2023-11-21",
+      "hasta": "2023-12-29",
+      "en_funciones": false,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23542",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26730"
+    },
+    {
+      "id": "maria-margarita-robles-fernandez--ministro--2023-11-21",
+      "persona_id": "maria-margarita-robles-fernandez",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Defensa",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "monica-garcia-gomez--ministro--2023-11-21",
+      "persona_id": "monica-garcia-gomez",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Sanidad",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "nadia-maria-calvino-santamaria--ministro--2023-11-21",
+      "persona_id": "nadia-maria-calvino-santamaria",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Economía, Comercio y Empresa",
+      "desde": "2023-11-21",
+      "hasta": "2023-12-29",
+      "en_funciones": false,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26732"
+    },
+    {
+      "id": "nadia-maria-calvino-santamaria--vicepresidente-gobierno--2023-11-21",
+      "persona_id": "nadia-maria-calvino-santamaria",
+      "cargo_id": "vicepresidente-gobierno",
+      "denominacion": "Vicepresidenta Primera del Gobierno",
+      "desde": "2023-11-21",
+      "hasta": "2023-12-29",
+      "en_funciones": false,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23539",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26729"
+    },
+    {
+      "id": "oscar-puente-santiago--ministro--2023-11-21",
+      "persona_id": "oscar-puente-santiago",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro de Transportes y Movilidad Sostenible",
+      "desde": "2023-11-21",
+      "hasta": "2026-11-04",
+      "en_funciones": false,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23171"
+    },
+    {
+      "id": "pablo-bustinduy-amador--ministro--2023-11-21",
+      "persona_id": "pablo-bustinduy-amador",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro de Derechos Sociales, Consumo y Agenda 2030",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "sira-abed-rego--ministro--2023-11-21",
+      "persona_id": "sira-abed-rego",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Juventud e Infancia",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "teresa-ribera-rodriguez--ministro--2023-11-21",
+      "persona_id": "teresa-ribera-rodriguez",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra para la Transición Ecológica y el Reto Demográfico",
+      "desde": "2023-11-21",
+      "hasta": "2024-11-25",
+      "en_funciones": false,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-24519"
+    },
+    {
+      "id": "teresa-ribera-rodriguez--vicepresidente-gobierno--2023-11-21",
+      "persona_id": "teresa-ribera-rodriguez",
+      "cargo_id": "vicepresidente-gobierno",
+      "denominacion": "Vicepresidenta Tercera del Gobierno",
+      "desde": "2023-11-21",
+      "hasta": "2024-11-25",
+      "en_funciones": false,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23541",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-24518"
+    },
+    {
+      "id": "yolanda-diaz-perez--ministro--2023-11-21",
+      "persona_id": "yolanda-diaz-perez",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Trabajo y Economía Social",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23543",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "yolanda-diaz-perez--vicepresidente-gobierno--2023-11-21",
+      "persona_id": "yolanda-diaz-perez",
+      "cargo_id": "vicepresidente-gobierno",
+      "denominacion": "Vicepresidenta Segunda del Gobierno",
+      "desde": "2023-11-21",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23540",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "carlos-cuerpo-caballero--ministro--2023-12-29",
+      "persona_id": "carlos-cuerpo-caballero",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro de Economía, Comercio y Empresa",
+      "desde": "2023-12-29",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26736",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "jose-luis-escriva-belmonte--ministro--2023-12-29",
+      "persona_id": "jose-luis-escriva-belmonte",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro para la Transformación Digital y de la Función Pública",
+      "desde": "2023-12-29",
+      "hasta": "2024-09-06",
+      "en_funciones": false,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26737",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-17931"
+    },
+    {
+      "id": "maria-jesus-montero-cuadrado--ministro--2023-12-29",
+      "persona_id": "maria-jesus-montero-cuadrado",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Hacienda",
+      "desde": "2023-12-29",
+      "hasta": "2026-03-27",
+      "en_funciones": false,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26735",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-7046"
+    },
+    {
+      "id": "maria-jesus-montero-cuadrado--vicepresidente-gobierno--2023-12-29",
+      "persona_id": "maria-jesus-montero-cuadrado",
+      "cargo_id": "vicepresidente-gobierno",
+      "denominacion": "Vicepresidenta Primera del Gobierno",
+      "desde": "2023-12-29",
+      "hasta": "2026-03-27",
+      "en_funciones": false,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26734",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-7045"
+    },
+    {
+      "id": "oscar-lopez-agueda--ministro--2024-09-06",
+      "persona_id": "oscar-lopez-agueda",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro para la Transformación Digital y de la Función Pública",
+      "desde": "2024-09-06",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-17932",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "sara-aagesen-munoz--ministro--2024-11-25",
+      "persona_id": "sara-aagesen-munoz",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra para la Transición Ecológica y el Reto Demográfico",
+      "desde": "2024-11-25",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-24521",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "sara-aagesen-munoz--vicepresidente-gobierno--2024-11-25",
+      "persona_id": "sara-aagesen-munoz",
+      "cargo_id": "vicepresidente-gobierno",
+      "denominacion": "Vicepresidenta Tercera del Gobierno",
+      "desde": "2024-11-25",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-24520",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "milagros-tolon-jaime--ministro--2025-12-22",
+      "persona_id": "milagros-tolon-jaime",
+      "cargo_id": "ministro",
+      "denominacion": "Ministra de Educación, Formación Profesional y Deportes",
+      "desde": "2025-12-22",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26353",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "arcadi-espana-garcia--ministro--2026-03-27",
+      "persona_id": "arcadi-espana-garcia",
+      "cargo_id": "ministro",
+      "denominacion": "Ministro de Hacienda",
+      "desde": "2026-03-27",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-7048",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    },
+    {
+      "id": "carlos-cuerpo-caballero--vicepresidente-gobierno--2026-03-27",
+      "persona_id": "carlos-cuerpo-caballero",
+      "cargo_id": "vicepresidente-gobierno",
+      "denominacion": "Vicepresidente Primero del Gobierno",
+      "desde": "2026-03-27",
+      "hasta": "2026-12-01",
+      "en_funciones": true,
+      "propuesto_por": "gobierno",
+      "fuente_nombramiento": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-7047",
+      "fuente_cese": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186"
+    }
+  ]
+}

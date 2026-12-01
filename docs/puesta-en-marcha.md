@@ -27,6 +27,8 @@ Pasos manuales para dejar el dataset en la nube. Las cuentas, los proyectos y la
    2. `supabase/migrations/0002_cargar_dia.sql`
    3. `supabase/migrations/0003_estructura.sql` (estructura del Estado)
    4. `supabase/migrations/0004_cargar_estructura_where.sql` (corrige la función de carga de 0003; después: `python ingesta/cargar_supabase.py --estructura`)
+   5. `supabase/migrations/0005_mandatos.sql` (capa 2: quién ocupa cada cargo; después: `python ingesta/cargar_supabase.py --mandatos`)
+   6. `supabase/migrations/0006_tiempo_carga.sql` (120 s por sentencia para service_role: los días con muchas votaciones tardan más)
 3. Comprueba en **Table Editor** que hay 18 tablas (9 con 0001-0002 y 9 más con 0003), todas con el candado de RLS activado.
 4. En **Project Settings → API** (o *Data API* / *API Keys*), copia:
    - la **Project URL**;

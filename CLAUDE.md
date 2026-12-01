@@ -26,9 +26,10 @@ F:\Proyectos_GitHub\sobre-el-papel-dataset\
 │   ├── cargar_supabase.py   # vuelca salida/ en Supabase vía cargar_dia() (idempotente)
 │   ├── estructura.py        # descarga y valida los artículos citados en estructura/
 │   ├── historico_congreso.py # todos los días con votaciones de una legislatura
+│   ├── mandatos.py          # capa 2: nombramientos y ceses del Gobierno en el BOE
 │   ├── db/radar.sqlite      # copia local, ignorada en git
 │   └── salida/AAAA-MM-DD/   # boe.json, votaciones.json, resumen.md
-├── supabase/migrations/     # esquema (0001), carga diaria (0002), estructura del Estado (0003-0004)
+├── supabase/migrations/     # esquema (0001), carga diaria (0002), estructura del Estado (0003-0006)
 ├── estructura/              # anotación del Estado (*.toml, con cita literal) y preceptos.json (texto del BOE)
 ├── informes/                # (pendiente) informes .md y .pdf para consumidores
 ├── web/                     # (pendiente) Next.js desplegado en Vercel
@@ -60,6 +61,9 @@ python ingesta/historico_congreso.py --legislatura XV  # todos los días con vot
 python ingesta/estructura.py descargar                # artículos citados en estructura/*.toml → preceptos.json
 python ingesta/estructura.py validar                  # sin red: cada cita aparece literal en su artículo
 python ingesta/cargar_supabase.py --estructura        # carga la estructura (necesita la migración 0003)
+python ingesta/mandatos.py escanear                   # nombramientos y ceses del Gobierno en el BOE (reanudable)
+python ingesta/mandatos.py extraer                    # sin red: → estructura/mandatos.json
+python ingesta/cargar_supabase.py --mandatos          # carga los mandatos (migración 0005)
 npm --prefix web run dev                               # web en local (necesita web/.env.local)
 ```
 
@@ -101,5 +105,7 @@ Pendiente:
 - [ ] Datos de diputados y grupos (circunscripción, partido, nombre completo del grupo) desde Open Data.
 - [ ] Informes en PDF.
 - [x] Estructura del Estado, capa 1 (núcleo constitucional): 24 instituciones, 43 funciones, 60 relaciones y 11 cargos, cada uno con su cita literal validada contra el BOE. Probada en SQLite y PGlite y cargada en Supabase el 01/12/2026 (migraciones 0003 y 0004).
-- [ ] Estructura, capa 2: quién ocupa cada cargo (mandatos desde los nombramientos y ceses del BOE).
+- [x] Estructura, capa 2 (Gobierno): 28 personas y 37 mandatos de Presidente, Vicepresidentes y Ministros desde el 17/11/2023, extraídos de 38 disposiciones del BOE (`ingesta/mandatos.py`). Cargados en Supabase (migraciones 0005 y 0006) y visibles en `/estado`.
+- [ ] Capa 2, resto de cargos: Tribunal Constitucional, CGPJ, Fiscal General, Defensor del Pueblo, diputados y senadores.
+- [ ] Actualizar los mandatos en el workflow diario (hoy se regeneran a mano con `mandatos.py escanear` y `extraer`).
 - [ ] Estructura, capas 3-5: Administración General del Estado, comunidades autónomas y entidades locales.

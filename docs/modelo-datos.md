@@ -62,7 +62,7 @@ Las anotaciones (`etiqueta` de funciones y relaciones, `padre` de cada instituci
 ### Capas
 
 1. **Núcleo constitucional** (`01-nucleo.toml`): Estado, soberanía, Corona, Cortes, Gobierno, Poder Judicial, Tribunal Constitucional, órganos constitucionales y organización territorial, con sus funciones y contrapesos según la Constitución.
-2. **Quién ocupa cada cargo** (pendiente): `persona`, `mandato` y `afiliacion`, a partir de los nombramientos y ceses del BOE (sección 2A).
+2. **Quién ocupa cada cargo**: `persona` y `mandato`, a partir de los nombramientos y ceses del BOE (sección 2A). Ver «Capa 2» más abajo. `afiliacion` sigue vacía.
 3. **Administración General del Estado** (pendiente): ministerios hasta direcciones generales, según sus reales decretos de estructura.
 4. **Comunidades autónomas** y 5. **Entidades locales y organismos públicos** (pendiente).
 
@@ -77,7 +77,7 @@ Las anotaciones (`etiqueta` de funciones y relaciones, `padre` de cada instituci
 | `relacion` | id, origen_id, destino_id, tipo, etiqueta, *fundamento* | Contrapesos: quién elige, nombra, controla… a quién |
 | `cargo` | id, institucion_id, nombre, plazas, *fundamento* | `plazas` vacío si la norma no fija un número |
 | `persona` | id, nombre | Capa 2. Solo el nombre: nada de datos privados |
-| `mandato` | id, persona_id, cargo_id, desde, hasta, propuesto_por, fuente_nombramiento, fuente_cese | Capa 2. `propuesto_por` es una institución, tal como consta en el nombramiento |
+| `mandato` | id, persona_id, cargo_id, denominacion, desde, hasta, en_funciones, propuesto_por, fuente_nombramiento, fuente_cese | Capa 2. `propuesto_por` es una institución, tal como consta en el nombramiento |
 | `afiliacion` | persona_id, formacion, desde, hasta, fuente | Capa 2. Solo si una fuente oficial la publica; si no, no hay fila |
 
 *fundamento* = `norma_id`, `articulo`, `apartado`, `cita`. `(norma_id, articulo)` apunta a `precepto`.
@@ -86,6 +86,25 @@ Valores cerrados:
 - `institucion.tipo` ∈ {`estado`, `soberania`, `jefatura_estado`, `camara`, `parlamento`, `gobierno`, `administracion`, `organo_constitucional`, `organo_auxiliar`, `organo_consultivo`, `organo_judicial`, `ministerio_fiscal`, `fuerzas`, `territorial`}
 - `institucion.ambito` ∈ {`estatal`, `autonomico`, `local`}
 - `relacion.tipo` ∈ {`elige`, `designa`, `nombra`, `propone`, `inviste`, `censura`, `solicita_confianza`, `controla`, `disuelve`, `convoca`, `sanciona`, `refrenda`, `aprueba`, `autoriza`, `delega`, `revisa`, `recurre`, `juzga`, `fiscaliza`, `supervisa`, `asesora`, `dirige`, `gobierna`, `informa`}
+
+### Capa 2: mandatos
+
+Fuente de verdad, en dos pasos y ambos versionados:
+- `estructura/boe-gobierno.json`: lo genera `ingesta/mandatos.py escanear`. Recorre el sumario del BOE día a día y guarda cada disposición de la sección 2A (Jefatura del Estado y Presidencia del Gobierno) sobre el Presidente, los Vicepresidentes y los Ministros, con su título y el **texto literal de su cuerpo**, del XML oficial (`boe.es/diario_boe/xml.php?id=…`). Indica el periodo escaneado (`escaneado_desde`, `escaneado_hasta`).
+- `estructura/mandatos.json`: lo genera `ingesta/mandatos.py extraer`, sin red, a partir del anterior. Contiene `cobertura`, `personas` y `mandatos`.
+
+Reglas de extracción:
+- Un nombramiento abre un mandato; un cese cierra el mandato abierto de esa persona en ese cargo (si tiene dos, el de la misma denominación).
+- Si alguien es nombrado «Vicepresidenta Segunda del Gobierno y Ministra de Trabajo», son dos mandatos.
+- `desde` y `hasta` son la **fecha de publicación en el BOE** del nombramiento y del cese, no la fecha del real decreto ni la de toma de posesión.
+- `en_funciones` = true si el cese dice que la persona continúa en funciones (cese del Gobierno tras elecciones, art. 101.2 CE). En ese caso sigue ejerciendo hasta que tome posesión el siguiente Gobierno, aunque `hasta` tenga fecha.
+- `propuesto_por` es la institución que figura tras «a propuesta del…» en el texto; si el texto no lo dice, queda vacío.
+- Los ceses de personas nombradas antes del inicio del escaneo no tienen mandato que cerrar y se ignoran con un aviso.
+- `persona.id` es el nombre sin tildes en minúsculas y con guiones (`pedro-sanchez-perez-castejon`). Solo se guarda el nombre público del cargo.
+
+Cobertura actual: Gobierno (Presidente, Vicepresidentes y Ministros) desde el 17/11/2023 (nombramiento del Presidente tras la investidura de la XV Legislatura). Tribunal Constitucional, CGPJ, Fiscal General, Defensor del Pueblo, diputados y senadores: pendientes.
+
+Columnas que añade la migración `0005`: `mandato.denominacion` (literal del BOE, p. ej. «Ministra de Defensa») y `mandato.en_funciones`. La función `cargar_mandatos(datos jsonb)` reemplaza todos los mandatos en una transacción.
 
 Carga: `cargar_db.py` incluye la estructura en SQLite; `cargar_supabase.py --estructura` la envía a la función `cargar_estructura(datos jsonb)` (migración `0003`), que reemplaza funciones y relaciones y actualiza el resto en una sola transacción.
 

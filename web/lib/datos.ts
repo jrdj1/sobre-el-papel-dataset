@@ -177,7 +177,22 @@ export type Cargo = Fundamento & { id: string; institucion_id: string; nombre: s
 export type Precepto = { norma_id: string; articulo: string; titulo: string | null; texto: string; url: string };
 export type Norma = { id: string; titulo: string; rango: string | null; url: string };
 
+export type Mandato = {
+  id: string;
+  persona_id: string;
+  cargo_id: string;
+  denominacion: string | null;
+  desde: string | null;
+  hasta: string | null;
+  en_funciones: boolean;
+  propuesto_por: string | null;
+  fuente_nombramiento: string | null;
+  fuente_cese: string | null;
+  persona: { nombre: string } | null;
+};
+
 export type Estructura = {
+  mandatos: Mandato[];
   instituciones: Institucion[];
   funciones: Funcion[];
   relaciones: Relacion[];
@@ -197,7 +212,12 @@ export async function estructura(): Promise<Estructura> {
     consultar<Precepto>("precepto?select=norma_id,articulo,titulo,texto,url"),
     consultar<Norma>("norma?select=id,titulo,rango,url"),
   ]);
+  // La capa 2 necesita la migración 0005; sin ella, el mapa funciona sin titulares.
+  const mandatos = await consultar<Mandato>("mandato?select=*,persona(nombre)&order=desde.asc")
+    .then((r) => r.filas)
+    .catch(() => [] as Mandato[]);
   return {
+    mandatos,
     instituciones: instituciones.filas,
     funciones: funciones.filas,
     relaciones: relaciones.filas,

@@ -93,7 +93,23 @@ def main() -> None:
                    help="No conecta: escribe en CARPETA el JSON que enviaría por día.")
     p.add_argument("--estructura", action="store_true",
                    help="Carga solo la estructura del Estado (estructura/*.toml) con cargar_estructura().")
+    p.add_argument("--mandatos", action="store_true",
+                   help="Carga solo la capa 2 (estructura/mandatos.json) con cargar_mandatos().")
     args = p.parse_args()
+
+    if args.mandatos:
+        datos = json.loads((RAIZ_REPO / "estructura" / "mandatos.json").read_text(encoding="utf-8"))
+        envio = {"personas": datos["personas"], "mandatos": datos["mandatos"]}
+        if args.volcar:
+            destino = Path(args.volcar)
+            destino.mkdir(parents=True, exist_ok=True)
+            (destino / "mandatos.json").write_text(json.dumps(envio, ensure_ascii=False), encoding="utf-8")
+            print(f"→ mandatos: volcados en {destino / 'mandatos.json'}")
+            return
+        url_base, clave = credenciales()
+        r = llamar_cargar_dia(url_base, clave, envio, "cargar_mandatos", "los mandatos")
+        print("→ mandatos: " + ", ".join(f"{v} {k}" for k, v in r.items()))
+        return
 
     if args.estructura:
         datos = estructura.filas()  # valida antes de enviar nada
