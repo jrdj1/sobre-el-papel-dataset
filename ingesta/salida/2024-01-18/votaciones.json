@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-18.PDF#page=20",
+    "metodo": "llamamiento",
+    "desglose_disponible": false,
+    "sesion": 17,
+    "numero": 1,
+    "fecha": "18/1/2024",
+    "titulo": "III. Tramitación directa y en lectura única de Proposición de reforma constitucional.",
+    "expediente": "Votación de conjunto de la Proposición de Reforma del artículo 49 de la Constitución Española, por tramitarse en lectura única y tratarse de una Proposición de Reforma constitucional. (Pública por llamamiento)",
+    "subgrupo": "",
+    "totales": {
+      "presentes": null,
+      "a_favor": 312,
+      "en_contra": 32,
+      "abstenciones": 0,
+      "no_votan": null
+    },
+    "asentimiento": false,
+    "mayoria": "simple",
+    "aprobada": true,
+    "por_grupo": {},
+    "diputados": [],
+    "legislatura": "XV",
+    "num_expediente": "100/000001",
+    "punto": "III. Tramitación directa y en lectura única de Proposición de reforma constitucional.",
+    "url_detalle": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-18.PDF#page=20",
+    "url_grafico": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion017/20240118/Votacion001/VOT_20240517122101.png"
+  }
+]

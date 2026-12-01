@@ -282,7 +282,9 @@ def parsear_votacion(datos: dict, url: str = "") -> dict:
     return {
         "url": url,
         "metodo": "electronica",
-        "desglose_disponible": True,
+        # Algunas votaciones (p. ej. dictámenes de la Comisión del Estatuto de los
+        # Diputados) traen totales pero no el voto de cada diputado.
+        "desglose_disponible": bool(votos),
         "sesion": info.get("sesion"),
         "numero": info.get("numeroVotacion"),
         "fecha": info.get("fecha"),

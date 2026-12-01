@@ -364,10 +364,8 @@ Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion202/2
 
 ### Dictámenes de la Comisión del Estatuto.
 _Dictamen de la Comisión del Estatuto acerca del suplicatorio formulado en relación con un Sr. Diputado._
-**✅ Aprobada** · Sí 340 · No 0 · Abst. 0 · No votan 10
-
-| Grupo | Voto |
-|---|---|
+**✅ Aprobada** · Sí 340 · No 0 · Abst. 0 · votación electronica
+_Sin desglose en Open Data: el voto por diputado está en el Diario de Sesiones._
 
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion202/20260930/Votacion021/VOT_20260930153628.json
 

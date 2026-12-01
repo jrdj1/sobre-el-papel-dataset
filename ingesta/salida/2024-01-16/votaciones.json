@@ -1,0 +1,4320 @@
+[
+  {
+    "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion016/20240116/Votacion001/VOT_20240116165744.json",
+    "metodo": "electronica",
+    "desglose_disponible": true,
+    "sesion": 16,
+    "numero": 1,
+    "fecha": "16/1/2024",
+    "titulo": "Toma en consideración de Proposición de reforma  constitucional.",
+    "expediente": "Proposición de los Grupos Parlamentarios Popular en el Congreso y Socialista, de Reforma del artículo 49 de la Constitución Española.",
+    "subgrupo": "",
+    "totales": {
+      "presentes": 348,
+      "a_favor": 315,
+      "en_contra": 0,
+      "abstenciones": 33,
+      "no_votan": 2
+    },
+    "asentimiento": false,
+    "mayoria": "simple",
+    "aprobada": true,
+    "por_grupo": {
+      "GEH Bildu": {
+        "Sí": 6
+      },
+      "GJxCAT": {
+        "Sí": 7
+      },
+      "GMx": {
+        "Sí": 7,
+        "No vota": 1
+      },
+      "GP": {
+        "Sí": 136,
+        "No vota": 1
+      },
+      "GR": {
+        "Sí": 7
+      },
+      "GS": {
+        "Sí": 121
+      },
+      "GSUMAR": {
+        "Sí": 26
+      },
+      "GV (EAJ-PNV)": {
+        "Sí": 5
+      },
+      "GVOX": {
+        "Abstención": 33
+      }
+    },
+    "diputados": [
+      {
+        "asiento": "-1",
+        "diputado": "Salvador i Duch, Jordi",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Valero Morales, Juan Antonio",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Matos Castro, Sergio Carlos",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Santiago Romero, Enrique Fernando",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sancho Íñiguez, Herminio Rufino",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Regades Fernández, David",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mínguez García, Montse",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Plaza García, Inés",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fernández González, María Mercedes",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Noriega Gómez, Javier",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Hierro, Lander",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Tarno Blanco, Ricardo",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Puente Santiago, Óscar",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Guijarro García, Txema",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Morales Álvarez, Álvaro",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ramírez Carner, Arnau",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Peña Camarero, Esther",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Diouf Dioh, Luc Andre",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Álvarez Fanjul, Beatriz",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ramos Esteban, César Joaquín",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "García Gurrutxaga, María Luisa",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Salas, José Antonio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Requena Ruiz, Juan Diego",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Serra, Santi",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Gómez, Antonio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Argota Castro, Trinidad Carmen",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Maldonado López, Adriana",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "De las Cuevas Cortés, Félix",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cercas Mena, Blanca",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Romero Pozo, Rafaela",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Gómez de Celis, Alfonso",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pose Mesura, Modesto",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mesquida Mayans, Joan",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Santana Aguilera, Ada",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Álvarez González, Alicia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Agüera Gago, Cristina",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vidal Matas, Vicenç",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Álvaro Vidal, Francesc-Marc",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vallugera Balañà, Pilar",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martín Urriza, Carlos",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Simancas Simancas, Rafael",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lucas Ayala, Francisco",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gutiérrez Prieto, Sergio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cantalapiedra Álvarez, María de las Mercedes",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Delgado-Taramona Hernández, Jimena",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Calvo Poyato, Carmen",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gavin i Valls, Isidre",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Calvo Gómez, Pilar",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cruset Domènech, Josep Maria",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Antona Gómez, Asier",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "García Adanero, Carlos",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Narbona Ruiz, Cristina",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Azorín Salar, Lázaro",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Clemente Muñoz, Raquel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Soler Mur, Alejandro",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Aizpurua Arzallus, Mertxe",
+        "grupo": "GEH Bildu",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Errejón Galván, Íñigo",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Miñones Conde, José",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Carazo Hermoso, Eduardo",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rivera de la Cruz, Marta María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pozueta Fernández, Isabel",
+        "grupo": "GEH Bildu",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ruiz de Pinedo Undiano, Iñaki",
+        "grupo": "GEH Bildu",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fullaondo la Cruz, Marije",
+        "grupo": "GEH Bildu",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Serna, Javier",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Quintana Carballo, Rosa",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Puy Fraga, Pedro",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pueyo Sanz, Jorge",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Taboadela Álvarez, Obdulia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sémper Pascual, Borja",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Aragonés Mendiguchía, Carlos",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Madrid Olmo, Bartolomé",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Belarra Urteaga, Ione",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "López Cano, Ignacio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Esteban Bravo, Aitor",
+        "grupo": "GV (EAJ-PNV)",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Alfonso Silvestre, Alma",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mariscal Anaya, Guillermo",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Alfonso Cendón, Javier",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Beamonte Mesa, Luis María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Macías Gata, Alfonso Carlos",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cavacasillas Rodríguez, Antonio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sagastizabal Unzetabarrenetxea, Idoia",
+        "grupo": "GV (EAJ-PNV)",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Barbero, Verónica",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rufián Romero, Gabriel",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Álvarez de Toledo Peralta-Ramos, Cayetana",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pisarello Prados, Gerardo",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Badia Casas, Eloi",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Andala Ubbi, Teslem",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Carballedo Berlanga, María Eugenia",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Núñez González, Noelia",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pin Ferrando, Gala",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vidal Sáez, Aina",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Paniagua Núñez, Miguel Ángel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Verstrynge Revuelta, Lilith",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cobo Pérez, Noelia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Marcos Ortega, Milagros",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martín Blanco, Nacho",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Quintanilla Navarro, Miguel Ángel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Madrenas i Mir, Marta",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gil Santiago, Carlos",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "De Rosa Torner, Fernando",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González Bella, María del Mar",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Alonso Cantorné, Fèlix",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sierra Caballero, Francisco",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "De los Santos González, Jaime Miguel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Guinart Moreno, Lídia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Herrero Bono, José Alberto",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González Fernández, Mercedes",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Sierra, María del Mar",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Matute García de Jalón, Oskar",
+        "grupo": "GEH Bildu",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Iñarritu García, Jon",
+        "grupo": "GEH Bildu",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Agirretxea Urresti, Joseba Andoni",
+        "grupo": "GV (EAJ-PNV)",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Boada Danés, Júlia",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ábalos Meco, José Luis",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Castilla Álvarez, María Carmen",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Teniente Sánchez, Cristina",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Bolaños García, Félix",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lois González, Marta",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martín Rodríguez, Margarita",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Palacios, Javier",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Jalloul Muro, Hana",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gutiérrez Santiago, Víctor",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cofiño Fernández, Rafael",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vaquero Montero, Maribel",
+        "grupo": "GV (EAJ-PNV)",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Legarda Uriarte, Mikel",
+        "grupo": "GV (EAJ-PNV)",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Romaní Cantera, José Ignacio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Santos Maraver, Agustín",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Bassa Coll, Montserrat",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gamarra Ruiz-Clavijo, Concepción",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cruz-Guzmán García, María Soledad",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Navarro Lacoba, Carmen",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Leal Fernández, Isaura",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gracia Blanco, Marta",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Parra Gallego, Agustín",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Palencia Rubio, Héctor",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "García López, Maribel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Torres Tejada, María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Paré Aregall, Josep",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Núñez Feijóo, Alberto",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Varela Pazos, Marta",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Nacarino-Brabo Jiménez, Aurora",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Conde López, Francisco José",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Losada Fernández, José",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lorenzo Cazorla, Juan Antonio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Soldevilla Novials, Alba",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Suárez, Esther",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cantera de Castro, Zaida",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Moreno Fernández, Mª Isabel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ruiz de Diego, Víctor Javier",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mayoral de Lamo, Alberto",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Camino Miñana, Víctor",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "López Zamora, Cristina",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Almodóvar Sánchez, Emilia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mayoral Pérez, Jesús",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fernández Herranz, Sandra",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Alós López, Ana Isabel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Casares Hontañón, Pedro",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Montero Cuadrado, María Jesús",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pedreño Molina, Juan Luis",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Llamazares Domingo, Esther",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Díaz Pérez, Yolanda",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Guardiola Salmerón, Mirian",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cobo Vega, Manuel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Conesa Coma, Ignasi",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gil de Reboleño Lastortres, Esther",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ramajo Prada, Óscar",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pérez Recuerda, Isabel Gema",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sanz Martínez, Luisa",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Arribas Maroto, Manuel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Redondo Cárdenas, Gonzalo",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Merino Martínez, Javier",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Díaz Marín, Raúl",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Calleja, Patricia",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Andrés Añón, Carmen",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fabra Part, Alberto",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cerdán León, Santos",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Clavell López, Óscar",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Román Jasanada, Antonio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lamuà Estañol, Marc",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ramírez Martín, María Lourdes",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Seijo, María Luz",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Aceves Galindo, José Luis",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González Pons, Esteban",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Hoyo Juliá, Belén",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Guijarro Ceballos, María",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Acedo Reyes, Sofía",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rey de las Heras, Luis Alfonso",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Senderos Oraá, Daniel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Perea i Conillas, María Mercè",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Guerra López, Sonia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Aranda Vargas, Francisco",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rallo Lombarte, Artemi",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Floriano Corrales, Carlos Javier",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Verdejo Vicente, Ferran",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Serrada Pariente, David",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ros Martínez, Susana",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "García Félix, Manuel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martín Martínez, Andreu",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pérez López, Álvaro",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cabezón Casas, Tomás",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ramírez Moreno, María de las Nieves",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Conde Bajén, Agustín",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pérez Ortiz, Isabel María",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Bravo Baena, Juan",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sahuquillo García, Luis Carlos",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rojas García, Carlos",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pastor Julián, Ana María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pérez Osma, Daniel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Jerez Antequera, Juan Carlos",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Llorens Carbonell, Teresa",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Tellado Filgueira, Miguel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fagúndez Campo, Antidio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fernández Benéitez, Andrea",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Zaragoza Alonso, José",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Huguet Tous, Pedro Luis",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Serrano Martínez, Juan Francisco",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Jiménez Linuesa, Beatriz",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Garrido Valenzuela, Irene",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Verano Domínguez, Bella",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lorente Anaya, Macarena",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Muñoz de la Iglesia, Ester",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Franco González, Silvia",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fúnez de Gregorio, Carmen",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ruiz Boix, Juan Carlos",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Delgado Arce, Celso Luis",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Santana Perera, Noemí",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Velasco Morillo, Elvira",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Díaz, María Carmen",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Poblador Pacheco, María Araceli",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vázquez Jiménez, María del Mar",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Marqués Atés, Amador",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Iniesta Egido, Isabel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sáez Cruz, Emilio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Adrio Taracido, María",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Borrego Cortés, Isabel María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Catalán Higueras, Alberto",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martín García, Pedro Samuel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Ojeda, Carlos Alberto",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rojas Manrique, Juan Antonio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "De Luna Tobarra, Llanos",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Blanquer Alcaraz, Patricia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Faneca López, María Luisa",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rivera Arias, Engracia",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Abades Martínez, Cristina",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Celaya Brey, Javier",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Micó Micó, Àgueda",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ibáñez Mezquita, Alberto",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González López, Nahuel",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Ramírez, Carmen",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sarrià Morell, Vicent Manuel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Trenzano Rubio, Marta",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Granollers Cunillera, Inés",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Jordà i Roura, Teresa",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González Gracia, Juan Antonio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rives Arcayna, Caridad",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Muñoz Abrines, Pedro",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rego Candamil, Néstor",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mellado Sierra, Valle",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Belmonte Gómez, Rafael Benigno",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Folch Blanc, Javier José",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Garrido Jiménez, Elisa",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Bermúdez de Castro Fernández, José Antonio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Tomás Olivares, Violante",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "López Álvarez, Patxi",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gómez Besteiro, José Ramón",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sayas López, Sergio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Moro Almaraz, María Jesús",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lastra Fernández, Adriana",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Crespín Rubio, Rafaela",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lima García, Laura María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Olano Vela, Jaime Eduardo de",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Argüelles García, Silverio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cruz Santana, Gabriel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Velarde Gómez, Martina",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Torregrosa, Maribel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Nasarre Oliva, Begoña",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vázquez Vega, Pablo",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Salmerón, Joaquín",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Velasco Retamosa, José Manuel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Corujo Berriel, María Dolores",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Pérez-Castejón, Pedro",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mercadal Baquero, Pepe",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "García Morís, Roberto",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vázquez Blanco, Ana Belén",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Moraleja Gómez, Tristana María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González Vázquez, Marta",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Hernando Fraile, Rafael Antonio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Moneo Díez, María Sandra",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "De Andrés Guerra, Javier",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sastre Uyá, Miguel Ángel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Bendodo Benasayag, Elías",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Belda Pérez-Pedrero, Enrique",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Parra Aparicio, Julia",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Melgarejo Moreno, Joaquín",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pascual Rocamora, Sandra",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Labella, Ana",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Montesinos de Miguel, Macarena",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Pérez, César",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rojo Blas, Alberto",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pujol Bonell, Eduard",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Nogueras i Camero, Míriam",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cervera Pinart, Josep Maria",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Reynal Reillo, Esperanza",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ibáñez Hernando, Ángel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Alía Aguado, María Pilar",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Navarro López, Pedro",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Armengol Socias, Francina",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Herrera García, Milena",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Marí Bosó, José Vicente",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Prieto Serrano, María Isabel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Garre Murcia, Cristóbal",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cuesta Rodríguez, María del Socorro",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cortés Carballo, Mario",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pérez Coronado, Pablo",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gallardo Barrena, Pedro Ignacio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cobo Carmona, Ana",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Del Valle Rodríguez, Emilio Jesús",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "López Maraver, Ángel",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Méndez Monasterio, Lourdes",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mariscal Zabala, Manuel",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Romero Vilches, María de los Reyes",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Almeida, Andrés Alberto",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Asarta Cuevas, Alberto",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Robles López, Joaquín",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mejías Sánchez, Carina",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez de Millán Parro, María José",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Hernández Quero, Carlos",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Alcaraz Martos, Francisco José",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rueda Perelló, Patricia",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Armario González, Blanca",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ruiz Solás, María de la Cabeza",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "De Meer Méndez, Rocío",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Campos Asensi, Jorge",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Abascal Conde, Santiago",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Aguirre Gil de Biedma, Rocío",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Chamorro Delmo, Ricardo",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fernández Ríos, Tomás",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ortega Smith-Molina, Francisco Javier",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "García Gomis, David",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sáez Alonso-Muñumer, Pablo",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ramírez del Río, José",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fernández Hernández, Pedro",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Aizcorbe Torra, Juan José",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez García, José María",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Flores Juberías, Carlos",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gil Lázaro, Ignacio",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González-Robatto Perote, Jacobo",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Figaredo Álvarez-Sala, José María",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Hoces Íñiguez, Ignacio",
+        "grupo": "GVOX",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "1716",
+        "diputado": "Valido García, Cristina",
+        "grupo": "GMx",
+        "voto": "No vota"
+      },
+      {
+        "asiento": "3510",
+        "diputado": "Hispán Iglesias de Ussel, Pablo",
+        "grupo": "GP",
+        "voto": "No vota"
+      }
+    ],
+    "legislatura": "XV",
+    "num_expediente": "100/000001",
+    "punto": "I. Toma en consideración de Proposición de reforma constitucional.",
+    "url_detalle": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion016/20240116/Votacion001/VOT_20240116165740.pdf",
+    "url_grafico": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion016/20240116/Votacion001/VOT_20240116165740.png"
+  },
+  {
+    "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion016/20240116/Votacion002/VOT_20240116165746.json",
+    "metodo": "electronica",
+    "desglose_disponible": true,
+    "sesion": 16,
+    "numero": 2,
+    "fecha": "16/1/2024",
+    "titulo": "Acuerdo de tramitación directa y en lectura única de Proposición de reforma constitucional.",
+    "expediente": "Acuerdo de tramitación directa y en lectura única de la Proposición de Reforma del artículo 49 de la Constitución Española.",
+    "subgrupo": "",
+    "totales": {
+      "presentes": 348,
+      "a_favor": 310,
+      "en_contra": 33,
+      "abstenciones": 5,
+      "no_votan": 2
+    },
+    "asentimiento": false,
+    "mayoria": "simple",
+    "aprobada": true,
+    "por_grupo": {
+      "GEH Bildu": {
+        "Sí": 6
+      },
+      "GJxCAT": {
+        "Sí": 7
+      },
+      "GMx": {
+        "Sí": 7,
+        "No vota": 1
+      },
+      "GP": {
+        "Sí": 136,
+        "No vota": 1
+      },
+      "GR": {
+        "Sí": 7
+      },
+      "GS": {
+        "Sí": 121
+      },
+      "GSUMAR": {
+        "Sí": 26
+      },
+      "GV (EAJ-PNV)": {
+        "Abstención": 5
+      },
+      "GVOX": {
+        "No": 33
+      }
+    },
+    "diputados": [
+      {
+        "asiento": "-1",
+        "diputado": "García Gomis, David",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ortega Smith-Molina, Francisco Javier",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ramírez del Río, José",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fernández Hernández, Pedro",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Aizcorbe Torra, Juan José",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez García, José María",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Flores Juberías, Carlos",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gil Lázaro, Ignacio",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González-Robatto Perote, Jacobo",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Figaredo Álvarez-Sala, José María",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Hoces Íñiguez, Ignacio",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fernández Ríos, Tomás",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "López Maraver, Ángel",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Del Valle Rodríguez, Emilio Jesús",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Chamorro Delmo, Ricardo",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Méndez Monasterio, Lourdes",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mariscal Zabala, Manuel",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Romero Vilches, María de los Reyes",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Almeida, Andrés Alberto",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Asarta Cuevas, Alberto",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Robles López, Joaquín",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mejías Sánchez, Carina",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez de Millán Parro, María José",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Hernández Quero, Carlos",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Alcaraz Martos, Francisco José",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rueda Perelló, Patricia",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Armario González, Blanca",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ruiz Solás, María de la Cabeza",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "De Meer Méndez, Rocío",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Campos Asensi, Jorge",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Abascal Conde, Santiago",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Aguirre Gil de Biedma, Rocío",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sáez Alonso-Muñumer, Pablo",
+        "grupo": "GVOX",
+        "voto": "No"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Garre Murcia, Cristóbal",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cuesta Rodríguez, María del Socorro",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cortés Carballo, Mario",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pérez Coronado, Pablo",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gil de Reboleño Lastortres, Esther",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ramajo Prada, Óscar",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pérez Recuerda, Isabel Gema",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sanz Martínez, Luisa",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Arribas Maroto, Manuel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Redondo Cárdenas, Gonzalo",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Merino Martínez, Javier",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Díaz Marín, Raúl",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Calleja, Patricia",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Andrés Añón, Carmen",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fabra Part, Alberto",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cerdán León, Santos",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Clavell López, Óscar",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Román Jasanada, Antonio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lamuà Estañol, Marc",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ramírez Martín, María Lourdes",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Seijo, María Luz",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Aceves Galindo, José Luis",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González Pons, Esteban",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Hoyo Juliá, Belén",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Guijarro Ceballos, María",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Acedo Reyes, Sofía",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rey de las Heras, Luis Alfonso",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Senderos Oraá, Daniel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Perea i Conillas, María Mercè",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Guerra López, Sonia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Aranda Vargas, Francisco",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rallo Lombarte, Artemi",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Floriano Corrales, Carlos Javier",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Verdejo Vicente, Ferran",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Serrada Pariente, David",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ros Martínez, Susana",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "García Félix, Manuel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martín Martínez, Andreu",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pérez López, Álvaro",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cabezón Casas, Tomás",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ramírez Moreno, María de las Nieves",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Conde Bajén, Agustín",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pérez Ortiz, Isabel María",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Bravo Baena, Juan",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sahuquillo García, Luis Carlos",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rojas García, Carlos",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pastor Julián, Ana María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pérez Osma, Daniel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Jerez Antequera, Juan Carlos",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Llorens Carbonell, Teresa",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Tellado Filgueira, Miguel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fagúndez Campo, Antidio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fernández Benéitez, Andrea",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Zaragoza Alonso, José",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Huguet Tous, Pedro Luis",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Serrano Martínez, Juan Francisco",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Jiménez Linuesa, Beatriz",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Garrido Valenzuela, Irene",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Verano Domínguez, Bella",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lorente Anaya, Macarena",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Muñoz de la Iglesia, Ester",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Franco González, Silvia",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fúnez de Gregorio, Carmen",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ruiz Boix, Juan Carlos",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Delgado Arce, Celso Luis",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Santana Perera, Noemí",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Velasco Morillo, Elvira",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Díaz, María Carmen",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Poblador Pacheco, María Araceli",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vázquez Jiménez, María del Mar",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Marqués Atés, Amador",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Iniesta Egido, Isabel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sáez Cruz, Emilio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Adrio Taracido, María",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Borrego Cortés, Isabel María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Catalán Higueras, Alberto",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martín García, Pedro Samuel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Ojeda, Carlos Alberto",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rojas Manrique, Juan Antonio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "De Luna Tobarra, Llanos",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Blanquer Alcaraz, Patricia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Faneca López, María Luisa",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rivera Arias, Engracia",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Abades Martínez, Cristina",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Celaya Brey, Javier",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Micó Micó, Àgueda",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ibáñez Mezquita, Alberto",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González López, Nahuel",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Ramírez, Carmen",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sarrià Morell, Vicent Manuel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Trenzano Rubio, Marta",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Granollers Cunillera, Inés",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Jordà i Roura, Teresa",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González Gracia, Juan Antonio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rives Arcayna, Caridad",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Muñoz Abrines, Pedro",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rego Candamil, Néstor",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mellado Sierra, Valle",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Belmonte Gómez, Rafael Benigno",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Folch Blanc, Javier José",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Garrido Jiménez, Elisa",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Bermúdez de Castro Fernández, José Antonio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Tomás Olivares, Violante",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "López Álvarez, Patxi",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gómez Besteiro, José Ramón",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sayas López, Sergio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Moro Almaraz, María Jesús",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lastra Fernández, Adriana",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Crespín Rubio, Rafaela",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lima García, Laura María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Olano Vela, Jaime Eduardo de",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Argüelles García, Silverio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cruz Santana, Gabriel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Velarde Gómez, Martina",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Torregrosa, Maribel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Nasarre Oliva, Begoña",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vázquez Vega, Pablo",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Salmerón, Joaquín",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Velasco Retamosa, José Manuel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Corujo Berriel, María Dolores",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Pérez-Castejón, Pedro",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mercadal Baquero, Pepe",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "García Morís, Roberto",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vázquez Blanco, Ana Belén",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Moraleja Gómez, Tristana María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González Vázquez, Marta",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Hernando Fraile, Rafael Antonio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Moneo Díez, María Sandra",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "De Andrés Guerra, Javier",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sastre Uyá, Miguel Ángel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Bendodo Benasayag, Elías",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Belda Pérez-Pedrero, Enrique",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Parra Aparicio, Julia",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Melgarejo Moreno, Joaquín",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pascual Rocamora, Sandra",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Labella, Ana",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Montesinos de Miguel, Macarena",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Pérez, César",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rojo Blas, Alberto",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pujol Bonell, Eduard",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Nogueras i Camero, Míriam",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cervera Pinart, Josep Maria",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Reynal Reillo, Esperanza",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ibáñez Hernando, Ángel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Alía Aguado, María Pilar",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Navarro López, Pedro",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Armengol Socias, Francina",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Herrera García, Milena",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Marí Bosó, José Vicente",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Prieto Serrano, María Isabel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gallardo Barrena, Pedro Ignacio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cobo Carmona, Ana",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Salvador i Duch, Jordi",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Valero Morales, Juan Antonio",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Matos Castro, Sergio Carlos",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Santiago Romero, Enrique Fernando",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sancho Íñiguez, Herminio Rufino",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Regades Fernández, David",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mínguez García, Montse",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Plaza García, Inés",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fernández González, María Mercedes",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Noriega Gómez, Javier",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Hierro, Lander",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Tarno Blanco, Ricardo",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Puente Santiago, Óscar",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Guijarro García, Txema",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Morales Álvarez, Álvaro",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ramírez Carner, Arnau",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Peña Camarero, Esther",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Diouf Dioh, Luc Andre",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Álvarez Fanjul, Beatriz",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ramos Esteban, César Joaquín",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "García Gurrutxaga, María Luisa",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Salas, José Antonio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Requena Ruiz, Juan Diego",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Serra, Santi",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Gómez, Antonio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Argota Castro, Trinidad Carmen",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Maldonado López, Adriana",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "De las Cuevas Cortés, Félix",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cercas Mena, Blanca",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Romero Pozo, Rafaela",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Gómez de Celis, Alfonso",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pose Mesura, Modesto",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mesquida Mayans, Joan",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Santana Aguilera, Ada",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Álvarez González, Alicia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Agüera Gago, Cristina",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vidal Matas, Vicenç",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Álvaro Vidal, Francesc-Marc",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vallugera Balañà, Pilar",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martín Urriza, Carlos",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Simancas Simancas, Rafael",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lucas Ayala, Francisco",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gutiérrez Prieto, Sergio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cantalapiedra Álvarez, María de las Mercedes",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Delgado-Taramona Hernández, Jimena",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Calvo Poyato, Carmen",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gavin i Valls, Isidre",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Calvo Gómez, Pilar",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cruset Domènech, Josep Maria",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Antona Gómez, Asier",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "García Adanero, Carlos",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Narbona Ruiz, Cristina",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Azorín Salar, Lázaro",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Clemente Muñoz, Raquel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Soler Mur, Alejandro",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Aizpurua Arzallus, Mertxe",
+        "grupo": "GEH Bildu",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Errejón Galván, Íñigo",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Miñones Conde, José",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Carazo Hermoso, Eduardo",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rivera de la Cruz, Marta María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pozueta Fernández, Isabel",
+        "grupo": "GEH Bildu",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ruiz de Pinedo Undiano, Iñaki",
+        "grupo": "GEH Bildu",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fullaondo la Cruz, Marije",
+        "grupo": "GEH Bildu",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Serna, Javier",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Quintana Carballo, Rosa",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Puy Fraga, Pedro",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pueyo Sanz, Jorge",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Taboadela Álvarez, Obdulia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sémper Pascual, Borja",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Aragonés Mendiguchía, Carlos",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Madrid Olmo, Bartolomé",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Belarra Urteaga, Ione",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "López Cano, Ignacio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Alfonso Silvestre, Alma",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mariscal Anaya, Guillermo",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Alfonso Cendón, Javier",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Beamonte Mesa, Luis María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Macías Gata, Alfonso Carlos",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cavacasillas Rodríguez, Antonio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martínez Barbero, Verónica",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rufián Romero, Gabriel",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Álvarez de Toledo Peralta-Ramos, Cayetana",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pisarello Prados, Gerardo",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Badia Casas, Eloi",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Andala Ubbi, Teslem",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Carballedo Berlanga, María Eugenia",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Núñez González, Noelia",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pin Ferrando, Gala",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vidal Sáez, Aina",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Paniagua Núñez, Miguel Ángel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Verstrynge Revuelta, Lilith",
+        "grupo": "GMx",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cobo Pérez, Noelia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Marcos Ortega, Milagros",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martín Blanco, Nacho",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Quintanilla Navarro, Miguel Ángel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Madrenas i Mir, Marta",
+        "grupo": "GJxCAT",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gil Santiago, Carlos",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "De Rosa Torner, Fernando",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González Bella, María del Mar",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Alonso Cantorné, Fèlix",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sierra Caballero, Francisco",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "De los Santos González, Jaime Miguel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Guinart Moreno, Lídia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Herrero Bono, José Alberto",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "González Fernández, Mercedes",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sánchez Sierra, María del Mar",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Matute García de Jalón, Oskar",
+        "grupo": "GEH Bildu",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Iñarritu García, Jon",
+        "grupo": "GEH Bildu",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Boada Danés, Júlia",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ábalos Meco, José Luis",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Castilla Álvarez, María Carmen",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Teniente Sánchez, Cristina",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Bolaños García, Félix",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lois González, Marta",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Martín Rodríguez, Margarita",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Palacios, Javier",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Jalloul Muro, Hana",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gutiérrez Santiago, Víctor",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cofiño Fernández, Rafael",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Romaní Cantera, José Ignacio",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Santos Maraver, Agustín",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Bassa Coll, Montserrat",
+        "grupo": "GR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gamarra Ruiz-Clavijo, Concepción",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cruz-Guzmán García, María Soledad",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Navarro Lacoba, Carmen",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Leal Fernández, Isaura",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Gracia Blanco, Marta",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Parra Gallego, Agustín",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Palencia Rubio, Héctor",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "García López, Maribel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Torres Tejada, María",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Paré Aregall, Josep",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Núñez Feijóo, Alberto",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Varela Pazos, Marta",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Nacarino-Brabo Jiménez, Aurora",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Conde López, Francisco José",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Losada Fernández, José",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Lorenzo Cazorla, Juan Antonio",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Soldevilla Novials, Alba",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Rodríguez Suárez, Esther",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cantera de Castro, Zaida",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Moreno Fernández, Mª Isabel",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Ruiz de Diego, Víctor Javier",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mayoral de Lamo, Alberto",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Camino Miñana, Víctor",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "López Zamora, Cristina",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Almodóvar Sánchez, Emilia",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Mayoral Pérez, Jesús",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Fernández Herranz, Sandra",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Alós López, Ana Isabel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Casares Hontañón, Pedro",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Montero Cuadrado, María Jesús",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Pedreño Molina, Juan Luis",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Llamazares Domingo, Esther",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Díaz Pérez, Yolanda",
+        "grupo": "GSUMAR",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Guardiola Salmerón, Mirian",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Cobo Vega, Manuel",
+        "grupo": "GP",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Conesa Coma, Ignasi",
+        "grupo": "GS",
+        "voto": "Sí"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Agirretxea Urresti, Joseba Andoni",
+        "grupo": "GV (EAJ-PNV)",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Legarda Uriarte, Mikel",
+        "grupo": "GV (EAJ-PNV)",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Esteban Bravo, Aitor",
+        "grupo": "GV (EAJ-PNV)",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Sagastizabal Unzetabarrenetxea, Idoia",
+        "grupo": "GV (EAJ-PNV)",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "-1",
+        "diputado": "Vaquero Montero, Maribel",
+        "grupo": "GV (EAJ-PNV)",
+        "voto": "Abstención"
+      },
+      {
+        "asiento": "3510",
+        "diputado": "Hispán Iglesias de Ussel, Pablo",
+        "grupo": "GP",
+        "voto": "No vota"
+      },
+      {
+        "asiento": "1716",
+        "diputado": "Valido García, Cristina",
+        "grupo": "GMx",
+        "voto": "No vota"
+      }
+    ],
+    "legislatura": "XV",
+    "num_expediente": "100/000001",
+    "punto": "II. Acuerdo de tramitación directa y en lectura única de Proposición de reforma constitucional.",
+    "url_detalle": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion016/20240116/Votacion002/VOT_20240116165741.pdf",
+    "url_grafico": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion016/20240116/Votacion002/VOT_20240116165740.png"
+  }
+]

@@ -43246,7 +43246,7 @@
   {
     "url": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion202/20260930/Votacion021/VOT_20260930153628.json",
     "metodo": "electronica",
-    "desglose_disponible": true,
+    "desglose_disponible": false,
     "sesion": 202,
     "numero": 21,
     "fecha": "30/9/2026",

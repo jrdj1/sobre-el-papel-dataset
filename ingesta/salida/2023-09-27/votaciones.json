@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-5.PDF#page=41",
+    "metodo": "llamamiento",
+    "desglose_disponible": false,
+    "sesion": 5,
+    "numero": 1,
+    "fecha": "27/9/2023",
+    "titulo": "PUNTO UNICO. Debate sobre la investidura del candidato a la Presidencia del Gobierno.",
+    "expediente": "Propuesta de don Alberto Núñez Feijóo como candidato a la Presidencia del Gobierno. (Pública por llamamiento)",
+    "subgrupo": "",
+    "totales": {
+      "presentes": null,
+      "a_favor": 172,
+      "en_contra": 178,
+      "abstenciones": 0,
+      "no_votan": null
+    },
+    "asentimiento": false,
+    "mayoria": "simple",
+    "aprobada": false,
+    "por_grupo": {},
+    "diputados": [],
+    "legislatura": "XV",
+    "num_expediente": "080/000001",
+    "punto": "PUNTO UNICO. Debate sobre la investidura del candidato a la Presidencia del Gobierno.",
+    "url_detalle": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-5.PDF#page=41",
+    "url_grafico": "https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion005/20230927/Votacion001/VOT_20230927125500.png"
+  }
+]
