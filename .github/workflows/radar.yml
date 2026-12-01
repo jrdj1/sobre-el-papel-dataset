@@ -23,17 +23,24 @@ jobs:
       - name: Descargar BOE y votaciones (ayer y hoy)
         run: python ingesta/radar_diario.py --dias 2 --salida ingesta/salida
 
+      # Capa 2: nombramientos y ceses del Gobierno. Retoma donde se quedó (repasando
+      # el último día) y regenera estructura/mandatos.json a partir del BOE.
+      - name: Nombramientos y ceses del Gobierno
+        run: |
+          python ingesta/mandatos.py escanear
+          python ingesta/mandatos.py extraer
+
       - name: Guardar resultados en el repositorio
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add ingesta/salida/
+          git add ingesta/salida/ estructura/boe-gobierno.json estructura/mandatos.json
           git diff --cached --quiet || git commit -m "Radar $(date -u +%F)"
           git push
 
       # Va después del push: si Supabase falla, los JSON (fuente de verdad) ya están
       # guardados y basta con relanzar la carga. Sin secrets configurados, se salta.
-      - name: Cargar en Supabase (ayer y hoy)
+      - name: Cargar en Supabase (ayer y hoy, y mandatos)
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
@@ -43,3 +50,5 @@ jobs:
             exit 0
           fi
           python ingesta/cargar_supabase.py --dias 2
+          # Los mandatos son pocas filas: se recargan enteros cada día (idempotente).
+          python ingesta/cargar_supabase.py --mandatos

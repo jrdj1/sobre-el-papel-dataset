@@ -67,7 +67,7 @@ python ingesta/cargar_supabase.py --mandatos          # carga los mandatos (migr
 npm --prefix web run dev                               # web en local (necesita web/.env.local)
 ```
 
-`radar_diario.py --dias N` y `cargar_supabase.py --dias N` procesan los N días que acaban en la fecha (por defecto, hoy). El workflow diario procesa ayer y hoy: descarga, commitea los JSON y, si el repo tiene los secrets `SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY`, carga Supabase.
+`radar_diario.py --dias N` y `cargar_supabase.py --dias N` procesan los N días que acaban en la fecha (por defecto, hoy). El workflow diario procesa ayer y hoy: descarga, actualiza los nombramientos y ceses del Gobierno (`mandatos.py escanear` y `extraer`), commitea los JSON y, si el repo tiene los secrets `SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY`, carga Supabase (días y mandatos).
 
 ## Fuentes y sus particularidades
 
@@ -107,5 +107,5 @@ Pendiente:
 - [x] Estructura del Estado, capa 1 (núcleo constitucional): 24 instituciones, 43 funciones, 60 relaciones y 11 cargos, cada uno con su cita literal validada contra el BOE. Probada en SQLite y PGlite y cargada en Supabase el 01/12/2026 (migraciones 0003 y 0004).
 - [x] Estructura, capa 2 (Gobierno): 28 personas y 37 mandatos de Presidente, Vicepresidentes y Ministros desde el 17/11/2023, extraídos de 38 disposiciones del BOE (`ingesta/mandatos.py`). Cargados en Supabase (migraciones 0005 y 0006) y visibles en `/estado`.
 - [ ] Capa 2, resto de cargos: Tribunal Constitucional, CGPJ, Fiscal General, Defensor del Pueblo, diputados y senadores.
-- [ ] Actualizar los mandatos en el workflow diario (hoy se regeneran a mano con `mandatos.py escanear` y `extraer`).
+- [x] El workflow diario actualiza los mandatos: escanea el BOE desde el último día revisado (repasándolo), regenera `estructura/mandatos.json`, lo commitea con los JSON del día y recarga los mandatos en Supabase.
 - [ ] Estructura, capas 3-5: Administración General del Estado, comunidades autónomas y entidades locales.

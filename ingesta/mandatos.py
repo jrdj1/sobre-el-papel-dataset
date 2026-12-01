@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 import time
@@ -79,9 +80,11 @@ def guardar_fuente(datos: dict) -> None:
 def escanear(desde: date, hasta: date) -> None:
     datos = leer_fuente()
     ids = {d["id"] for d in datos["disposiciones"]}
-    # Reanuda donde se quedó si el rango ya estaba empezado.
+    # Reanuda donde se quedó si el rango ya estaba empezado. Repasa también el
+    # último día escaneado: un BOE extraordinario puede salir por la tarde, después
+    # de la ejecución diaria. Las disposiciones ya guardadas no se duplican.
     if datos["escaneado_hasta"] and datos["escaneado_desde"] and date.fromisoformat(datos["escaneado_desde"]) <= desde:
-        desde = max(desde, date.fromisoformat(datos["escaneado_hasta"]) + timedelta(days=1))
+        desde = max(desde, date.fromisoformat(datos["escaneado_hasta"]))
         datos_desde = datos["escaneado_desde"]
     else:
         datos_desde = desde.isoformat()
@@ -107,7 +110,8 @@ def escanear(desde: date, hasta: date) -> None:
             nuevas += 1
         if nuevas:
             print(f"  {dia}: {nuevas} disposiciones")
-        datos["escaneado_desde"], datos["escaneado_hasta"] = datos_desde, dia.isoformat()
+        datos["escaneado_desde"] = datos_desde
+        datos["escaneado_hasta"] = max(dia.isoformat(), datos["escaneado_hasta"] or "")
         if dia.day == 1 or nuevas:
             guardar_fuente(datos)  # guarda a menudo para poder reanudar
         dia += timedelta(days=1)
@@ -242,8 +246,10 @@ def extraer() -> None:
     vigentes = [m for m in mandatos if m["hasta"] is None or m["en_funciones"]]
     print(f"→ {len(personas)} personas, {len(mandatos)} mandatos ({len(vigentes)} vigentes o en funciones) "
           f"en {SALIDA.relative_to(RAIZ)}")
+    # En GitHub Actions, los avisos salen como anotaciones visibles en la ejecución.
+    prefijo = "::warning::" if os.environ.get("GITHUB_ACTIONS") else "  ! "
     for a in avisos:
-        print(f"  ! {a}")
+        print(f"{prefijo}{a}")
 
 
 def main() -> None:

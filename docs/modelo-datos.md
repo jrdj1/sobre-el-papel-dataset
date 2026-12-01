@@ -102,6 +102,8 @@ Reglas de extracción:
 - Los ceses de personas nombradas antes del inicio del escaneo no tienen mandato que cerrar y se ignoran con un aviso.
 - `persona.id` es el nombre sin tildes en minúsculas y con guiones (`pedro-sanchez-perez-castejon`). Solo se guarda el nombre público del cargo.
 
+Actualización: el workflow diario ejecuta `escanear` (retoma desde `escaneado_hasta` y vuelve a revisar ese día, por si hubo un BOE extraordinario por la tarde) y `extraer`, commitea ambos archivos y recarga los mandatos en Supabase con `cargar_mandatos`.
+
 Cobertura actual: Gobierno (Presidente, Vicepresidentes y Ministros) desde el 17/11/2023 (nombramiento del Presidente tras la investidura de la XV Legislatura). Tribunal Constitucional, CGPJ, Fiscal General, Defensor del Pueblo, diputados y senadores: pendientes.
 
 Columnas que añade la migración `0005`: `mandato.denominacion` (literal del BOE, p. ej. «Ministra de Defensa») y `mandato.en_funciones`. La función `cargar_mandatos(datos jsonb)` reemplaza todos los mandatos en una transacción.
