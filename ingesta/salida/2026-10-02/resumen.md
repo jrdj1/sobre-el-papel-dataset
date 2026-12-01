@@ -17,9 +17,11 @@ _Sin desglose en Open Data: el voto por diputado está en el Diario de Sesiones.
 Fuente: https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-210.PDF#page=63
 
 ## BOE del día
-158 disposiciones publicadas, 8 destacadas.
+160 disposiciones publicadas, 10 destacadas.
 
 ### Destacadas
+- **CORTES GENERALES**: Resolución de 2 de octubre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de derogación del Real Decreto-ley 26/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible. ([BOE-A-2026-20526](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20526))
+- **CORTES GENERALES**: Resolución de 2 de octubre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de derogación del Real Decreto-ley 27/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para reforzar la estabilidad de los contratos de arrendamiento de vivienda habitual. ([BOE-A-2026-20527](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20527))
 - **COMUNIDAD AUTÓNOMA DE ARAGÓN**: Decreto-ley 2/2026, de 29 de julio, del Gobierno de Aragón, por el que se aprueban medidas urgentes, entre el 10 y el 13 de agosto, para la prevención y anticipación de emergencias como consecuencia del eclipse total visible en Aragón el 12 de agosto de 2026. ([BOE-A-2026-20473](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20473))
 - **TRIBUNAL CONSTITUCIONAL**: Resolución de 23 de septiembre de 2026, de la Presidencia del Tribunal Constitucional, por la que se nombra Letrada de adscripción temporal al servicio del Tribunal Constitucional. ([BOE-A-2026-20474](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20474))
 - **MINISTERIO DE VIVIENDA Y AGENDA URBANA**: Orden VAU/1022/2026, de 30 de septiembre, por la que se nombra Directora del Gabinete de la Secretaria de Estado de Vivienda y Agenda Urbana a doña Alicia Cordero Morales. ([BOE-A-2026-20477](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20477))

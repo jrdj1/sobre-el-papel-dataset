@@ -108,6 +108,14 @@ def _texto(x):
     return x or ""
 
 
+def _niveles(nodo: dict) -> list[dict]:
+    """El nodo y, si lo hay, su envoltorio "texto". En algunos sumarios (sobre todo
+    los BOE extraordinarios, p. ej. el 312 del 29/12/2023 o el 307 del 22/12/2025)
+    los departamentos, epígrafes e items van dentro de una clave "texto"."""
+    texto = nodo.get("texto")
+    return [nodo] + ([texto] if isinstance(texto, dict) else [])
+
+
 def parsear_boe(datos: dict) -> list[dict]:
     """Aplana el sumario del BOE en una lista de disposiciones."""
     disposiciones = []
@@ -116,15 +124,12 @@ def parsear_boe(datos: dict) -> list[dict]:
         for seccion in _como_lista(diario.get("seccion")):
             cod_seccion = seccion.get("codigo", "")
             nombre_seccion = seccion.get("nombre", "")
-            for depto in _como_lista(seccion.get("departamento")):
+            deptos = [d for nivel in _niveles(seccion) for d in _como_lista(nivel.get("departamento"))]
+            for depto in deptos:
                 nombre_depto = depto.get("nombre", "")
-                # Los items cuelgan del departamento o de sus epígrafes. A veces el
-                # sumario mete esos epígrafes e items dentro de una clave "texto"
-                # (p. ej. el BOE extraordinario 312 del 29/12/2023).
+                # Los items cuelgan del departamento o de sus epígrafes.
                 grupos = []
-                for base in (depto, depto.get("texto") if isinstance(depto.get("texto"), dict) else None):
-                    if base is None:
-                        continue
+                for base in _niveles(depto):
                     grupos += [(None, base)] + [
                         (ep.get("nombre"), ep) for ep in _como_lista(base.get("epigrafe"))
                     ]
@@ -149,10 +154,18 @@ def obtener_boe(dia: date) -> list[dict] | None:
     if crudo is None:
         return None  # domingo/festivo o fallo
     try:
-        return parsear_boe(json.loads(crudo))
+        disposiciones = parsear_boe(json.loads(crudo))
     except (json.JSONDecodeError, AttributeError) as e:
         print(f"  ! Sumario del BOE con formato inesperado: {e}", file=sys.stderr)
         return None
+    # Control: toda disposición que aparezca en el JSON debe haberse leído. Si la
+    # estructura del sumario cambia, se avisa en vez de perder datos en silencio.
+    en_crudo = set(re.findall(r'"identificador"\s*:\s*"(BOE-A-\d{4}-\d+)"', crudo.decode("utf-8", "replace")))
+    perdidas = en_crudo - {d["id"] for d in disposiciones}
+    if perdidas:
+        print(f"  ! Sumario del BOE {dia}: {len(perdidas)} disposiciones sin leer "
+              f"({', '.join(sorted(perdidas)[:3])}…): revisa parsear_boe", file=sys.stderr)
+    return disposiciones
 
 
 # --------------------------------------------------------------------------

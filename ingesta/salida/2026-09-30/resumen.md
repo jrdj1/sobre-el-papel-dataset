@@ -370,7 +370,7 @@ _Sin desglose en Open Data: el voto por diputado está en el Diario de Sesiones.
 Fuente: https://www.congreso.es/webpublica/opendata/votaciones/Leg15/Sesion202/20260930/Votacion021/VOT_20260930153628.json
 
 ## BOE del día
-212 disposiciones publicadas, 19 destacadas.
+213 disposiciones publicadas, 19 destacadas.
 
 ### Destacadas
 - **JEFATURA DEL ESTADO**: Real Decreto-ley 24/2026, de 29 de septiembre, por el que se establecen medidas relacionadas con el plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024. ([BOE-A-2026-20264](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20264))
