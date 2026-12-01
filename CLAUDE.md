@@ -53,6 +53,8 @@ python ingesta/radar_diario.py --fecha 2026-09-30 --salida ingesta/salida
 python ingesta/cargar_db.py --fecha 2026-09-30
 python ingesta/cargar_supabase.py --fecha 2026-09-30   # necesita .env
 python ingesta/cargar_supabase.py --volcar carpeta/    # sin red: escribe lo que enviaría
+python ingesta/historico_congreso.py --legislatura XV  # todos los días con votaciones (reanudable)
+npm --prefix web run dev                               # web en local (necesita web/.env.local)
 ```
 
 `radar_diario.py --dias N` y `cargar_supabase.py --dias N` procesan los N días que acaban en la fecha (por defecto, hoy). El workflow diario procesa ayer y hoy: descarga, commitea los JSON y, si el repo tiene los secrets `SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY`, carga Supabase.
@@ -75,7 +77,7 @@ python ingesta/cargar_supabase.py --volcar carpeta/    # sin red: escribe lo que
 
 ## Estado actual
 
-Diciembre de 2026. La ingesta del BOE y de las votaciones del Pleno funciona y tiene datos reales del 30/09 al 02/10/2026 (último Pleno con votaciones de la XV Legislatura; Cortes disueltas por el RD 806/2026, BOE del 6/10/2026). La XVI Legislatura no tendrá votaciones hasta que se constituyan las Cortes tras las elecciones del 29N.
+Diciembre de 2026. La ingesta del BOE y de las votaciones del Pleno funciona y tiene todas las votaciones del Pleno de la XV Legislatura (147 días, 19/09/2023–02/10/2026: 2.195 votaciones y 760.518 votos, cargadas en Supabase el 01/12/2026), con el BOE de esos días y el diario desde el 30/11/2026 (último Pleno: 02/10/2026; Cortes disueltas por el RD 806/2026, BOE del 6/10/2026). La XVI Legislatura no tendrá votaciones hasta que se constituyan las Cortes tras las elecciones del 29N.
 
 Pendiente:
 - [ ] Definir el formato del informe diario en Markdown (contrato con el canal).
@@ -84,7 +86,8 @@ Pendiente:
 - [x] Quitar de `cargar_db.py` las tablas del canal.
 - [x] Paso de carga a Supabase en el workflow diario (se salta si faltan los secrets).
 - [x] Proyecto de Supabase creado (región UE), migraciones 0001 y 0002 aplicadas y primera carga real hecha el 30/11/2026 (30/09–02/10: 23 votaciones, 7.000 votos, 567 disposiciones; coincide con SQLite y con el `por_grupo` de los JSON).
-- [ ] Web en `web/` (Next.js) y despliegue en Vercel.
+- [x] Web en `web/` (Next.js 16) funcionando en local contra Supabase: inicio, votaciones, detalle, BOE y metodología.
+- [ ] Visualizaciones (hemiciclo, afinidad, cohesión) y despliegue en Vercel.
 - [x] Repo de GitHub público. Licencias: código MIT (`LICENSE`), datos CC BY 4.0 (`LICENSE-datos.md`).
 - [x] Repo en GitHub: https://github.com/jrdj1/sobre-el-papel-dataset (público, `main` subido el 30/11/2026).
 - [x] Secrets `SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY` añadidos al repo (30/11/2026). Primera ejecución completa del workflow el 01/12/2026, lanzada a mano: commit de los JSON y carga en Supabase correctos. La ejecución programada de esa mañana no llegó a dispararse.
