@@ -1,0 +1,57 @@
+# Radar político · 30/11/2026
+
+## Congreso: votaciones del Pleno
+_No hay votaciones publicadas para este día._
+
+## BOE del día
+264 disposiciones publicadas, 17 destacadas.
+
+### Destacadas
+- **MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES**: Orden PJC/1280/2026, de 23 de noviembre, por la que se otorga destino y se modifica la Orden PJC/21/2025, de 9 de enero, por la que se nombra personal funcionario de carrera del Cuerpo Especial de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses. ([BOE-A-2026-25084](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25084))
+- **MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES**: Orden PJC/1281/2026, de 23 de noviembre, por la que se otorgan destinos y se nombra personal funcionario de carrera del Cuerpo Especial de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses. ([BOE-A-2026-25085](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25085))
+- **MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA**: Resolución de 20 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por promoción interna, del Cuerpo de Ingenieros Técnicos de Arsenales de la Armada. ([BOE-A-2026-25098](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25098))
+- **MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA**: Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que, en estimación de recurso, se nombra funcionaria de carrera, para la estabilización de empleo temporal, por el sistema de concurso, para el cupo de reserva de personas con discapacidad, en Cuerpos y Escalas de la Administración General del Estado, a doña María del Carmen Pavón Atencia. ([BOE-A-2026-25099](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25099))
+- **UNIVERSIDADES**: Resolución de 18 de noviembre de 2026, de la Universidad Carlos III de Madrid, por la que se nombra Catedrático de Universidad a don Jesús David Moreno Muñoz. ([BOE-A-2026-25101](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25101))
+- **UNIVERSIDADES**: Resolución de 18 de noviembre de 2026, de la Universidad Carlos III de Madrid, por la que se nombra Profesora Titular de Universidad a doña Ángela Inmaculada Barreda Gómez. ([BOE-A-2026-25102](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25102))
+- **UNIVERSIDADES**: Resolución de 18 de noviembre de 2026, de la Universidad de La Laguna, por la que se nombra Profesora Titular de Universidad a doña Marta María González Orta. ([BOE-A-2026-25104](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25104))
+- **UNIVERSIDADES**: Resolución de 18 de noviembre de 2026, de la Universidad Pública de Navarra, por la que se nombra Catedrática de Universidad a doña Lorena María Fuentes Broto. ([BOE-A-2026-25105](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25105))
+- **UNIVERSIDADES**: Resolución de 18 de noviembre de 2026, de la Universidad Pública de Navarra, por la que se nombra Profesor Titular de Universidad a don Alberto Rodríguez Lorenzana. ([BOE-A-2026-25106](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25106))
+- **UNIVERSIDADES**: Resolución de 19 de noviembre de 2026, de la Universidad de Málaga, por la que se nombra Catedrático de Universidad a don Antonio Jurado Navas. ([BOE-A-2026-25109](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25109))
+- **UNIVERSIDADES**: Resolución de 19 de noviembre de 2026, de la Universidad del País Vasco/Euskal Herriko Unibertsitatea, por la que se nombra Profesora Titular de Universidad a doña Itxaso Mugica Errazquin. ([BOE-A-2026-25110](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25110))
+- **UNIVERSIDADES**: Resolución de 19 de noviembre de 2026, de la Universidad Politécnica de Cartagena, por la que se nombra Catedrática de Universidad a doña María del Mar Andreu Martí. ([BOE-A-2026-25111](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25111))
+- **UNIVERSIDADES**: Resolución de 19 de noviembre de 2026, de la Universidad de Girona, por la que se nombra Catedrático de Universidad a don Carles Borrego Moré. ([BOE-A-2026-25112](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25112))
+- **UNIVERSIDADES**: Resolución de 19 de noviembre de 2026, de la Universidad de Girona, por la que se nombra Catedrático de Universidad a don Luis Bañeras Vives. ([BOE-A-2026-25113](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25113))
+- **UNIVERSIDADES**: Resolución de 20 de noviembre de 2026, de la Universidad de Huelva, por la que se nombra Catedrática de Universidad a doña Ana Reyes Caballero Bevia. ([BOE-A-2026-25116](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25116))
+- **UNIVERSIDADES**: Resolución de 20 de noviembre de 2026, de la Universidad de Alcalá, por la que se nombra Profesor Titular de Universidad a don Joaquín Álvarez Horcajo. ([BOE-A-2026-25117](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25117))
+- **UNIVERSIDADES**: Resolución de 20 de noviembre de 2026, de la Universidad de Alcalá, por la que se nombra Profesora Titular de Universidad a doña Beatriz Navarro Brazález. ([BOE-A-2026-25118](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25118))
+
+### Nombramientos y ceses (35)
+- MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES: Orden PJC/1280/2026, de 23 de noviembre, por la que se otorga destino y se modifica la Orden PJC/21/2025, de 9 de enero, por la que se nombra personal funcionario de carrera del Cuerpo Especial de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses.
+- MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES: Orden PJC/1281/2026, de 23 de noviembre, por la que se otorgan destinos y se nombra personal funcionario de carrera del Cuerpo Especial de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses.
+- MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES: Resolución de 12 de noviembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de doña Teresa Compte Massachs, Fiscal con destino en la Fiscalía de la Comunidad Autónoma de Cataluña.
+- MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES: Resolución de 20 de noviembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de doña Isabel Rodríguez López, Fiscal con destino en la Sección Territorial de Vélez-Málaga de la Fiscalía Provincial de Málaga.
+- MINISTERIO DE DEFENSA: Resolución 430/38464/2026, de 19 de noviembre, de la Subsecretaría, por la que se dispone el cese del Coronel del Cuerpo General del Ejército de Tierra don José Javier Rodrigo de Azpiazu como Secretario General del Instituto Social de las Fuerzas Armadas.
+- MINISTERIO DE HACIENDA: Resolución de 23 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 24 de septiembre de 2026.
+- MINISTERIO DE HACIENDA: Resolución de 25 de noviembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 12 de noviembre de 2026, por la que se resuelve concurso específico, convocado por Resolución de 2 de marzo de 2026.
+- MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES: Orden EFD/1282/2026, de 23 de noviembre, por la que se dispone el cese y nombramiento de miembros del Consejo Escolar del Estado por el grupo de representantes de las Universidades.
+- MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA: Resolución de 20 de noviembre de 2026, de la Delegación del Gobierno en la Comunidad Autónoma de Cataluña, por la que se resuelve parcialmente la convocatoria de libre designación, efectuada por Resolución de 28 de septiembre de 2026.
+- MINISTERIO DE SANIDAD: Resolución de 23 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 9 de octubre de 2026.
+- MINISTERIO DE SANIDAD: Resolución de 23 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 8 de octubre de 2026.
+- MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030: Orden DCA/1283/2026, de 25 de noviembre, por la que se nombran vocales del Consejo Consultivo del Organismo Autónomo Agencia Española de Seguridad Alimentaria y Nutrición.
+- MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES: Resolución de 18 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 8 de octubre de 2026.
+- MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES: Resolución de 23 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 15 de octubre de 2026.
+- MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA: Resolución de 20 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por promoción interna, del Cuerpo de Ingenieros Técnicos de Arsenales de la Armada.
+- MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA: Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que, en estimación de recurso, se nombra funcionaria de carrera, para la estabilización de empleo temporal, por el sistema de concurso, para el cupo de reserva de personas con discapacidad, en Cuerpos y Escalas de la Administración General del Estado, a doña María del Carmen Pavón Atencia.
+- MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA: Resolución de 20 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 18 de octubre de 2026.
+- UNIVERSIDADES: Resolución de 18 de noviembre de 2026, de la Universidad Carlos III de Madrid, por la que se nombra Catedrático de Universidad a don Jesús David Moreno Muñoz.
+- UNIVERSIDADES: Resolución de 18 de noviembre de 2026, de la Universidad Carlos III de Madrid, por la que se nombra Profesora Titular de Universidad a doña Ángela Inmaculada Barreda Gómez.
+- UNIVERSIDADES: Resolución de 18 de noviembre de 2026, de la Universidad Carlos III de Madrid, por la que se nombran Profesoras y Profesores Titulares de Universidad.
+- UNIVERSIDADES: Resolución de 18 de noviembre de 2026, de la Universidad de La Laguna, por la que se nombra Profesora Titular de Universidad a doña Marta María González Orta.
+- UNIVERSIDADES: Resolución de 18 de noviembre de 2026, de la Universidad Pública de Navarra, por la que se nombra Catedrática de Universidad a doña Lorena María Fuentes Broto.
+- UNIVERSIDADES: Resolución de 18 de noviembre de 2026, de la Universidad Pública de Navarra, por la que se nombra Profesor Titular de Universidad a don Alberto Rodríguez Lorenzana.
+- UNIVERSIDADES: Resolución de 18 de noviembre de 2026, de la Universidad de Sevilla, por la que se nombran Profesoras y Profesores Titulares de Universidad.
+- UNIVERSIDADES: Resolución de 19 de noviembre de 2026, de la Universidad Autónoma de Madrid, por la que se nombran Profesoras y Profesores Titulares de Universidad.
+- … y 10 más (ver boe.json)
+
+---
+_Datos: BOE (boe.es/datosabiertos) y Congreso de los Diputados (Open Data)._
