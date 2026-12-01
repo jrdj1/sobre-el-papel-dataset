@@ -80,13 +80,14 @@ Diciembre de 2026. La ingesta del BOE y de las votaciones del Pleno funciona y t
 Pendiente:
 - [ ] Definir el formato del informe diario en Markdown (contrato con el canal).
 - [x] `ingesta/db/radar.sqlite` no se versiona: se regenera desde los JSON.
-- [x] Esquema Postgres en `supabase/migrations/` y carga con `cargar_supabase.py` (probados en PGlite, aún no contra Supabase real).
+- [x] Esquema Postgres en `supabase/migrations/` y carga con `cargar_supabase.py` (probados en PGlite y en Supabase real).
 - [x] Quitar de `cargar_db.py` las tablas del canal.
 - [x] Paso de carga a Supabase en el workflow diario (se salta si faltan los secrets).
-- [ ] Crear el proyecto de Supabase, aplicar las migraciones y hacer la primera carga real.
+- [x] Proyecto de Supabase creado (región UE), migraciones 0001 y 0002 aplicadas y primera carga real hecha el 30/11/2026 (30/09–02/10: 23 votaciones, 7.000 votos, 567 disposiciones; coincide con SQLite y con el `por_grupo` de los JSON).
 - [ ] Web en `web/` (Next.js) y despliegue en Vercel.
 - [x] Repo de GitHub público. Licencias: código MIT (`LICENSE`), datos CC BY 4.0 (`LICENSE-datos.md`).
-- [ ] Crear el repo en GitHub y subir `main` (pasos en `docs/puesta-en-marcha.md`).
+- [x] Repo en GitHub: https://github.com/jrdj1/sobre-el-papel-dataset (público, `main` subido el 30/11/2026).
+- [x] Secrets `SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY` añadidos al repo (30/11/2026). Primera ejecución completa del workflow el 01/12/2026, lanzada a mano: commit de los JSON y carga en Supabase correctos. La ejecución programada de esa mañana no llegó a dispararse.
 - [ ] Desglose de votaciones por llamamiento desde el Diario de Sesiones.
 - [ ] Datos de diputados y grupos (circunscripción, partido, nombre completo del grupo) desde Open Data.
 - [ ] Informes en PDF.
