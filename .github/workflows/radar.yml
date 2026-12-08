@@ -20,14 +20,34 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Código 2 = alguna fuente no respondió (p. ej. 403 del Congreso). Lo que sí se
+      # obtuvo se guarda y se carga igual, y la ejecución acaba en rojo al final.
       - name: Descargar BOE y votaciones (ayer y hoy)
-        run: python ingesta/radar_diario.py --dias 2 --salida ingesta/salida
+        run: |
+          set +e
+          python ingesta/radar_diario.py --dias 2 --salida ingesta/salida
+          codigo=$?
+          set -e
+          if [ "$codigo" -eq 2 ]; then
+            echo "FUENTE_CAIDA=1" >> "$GITHUB_ENV"
+            echo "::warning::Alguna fuente no respondió; sus datos no se han sobrescrito."
+          elif [ "$codigo" -ne 0 ]; then
+            exit "$codigo"
+          fi
 
       # Capa 2: nombramientos y ceses del Gobierno. Retoma donde se quedó (repasando
       # el último día) y regenera estructura/mandatos.json a partir del BOE.
       - name: Nombramientos y ceses del Gobierno
         run: |
+          set +e
           python ingesta/mandatos.py escanear
+          codigo=$?
+          set -e
+          if [ "$codigo" -eq 2 ]; then
+            echo "FUENTE_CAIDA=1" >> "$GITHUB_ENV"
+          elif [ "$codigo" -ne 0 ]; then
+            exit "$codigo"
+          fi
           python ingesta/mandatos.py extraer
 
       - name: Guardar resultados en el repositorio
@@ -52,3 +72,9 @@ jobs:
           python ingesta/cargar_supabase.py --dias 2
           # Los mandatos son pocas filas: se recargan enteros cada día (idempotente).
           python ingesta/cargar_supabase.py --mandatos
+
+      - name: Avisar si alguna fuente no respondió
+        if: env.FUENTE_CAIDA == '1'
+        run: |
+          echo "::error::Alguna fuente oficial no respondió (ver los pasos anteriores). Lo obtenido está guardado; relanza el workflow cuando vuelva a responder."
+          exit 1

@@ -70,8 +70,14 @@ PALABRAS_CLAVE = re.compile(
 # Utilidades HTTP
 # --------------------------------------------------------------------------
 
+class FuenteNoDisponible(Exception):
+    """La fuente no respondió (403, 5xx, red…). No es lo mismo que "no hay datos":
+    en ese caso no se escribe nada, para no hacer pasar un fallo por un día vacío."""
+
+
 def descargar(url: str, aceptar: str = "*/*") -> bytes | None:
-    """GET con reintentos. Devuelve None si el recurso no existe (404)."""
+    """GET con reintentos. Devuelve None si el recurso no existe (404) y lanza
+    FuenteNoDisponible si no se pudo descargar por otro motivo."""
     peticion = urllib.request.Request(
         url, headers={"User-Agent": USER_AGENT, "Accept": aceptar}
     )
@@ -88,7 +94,7 @@ def descargar(url: str, aceptar: str = "*/*") -> bytes | None:
         if intento < REINTENTOS:
             time.sleep(2 * intento)
     print(f"  ! No se pudo descargar {url}: {error}", file=sys.stderr)
-    return None
+    raise FuenteNoDisponible(f"{url}: {error}")
 
 
 # --------------------------------------------------------------------------
@@ -363,6 +369,8 @@ def obtener_votaciones(dia: date) -> list[dict]:
     for b in bloques:
         v = None
         if b["url_json"]:
+            # 404: el Congreso enlaza un JSON que no existe → se usan los totales del
+            # HTML. Cualquier otro fallo (FuenteNoDisponible) invalida el día entero.
             crudo = descargar(b["url_json"], aceptar="application/json")
             if crudo:
                 try:
@@ -399,12 +407,16 @@ def _posicion_grupo(conteo: dict) -> str:
     return etiqueta if n == total else f"{etiqueta} ({n}/{total}, dividido)"
 
 
-def generar_resumen(dia: date, boe: list[dict] | None, votaciones: list[dict]) -> str:
+def generar_resumen(dia: date, boe: list[dict] | None, votaciones: list[dict],
+                    fallos: list[str] | None = None) -> str:
     l = [f"# Radar político · {dia.strftime('%d/%m/%Y')}", ""]
 
     # --- Congreso
     l.append("## Congreso: votaciones del Pleno")
-    if not votaciones:
+    fallos = fallos or []
+    if any(f.startswith("Congreso") for f in fallos):
+        l.append("_⚠ La web del Congreso no respondió: las votaciones de este día no están disponibles._")
+    elif not votaciones:
         l.append("_No hay votaciones publicadas para este día._")
     for v in votaciones:
         t = v["totales"]
@@ -434,8 +446,10 @@ def generar_resumen(dia: date, boe: list[dict] | None, votaciones: list[dict]) -
 
     # --- BOE
     l += ["", "## BOE del día"]
-    if boe is None:
-        l.append("_No hay BOE este día o no se pudo descargar._")
+    if any(f.startswith("BOE") for f in fallos):
+        l.append("_⚠ La API del BOE no respondió: el sumario de este día no está disponible._")
+    elif boe is None:
+        l.append("_No hay BOE este día._")
     else:
         relevantes = [d for d in boe if d["seccion"] in SECCIONES_RELEVANTES]
         destacadas = [d for d in relevantes if PALABRAS_CLAVE.search(d["titulo"])]
@@ -461,19 +475,45 @@ def generar_resumen(dia: date, boe: list[dict] | None, votaciones: list[dict]) -
 # Principal
 # --------------------------------------------------------------------------
 
-def procesar(dia: date, salida: Path) -> None:
+def _leer_lista(ruta: Path) -> list:
+    try:
+        return json.loads(ruta.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return []
+
+
+def procesar(dia: date, salida: Path) -> list[str]:
+    """Descarga un día. Devuelve las fuentes que no respondieron.
+
+    Si una fuente falla, su archivo no se toca: se conserva el de una ejecución
+    anterior o, si no lo había, no se crea (nunca un `[]` que parezca un día vacío).
+    """
     print(f"→ {dia.isoformat()}")
     carpeta = salida / dia.isoformat()
     carpeta.mkdir(parents=True, exist_ok=True)
+    fallos = []
 
-    boe = obtener_boe(dia)
-    print(f"  BOE: {'sin publicación' if boe is None else f'{len(boe)} disposiciones'}")
-    votaciones = obtener_votaciones(dia)
-    print(f"  Congreso: {len(votaciones)} votaciones")
+    try:
+        boe = obtener_boe(dia)
+        print(f"  BOE: {'sin publicación' if boe is None else f'{len(boe)} disposiciones'}")
+        (carpeta / "boe.json").write_text(json.dumps(boe or [], ensure_ascii=False, indent=2), encoding="utf-8")
+    except FuenteNoDisponible:
+        print("  BOE: NO DISPONIBLE (se conserva lo que hubiera)")
+        fallos.append(f"BOE {dia.isoformat()}")
+        boe = _leer_lista(carpeta / "boe.json") or None
 
-    (carpeta / "boe.json").write_text(json.dumps(boe or [], ensure_ascii=False, indent=2), encoding="utf-8")
-    (carpeta / "votaciones.json").write_text(json.dumps(votaciones, ensure_ascii=False, indent=2), encoding="utf-8")
-    (carpeta / "resumen.md").write_text(generar_resumen(dia, boe, votaciones), encoding="utf-8")
+    try:
+        votaciones = obtener_votaciones(dia)
+        print(f"  Congreso: {len(votaciones)} votaciones")
+        (carpeta / "votaciones.json").write_text(json.dumps(votaciones, ensure_ascii=False, indent=2), encoding="utf-8")
+    except FuenteNoDisponible:
+        print("  Congreso: NO DISPONIBLE (se conserva lo que hubiera)")
+        fallos.append(f"Congreso {dia.isoformat()}")
+        votaciones = _leer_lista(carpeta / "votaciones.json")
+
+    if not fallos or not (carpeta / "resumen.md").exists():
+        (carpeta / "resumen.md").write_text(generar_resumen(dia, boe, votaciones, fallos), encoding="utf-8")
+    return fallos
 
 
 def main() -> None:
@@ -489,8 +529,13 @@ def main() -> None:
     args = p.parse_args()
 
     fin = datetime.strptime(args.fecha, "%Y-%m-%d").date() if args.fecha else date.today()
+    fallos = []
     for i in range(args.dias - 1, -1, -1):
-        procesar(fin - timedelta(days=i), Path(args.salida))
+        fallos += procesar(fin - timedelta(days=i), Path(args.salida))
+    if fallos:
+        # Código 2: hay datos que no se han podido obtener. Lo demás sí se ha guardado.
+        print(f"✗ Fuentes que no respondieron: {', '.join(fallos)}", file=sys.stderr)
+        sys.exit(2)
 
 
 if __name__ == "__main__":

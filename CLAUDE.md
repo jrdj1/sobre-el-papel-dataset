@@ -71,7 +71,8 @@ npm --prefix web run dev                               # web en local (necesita 
 
 ## Fuentes y sus particularidades
 
-- **BOE:** API oficial `https://www.boe.es/datosabiertos/api/boe/sumario/AAAAMMDD` (JSON). Domingos sin publicación (404).
+- **BOE:** API oficial `https://www.boe.es/datosabiertos/api/boe/sumario/AAAAMMDD` (JSON). Domingos sin publicación (404). Algunos sumarios (sobre todo los extraordinarios) anidan departamentos, epígrafes e items dentro de una clave `texto`; `obtener_boe` avisa si alguna disposición del JSON queda sin leer.
+- **Fuente caída ≠ día vacío:** si el BOE o el Congreso no responden (403, 5xx…), no se escribe su archivo y `radar_diario.py` sale con código 2; el workflow guarda lo obtenido y termina en rojo. El 1/12/2026 congreso.es devolvió 403 durante unas horas, tanto a GitHub Actions como en local.
 - **Congreso, votaciones:** la página Open Data (`/es/opendata/votaciones`) no tiene API estable; se lee su HTML. Cada votación electrónica enlaza un JSON con el voto de cada diputado.
   - Las votaciones **públicas por llamamiento** no tienen JSON: solo totales en el HTML; el voto por diputado está en el Diario de Sesiones (PDF). Se guardan con `metodo: llamamiento` y `desglose_disponible: false`.
   - Las votaciones **separadas por puntos** aparecen como un bloque contenedor sin totales con un sub-bloque por punto.

@@ -90,7 +90,13 @@ def escanear(desde: date, hasta: date) -> None:
         datos_desde = desde.isoformat()
     dia = desde
     while dia <= hasta:
-        sumario = radar.obtener_boe(dia) or []
+        try:
+            sumario = radar.obtener_boe(dia) or []
+        except radar.FuenteNoDisponible:
+            # Se guarda lo escaneado hasta el día anterior; la próxima vez sigue aquí.
+            guardar_fuente(datos)
+            print(f"✗ El BOE no respondió el {dia}: escaneo detenido (se reanudará).", file=sys.stderr)
+            sys.exit(2)
         nuevas = 0
         for x in sumario:
             if x["seccion"] != "2A" or x["departamento"] not in DEPARTAMENTOS or not RE_INTERES.search(x["titulo"]):

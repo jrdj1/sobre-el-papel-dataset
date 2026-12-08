@@ -117,6 +117,8 @@ Carga: `cargar_db.py` incluye la estructura en SQLite; `cargar_supabase.py --est
   - En votaciones sin JSON (`desglose_disponible: false`), `presentes` y `no_votan` son `null` y `por_grupo` y `diputados` van vacíos.
 - `resumen.md`: resumen legible del día.
 
+Si una fuente **no responde** (403, error del servidor, red…), su archivo no se escribe: se conserva el de una ejecución anterior o, si no lo había, el archivo no existe. Así un fallo nunca se confunde con un día sin datos (`[]`). El `resumen.md` lo indica («⚠ La web del Congreso no respondió…») y `radar_diario.py` termina con código 2. El workflow guarda y carga lo que sí obtuvo y acaba en rojo para que se relance. Un 404 sí significa «no hay»: un domingo sin BOE o un JSON de votación que el Congreso enlaza pero no existe (en ese caso se usan los totales del HTML).
+
 ## Informes para consumidores (pendiente)
 
 Formato por definir. Propuesta: Markdown con una cabecera YAML (frontmatter) que lleve los datos estructurados (totales y voto por grupo de cada votación, disposiciones destacadas con su URL), seguida del texto legible. Así un consumidor puede leer los números sin interpretar el texto.
